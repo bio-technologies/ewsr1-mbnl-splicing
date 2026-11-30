@@ -1,0 +1,39 @@
+studio	geo	esperimento	linea	tipo	lato	regex
+SRP033559	GSE53066	A673, shRNA stabile	A673	verdetto	spento	^EF
+SRP033559	GSE53066	A673, shRNA stabile	A673	verdetto	acceso	^IL
+SRP045905	GSE60949	A673, shRNA (shEWS-FLI contro shGFP)	A673	verdetto	spento	^shEWS-FLI
+SRP045905	GSE60949	A673, shRNA (shEWS-FLI contro shGFP)	A673	verdetto	acceso	^shGFP
+SRP099405	GSE94502	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa	A673	verdetto	spento	^iEF
+SRP099405	GSE94502	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa	A673	verdetto	acceso	^(iLuc|wtEF)
+SRP117628	GSE103843	TC32, siFLI1 48 ore	TC32	verdetto	spento	^TC32_siFLI1
+SRP117628	GSE103843	TC32, siFLI1 48 ore	TC32	verdetto	acceso	^TC32_siNeg
+SRP117628	GSE103843	TC32, siEWSR1 48 ore (colpisce anche EWSR1 normale)	TC32	a parte: siRNA su EWSR1	spento	^TC32_siEWSR1
+SRP117628	GSE103843	TC32, siEWSR1 48 ore (colpisce anche EWSR1 normale)	TC32	a parte: siRNA su EWSR1	acceso	^TC32_siNeg
+SRP142503	GSE113604	CHLA10, shRNA	CHLA10	verdetto	spento	^CHLA10_shFLI1
+SRP142503	GSE113604	CHLA10, shRNA	CHLA10	verdetto	acceso	^CHLA10_DMSO
+SRP168621	GSE122535	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa (esperimento 1)	A673	verdetto	spento	^Experiment_1_iEF
+SRP168621	GSE122535	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa (esperimento 1)	A673	verdetto	acceso	^Experiment_1_(iLuc|WT-EF)
+SRP168620	GSE122536	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa (esperimento 2)	A673	a parte: secondo esperimento dello stesso lavoro	spento	^Experiment_2_iEF
+SRP168620	GSE122536	A673, shRNA con vettore vuoto contro shRNA di controllo e fusione rimessa (esperimento 2)	A673	a parte: secondo esperimento dello stesso lavoro	acceso	^Experiment_2_(iLuc|WT-EF)
+SRP015989	-	A673, shRNA (2012)	A673	verdetto	spento	EWS/FLI knockdown
+SRP015989	-	A673, shRNA (2012)	A673	verdetto	acceso	luciferase knockdown
+SRP028344	-	TTC-466, shRNA contro EWS/ERG (2013)	TTC-466	verdetto	spento	EWS/ERG knockdown
+SRP028344	-	TTC-466, shRNA contro EWS/ERG (2013)	TTC-466	verdetto	acceso	luciferase knockdown
+SRP095613	GSE92739	A673/TR/shEF, shRNA inducibile (doxiciclina), siRNA di controllo	A673	verdetto	spento	^A673/TR/shEF transfected with si-Control ?_?\+ dox
+SRP095613	GSE92739	A673/TR/shEF, shRNA inducibile (doxiciclina), siRNA di controllo	A673	verdetto	acceso	^A673/TR/shEF transfected with si-Control ?_?no dox
+SRP095613	GSE92739	SK-N-MC, shRNA (sh-EF30)	SK-N-MC	verdetto	spento	^SK-N-MC transfected with sh-EF30
+SRP095613	GSE92739	SK-N-MC, shRNA (sh-EF30)	SK-N-MC	verdetto	acceso	^SK-N-MC transfected with shControl
+SRP217050	GSE135229	A673, siRNA 48 ore (10/2019)	A673	verdetto	spento	^si-FL1
+SRP217050	GSE135229	A673, siRNA 48 ore (10/2019)	A673	verdetto	acceso	^si-con
+SRP048562	GSE61950	SKNMC, shRNA, 96 ore (un campione per lato)	SKNMC	a parte: un campione per lato	spento	^RNA-seq SKNMC shFLI1 96 hrs
+SRP048562	GSE61950	SKNMC, shRNA, 96 ore (un campione per lato)	SKNMC	a parte: un campione per lato	acceso	^RNA-seq SKNMC shGFP 96 hrs
+SRP048562	GSE61950	A673, shRNA, 48 ore (un campione per lato)	A673	a parte: un campione per lato	spento	^RNA-seq A673 shFLI1 48 hrs
+SRP048562	GSE61950	A673, shRNA, 48 ore (un campione per lato)	A673	a parte: un campione per lato	acceso	^RNA-seq A673 shGFP 48 hrs
+SRP098574	GSE94277	A673, shRNA (un campione per lato)	A673	a parte: un campione per lato	spento	^RNA-seq in A673 cell line infected with shEWSFLI1
+SRP098574	GSE94277	A673, shRNA (un campione per lato)	A673	a parte: un campione per lato	acceso	^RNA-seq in A673 cell line infected with shGFP
+SRP098574	GSE94277	SKNMC, shRNA (un campione per lato)	SKNMC	a parte: un campione per lato	spento	^RNA-seq in SKNMC cell line infected with shEWSFLI1
+SRP098574	GSE94277	SKNMC, shRNA (un campione per lato)	SKNMC	a parte: un campione per lato	acceso	^RNA-seq in SKNMC cell line infected with shGFP
+SRP183018	GSE125941	HT1080 con EWSR1-FLI1 contro EGFP	HT1080	a parte: fusione espressa	espressa	^HT1080_EWSR1-FLI1-EGFP
+SRP183018	GSE125941	HT1080 con EWSR1-FLI1 contro EGFP	HT1080	a parte: fusione espressa	controllo	^HT1080_EGFP
+SRP131119	GSE109483	hMSC-hTERT con HOTAIR, EWS-FLI1 espressa contro non espressa	hMSC-hTERT	a parte: fusione espressa	espressa	hMSC-hTERT_?HOTAIR_EWS-Fli
+SRP131119	GSE109483	hMSC-hTERT con HOTAIR, EWS-FLI1 espressa contro non espressa	hMSC-hTERT	a parte: fusione espressa	controllo	hMSC-hTERT_?HOTAIR(?!_EWS)

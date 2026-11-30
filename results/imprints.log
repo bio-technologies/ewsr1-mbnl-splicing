@@ -1,0 +1,43 @@
+125 impronte di 72 regolatori in 97 studi
+         impronta    gene    studio    n  resto_N  resto_A    rna  coerente  passa
+    FUS|SRP062130     FUS SRP062130 3228    0.339    0.202 -0.672      True   True
+  PTBP1|SRP113334   PTBP1 SRP113334  345   -0.221   -0.147 -0.509     False  False
+  SF3B1|SRP075880   SF3B1 SRP075880 2327    0.194    0.003 -0.192      True  False
+ PRPF31|SRP172904  PRPF31 SRP172904 2395    0.194    0.138 -0.171      True   True
+ HNRNPC|ERP012939  HNRNPC ERP012939 2295   -0.171   -0.033 -0.428     False  False
+ MAGOHB|SRP144009  MAGOHB SRP144009 2837   -0.149   -0.021 -0.421     False  False
+METTL14|SRP064870 METTL14 SRP064870 3013    0.142    0.074 -0.404      True  False
+ HNRNPC|SRP049607  HNRNPC SRP049607 3116   -0.140   -0.104 -0.428     False  False
+  U2AF1|SRP160510   U2AF1 SRP160510 3191   -0.135   -0.082 -0.318     False  False
+PRPF38A|SRP093921 PRPF38A SRP093921 3052   -0.134   -0.087 -0.304     False  False
+ YTHDC1|SRP065329  YTHDC1 SRP065329 2845    0.126    0.061 -0.165      True  False
+ METTL3|SRP064870  METTL3 SRP064870 3007    0.124   -0.007 -0.546      True  False
+METTL14|SRP074429 METTL14 SRP074429 2947    0.123    0.057 -0.404      True  False
+  PRPF8|ERP008458   PRPF8 ERP008458 2846   -0.123   -0.127 -0.133     False  False
+  PTBP1|SRP113324   PTBP1 SRP113324 3154   -0.119   -0.068 -0.509     False  False
+   CDK9|SRP042402    CDK9 SRP042402  927    0.118    0.122 -0.052      True   True
+  NRDE2|SRP162161   NRDE2 SRP162161 1983   -0.114    0.005 -0.127     False  False
+  RBM17|SRP126064   RBM17 SRP126064 3618    0.114    0.066 -0.294      True  False
+HNRNPA1|SRP010280 HNRNPA1 SRP010280 1073   -0.114   -0.064 -0.201     False  False
+ DDX39B|SRP099127  DDX39B SRP099127 3078    0.111    0.096 -0.477      True  False
+ HNRNPC|ERP001458  HNRNPC ERP001458 2403   -0.108   -0.116 -0.428     False  False
+  NRDE2|SRP162162   NRDE2 SRP162162 2697   -0.107    0.009 -0.127     False  False
+  CELF1|SRP041647   CELF1 SRP041647 3153    0.106    0.096 -0.068      True  False
+   DHX9|SRP108783    DHX9 SRP108783 3090   -0.105   -0.014 -0.242     False  False
+  PRPF8|SRP093921   PRPF8 SRP093921 2963   -0.105   -0.086 -0.133     False  False
+ HNRNPK|SRP111756  HNRNPK SRP111756 2320   -0.103   -0.082 -0.242     False  False
+  PRMT5|SRP067026   PRMT5 SRP067026 2457   -0.099   -0.003 -0.620     False  False
+  DHX36|SRP120501   DHX36 SRP120501  969   -0.097   -0.028 -0.107     False  False
+    FUS|SRP069787     FUS SRP069787 2660    0.092   -0.013 -0.672      True  False
+  CPSF6|SRP065607   CPSF6 SRP065607 2887   -0.092    0.010 -0.435     False  False
+
+impronte che passano la regola: 3
+        impronta   gene    studio    n  resto_N  resto_A    rna  coerente  passa
+  CDK9|SRP042402   CDK9 SRP042402  927    0.118    0.122 -0.052      True   True
+   FUS|SRP062130    FUS SRP062130 3228    0.339    0.202 -0.672      True   True
+PRPF31|SRP172904 PRPF31 SRP172904 2395    0.194    0.138 -0.171      True   True
+
+per regolatore (impronte che passano, impronte totali, concordi nel segno): [('CDK9', 1, 1, 1), ('FUS', 1, 2, 2), ('PRPF31', 1, 1, 1)]
+UN NOME CON DUE STUDI: ['FUS'] | da uno studio solo: ['CDK9', 'PRPF31']
+
+impronte sopra soglia in entrambi gli insiemi (senza la condizione di coerenza): 7 | attese per caso: media 0.19, massimo 3

@@ -1,0 +1,28 @@
+trascritti 118625 | con un gene 92437 (77.9%) | letture T>C per campione (milioni): [3.33, 3.64, 3.0, 3.33, 2.9, 3.07, 3.04, 2.35, 3.18, 2.5, 3.06, 3.21]
+geni misurabili (almeno 10 letture T>C alla dose 0): 11759
+
+VALIDITA': bersagli accesi dalla fusione misurabili 33, mediana a 150 nM -3.04 (atteso <= -0,5) | NR0B1 -2.53 (atteso <= -1) -> PASSA
+   bersagli accesi, mediana a 1.5 nM: -0.71
+   bersagli accesi, mediana a 5 nM: -1.70
+   bersagli accesi, mediana a 15 nM: -2.60
+   bersagli accesi, mediana a 50 nM: -3.08
+   bersagli accesi, mediana a 150 nM: -3.04
+
+MBNL2 e confronti:
+  MBNL2: letture T>C alla dose 0 1449 | variazione 1.5:+0.31 5:+0.19 15:+0.47 50:+0.54 150:+0.76 | Spearman dose +0.94 | percentile a 150 nM 89
+  MBNL1: letture T>C alla dose 0 9867 | variazione 1.5:+0.11 5:+0.21 15:+0.53 50:+0.34 150:+0.23 | Spearman dose +0.77 | percentile a 150 nM 72
+  MBNL3: letture T>C alla dose 0 235 | variazione 1.5:+0.54 5:+0.52 15:-1.43 50:-0.73 150:-1.00 | Spearman dose -0.66 | percentile a 150 nM 15
+  NR0B1: letture T>C alla dose 0 186 | variazione 1.5:-0.49 5:-2.88 15:-2.25 50:-2.42 150:-2.53 | Spearman dose -0.66 | percentile a 150 nM 2
+  NKX2-2: letture T>C alla dose 0 1106 | variazione 1.5:-0.69 5:-1.62 15:-2.36 50:-2.50 150:-2.74 | Spearman dose -1.00 | percentile a 150 nM 1
+  CCND1: letture T>C alla dose 0 6938 | variazione 1.5:-0.32 5:-1.33 15:-2.52 50:-2.93 150:-2.98 | Spearman dose -1.00 | percentile a 150 nM 1
+  LOX: letture T>C alla dose 0 25 | variazione 1.5:+0.58 5:+1.22 15:+1.44 50:+0.80 150:+0.22 | Spearman dose +0.26 | percentile a 150 nM 71
+  IGFBP3: letture T>C alla dose 0 120 | variazione 1.5:+0.66 5:+0.30 15:+0.48 50:+1.34 150:+1.89 | Spearman dose +0.83 | percentile a 150 nM 99
+  PAX7: letture T>C alla dose 0 0 | variazione 1.5:+0.51 5:+0.00 15:+0.00 50:+0.00 150:+0.77 | Spearman dose +0.34 | percentile a 150 nM nan
+  IKZF2: letture T>C alla dose 0 4470 | variazione 1.5:-0.31 5:-0.60 15:-1.61 50:-2.11 150:-1.94 | Spearman dose -0.94 | percentile a 150 nM 4
+  EZH2: letture T>C alla dose 0 1562 | variazione 1.5:-0.26 5:-0.44 15:-0.60 50:-0.90 150:-0.74 | Spearman dose -0.94 | percentile a 150 nM 22
+  MYBL2: letture T>C alla dose 0 518 | variazione 1.5:-0.24 5:+0.06 15:+0.19 50:+0.17 150:+0.13 | Spearman dose +0.71 | percentile a 150 nM 66
+  BCL11B: letture T>C alla dose 0 8020 | variazione 1.5:-0.91 5:-1.52 15:-1.62 50:-1.92 150:-2.12 | Spearman dose -1.00 | percentile a 150 nM 3
+  TOX2: letture T>C alla dose 0 3741 | variazione 1.5:-0.76 5:-1.41 15:-1.85 50:-1.71 150:-1.92 | Spearman dose -0.94 | percentile a 150 nM 4
+  FEZF1: letture T>C alla dose 0 585 | variazione 1.5:-0.64 5:-1.70 15:-4.68 50:-3.98 150:-2.90 | Spearman dose -0.77 | percentile a 150 nM 1
+
+LETTURA (solo se la validita' passa): (a) MBNL2 a 150 nM >= +0,5: True | (b) nel 10% piu' alto: False | (c) Spearman con la dose >= +0,8: True -> NESSUNA RISPOSTA RAPIDA

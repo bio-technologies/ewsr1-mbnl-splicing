@@ -1,0 +1,73 @@
+ordine,gruppo,S,studio,primi,valido
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.04993,SRP185614,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.118202,SRP278407,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.183828,SRP278407,1,0
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.522097,SRP201842,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.963169,SRP201842,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.420047,SRP291297,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.068612,SRP316026,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.972968,SRP300739,1,0
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.643445,SRP300739,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.128129,SRP300739,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.168269,SRP339581,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.713818,SRP347456,1,0
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.008657,SRP438234,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.415971,SRP419970,1,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.489358,GSE263504,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.700288,GSE263504,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.3018,GSE293629,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.0403,GSE293629,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.190421,SRP273158,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.428338,SRP316442,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.281346,SRP340258,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",0.049799,SRP433058,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.70625,SRP505795,0,0
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.08675,SRP505795,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.344491,SRP650013,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.856492,SRP665172,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.833577,SRP460509,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.345493,SRP460509,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",0.107821,SRP460509,0,0
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.527866,SRP475939,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.024616,SRP510168,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-1.271211,SRP447213,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.090417,SRP656037,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.526073,SRP664762,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.834499,SRP672093,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.258444,SRP605704,0,1
+1,"Ewing sarcoma, fusion silenced, since 2020",-0.064509,SRP507986,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.496636,SRP033559,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.531035,SRP045905,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.820163,SRP099405,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.353277,SRP117628,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.441822,SRP142503,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.883563,SRP168621,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-1.16119,SRP015989,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.838298,SRP028344,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",-0.650989,SRP095613,0,1
+2,"Ewing sarcoma, fusion silenced, until 2019",0.145265,SRP095613,0,1
+3,"Ewing sarcoma, fusion lost spontaneously",-1.36,GSE344416,0,1
+3,"Ewing sarcoma, fusion lost spontaneously",-1.01,GSE344416,0,1
+4,"DSRCT, fusion silenced",-0.6684578439728454,SRP221999,0,1
+4,"DSRCT, fusion silenced",-0.7804018434582025,SRP221999,0,1
+4,"DSRCT, fusion silenced",-0.5834809311757952,SRP396315,0,1
+4,"DSRCT, fusion silenced",-0.36434650140965125,SRP480141,0,1
+4,"DSRCT, fusion silenced",-0.44240454499015475,SRP480141,0,1
+4,"DSRCT, fusion silenced",-0.20764467776787746,SRP480141,0,1
+4,"DSRCT, fusion silenced",-0.22525365739053185,SRP480141,0,1
+4,"DSRCT, fusion silenced",-0.06306484446325317,SRP509744,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.25419946893703776,SRP396315,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.31790435301257436,SRP396315,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.2107196019307442,SRP396315,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.1500095664345236,SRP480141,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.16654577182463856,SRP480141,0,1
+5,EWSR1::WT1 expressed in mesothelial cells,0.06579448734631956,SRP480141,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.007798,SRP316582,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,-0.128095,SRP273158,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,-0.060722,SRP356665,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.010035,SRP436672,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,-0.083169,SRP521923,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.035596,SRP521923,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.105824,SRP521923,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.191017,SRP499800,0,1
+6,EWSR1::FLI1 expressed in non-Ewing cells,0.058929,SRP131119,0,1

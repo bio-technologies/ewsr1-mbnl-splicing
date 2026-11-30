@@ -1,0 +1,38 @@
+
+=== EWING, bersagli Ewing (CRITERIO): campioni con almeno 1.000 cellule 9
+           tumore protocollo      n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM6035499   ES-1       Cold   3326   165  -1.243  0.598       0.046    1.428         0.07  0.751       0.044    1.436         0.07
+GSM6035501   ES-1     Nuclei   4745   235  -0.635 -0.000       0.074   -0.495         0.65 -0.168      -0.074   -0.415         0.69
+GSM6035502   ES-1       Warm   4152   210  -0.886  0.055      -0.029    0.468         0.28  0.333       0.111    0.727         0.28
+GSM6035503   ES-4       Cold  15053   753  -0.822  1.162      -0.072    4.018         0.00  1.412      -0.015    3.599         0.00
+GSM6035504   ES-4     Nuclei   2845   140  -0.449  0.266       0.175    0.760         0.23  0.068      -0.074    0.907         0.16
+GSM6035505   ES-4       Warm   2696   135  -0.618  0.551       0.138    1.818         0.05  0.989      -0.155    1.762         0.05
+GSM6035506   ES-6       Cold   3213   160  -2.919  0.444       0.381    0.190         0.52  0.506       0.381    0.524         0.30
+GSM6035507   ES-6     Nuclei   4522   225  -0.185  0.181       0.067    0.650         0.26 -0.031      -0.120    0.352         0.39
+GSM6035508   ES-6       Warm   4315   215   0.050  0.053       0.054   -0.010         0.52 -0.007       0.053   -0.654         0.76
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 6 campioni di 3 tumori
+  MBNL1: media +0.468 | positivi 5 su 6 | per tumore {'ES-1': 0.218, 'ES-4': 0.856, 'ES-6': 0.444} | z combinato contro geni a caso +3.03, p 0.0012 -> SOSTENUTA
+  MBNL2: media +0.637 | positivi 5 su 6 | per tumore {'ES-1': 0.305, 'ES-4': 1.201, 'ES-6': 0.506} | z combinato contro geni a caso +3.12, p 0.0009 -> SOSTENUTA
+
+=== DSRCT, bersagli DSRCT (secondario): campioni con almeno 1.000 cellule 6
+             tumore protocollo      n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM6035490  DSRCT-1     Nuclei   3899   195  -0.533  0.153       0.058    0.423         0.33  1.069      -0.045    1.827         0.05
+GSM6035492  DSRCT-4       Cold  13259   665  -0.657  0.223       0.033    1.830         0.01 -0.090      -0.002   -0.382         0.63
+GSM6035493  DSRCT-4     Nuclei   3685   185  -0.856  0.585       0.178    2.038         0.04  0.759       0.193    1.182         0.09
+GSM6035494  DSRCT-4       Warm   2346   116  -1.699  0.425      -0.074    1.855         0.07  1.020      -1.125    1.799         0.03
+GSM6035496  DSRCT-2     Nuclei   3908   195  -0.482 -0.069      -0.001   -0.306         0.63  0.381      -0.138    0.705         0.21
+GSM6035498  DSRCT-2       Cold  12920   645  -0.945  0.531       0.091    3.366         0.00  0.755      -0.001    2.303         0.00
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 5 campioni di 3 tumori
+  MBNL1: media +0.383 | positivi 5 su 5 | per tumore {'DSRCT-1': 0.153, 'DSRCT-2': 0.531, 'DSRCT-4': 0.411} | z combinato contro geni a caso +4.25, p 0.0000 -> SOSTENUTA
+  MBNL2: media +0.703 | positivi 4 su 5 | per tumore {'DSRCT-1': 1.069, 'DSRCT-2': 0.755, 'DSRCT-4': 0.563} | z combinato contro geni a caso +3.01, p 0.0013 -> SOSTENUTA
+
+=== osteosarcoma, bersagli Ewing (controllo): campioni con almeno 1.000 cellule 6
+                    tumore protocollo     n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM6035509  MDA-SA98-TIS02     Nuclei  5245   260  -0.039 -0.137       0.034   -1.528         0.93 -0.028       0.004   -0.320         0.63
+GSM6035510  MDA-SA98-TIS02       Warm  5660   285  -0.045  0.014       0.122   -1.063         0.87  0.176       0.411   -1.107         0.88
+GSM6035511            OS31     Nuclei  7903   395  -0.003  0.044       0.023    0.352         0.37  0.078       0.002    0.613         0.25
+GSM6035512            OS31       Warm  5902   295  -0.007  0.013       0.084   -0.763         0.76  0.151       0.162   -0.076         0.61
+GSM6035513             OS1     Nuclei  5092   255  -0.096 -0.048       0.021   -1.002         0.84  0.004       0.034   -0.302         0.59
+GSM6035514             OS1       Warm  6206   310  -0.680  0.189       0.165    0.147         0.40  0.311       0.496   -0.609         0.73
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 1 campioni di 1 tumori
+  -> NON VALUTABILE

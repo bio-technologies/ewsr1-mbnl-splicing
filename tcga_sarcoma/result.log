@@ -1,0 +1,37 @@
+pazienti con punteggio e tabella clinica: 224 
+
+                                                   altri 
+                                                      33 
+                            dedifferentiated liposarcoma 
+                                                      45 
+                                    leiomyosarcoma (lms) 
+                                                      98 
+                                        myxofibrosarcoma 
+                                                      24 
+pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma 
+                                                      24 
+tutti i sarcomi, semplice (224 tumori): MBNL1 -0.732, posizione 1 su 18125 (0.01%) | MBNL2 -0.375 (5.17%) | primi: MBNL1 -0.73, DBNDD2 -0.71, LMOD1 -0.71, MYH11 -0.70, PDLIM5 -0.70, CSRP1 -0.70, GYG1 -0.69, TAGLN -0.69
+(a) tipo di sarcoma fermo (224 tumori): MBNL1 -0.629, posizione 1 su 18125 (0.01%) | MBNL2 -0.337 (2.65%) | primi: MBNL1 -0.63, DBNDD2 -0.62, GYG1 -0.59, MYH11 -0.59, LMOD1 -0.59, TAGLN -0.58, PDLIM5 -0.58, CSRP1 -0.58
+(b) solo leiomiosarcomi (98 tumori): MBNL1 -0.619, posizione 139 su 18037 (0.77%) | MBNL2 -0.389 (7.38%) | primi: CBX7 -0.83, DBNDD2 -0.81, TP53TG5 -0.80, MYL9 -0.79, LIMS2 -0.79, HMCN2 -0.77, MYH11 -0.76, LMOD1 -0.75
+(c) non leiomiosarcomi, tipo fermo (126 tumori): MBNL1 -0.383, posizione 44 su 18125 (0.24%) | MBNL2 -0.180 (8.32%) | primi: HEPH -0.49, ECM1 -0.49, RNPEPL1 -0.47, DUSP23 -0.47, CADPS2 -0.46, C1S -0.46, SFRP4 -0.45, IGFBP7 -0.44
+    solo dedifferentiated liposarcoma (45 tumori): MBNL1 -0.309, posizione 971 su 17872 (5.43%) | MBNL2 -0.168 (13.36%) | primi: ANXA11 -0.67, SAT1 -0.66, RNPEPL1 -0.65, CYP1B1 -0.64, VWA5A -0.64, ACP5 -0.64, PIK3IP1 -0.63, CARD6 -0.63
+    solo myxofibrosarcoma (24 tumori): MBNL1 -0.262, posizione 2097 su 17859 (11.74%) | MBNL2 -0.309 (7.93%) | primi: PRTFDC1 -0.80, NHSL2 -0.76, GABRP -0.75, IGFBP7 -0.73, FOXS1 -0.69, TMEM200A -0.69, CADPS2 -0.68, ZNF25 -0.68
+    solo pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma (24 tumori): MBNL1 -0.361, posizione 1165 su 17728 (6.57%) | MBNL2 -0.032 (49.42%) | primi: TGFB1I1 -0.78, MRPS5 -0.77, SMYD2 -0.73, APLNR -0.72, THOC5 -0.72, MAP4K4 -0.71, PRIMPOL -0.71, GPN1 -0.70
+
+PROVA S3: pazienti 224 | decessi 87 | osservazione mediana 922 giorni
+validita': proliferazione (piu' alta): rischio x1.44 [1.13; 1.85] per ogni deviazione standard, z +2.91, p di permutazione a una coda 0.0018
+punteggio di montaggio (piu' alto = piu' 'da MBNL basso'): rischio x1.52 [1.20; 1.92] per ogni deviazione standard, z +3.52, p di permutazione a una coda 0.0006
+MBNL1 (piu' bassa): rischio x1.49 [1.14; 1.95] per ogni deviazione standard, z +2.88, p di permutazione a una coda 0.0038
+MBNL2 (piu' bassa), descrittivo: rischio x1.27 [1.00; 1.62] per ogni deviazione standard, z +1.93, p di permutazione a una coda 0.0294
+validita' PASSA | PROVA S3: VALE
+     coef exp(coef)      z Pr(>|z|)
+zs 0.3560    1.4275 2.8193   0.0048
+zp 0.2732    1.3142 2.1597   0.0308
+     coef exp(coef)      z Pr(>|z|)
+zm 0.4643    1.5908 3.2712   0.0011
+zp 0.4028    1.4961 3.2550   0.0011
+   altri (33 pazienti, 9 decessi): punteggio x2.35 (p 0.031) | MBNL1 bassa x1.91 (p 0.232)
+   dedifferentiated liposarcoma (45 pazienti, 21 decessi): punteggio x1.14 (p 0.657) | MBNL1 bassa x0.58 (p 0.271)
+   leiomyosarcoma (lms) (98 pazienti, 38 decessi): punteggio x1.57 (p 0.002) | MBNL1 bassa x1.58 (p 0.003)
+   myxofibrosarcoma (24 pazienti, 8 decessi): punteggio x1.24 (p 0.670) | MBNL1 bassa x1.11 (p 0.874)
+   pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma (24 pazienti, 11 decessi): punteggio x1.41 (p 0.548) | MBNL1 bassa x1.94 (p 0.217)

@@ -1,0 +1,160 @@
+{
+ "tabella": [
+  {
+   "studio": "SRP221999",
+   "tipo": "perdita",
+   "confronto": "BER, siRNA",
+   "eventi": 28,
+   "T": -5.021602758496742,
+   "S": -0.6684578439728454,
+   "p_neg": 1.4369059287675371e-05,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP221999",
+   "tipo": "perdita",
+   "confronto": "JN, siRNA",
+   "eventi": 30,
+   "T": -5.417212148967398,
+   "S": -0.7804018434582025,
+   "p_neg": 3.979680046166149e-06,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP396315",
+   "tipo": "perdita",
+   "confronto": "JN, shRNA",
+   "eventi": 28,
+   "T": -3.919845534665769,
+   "S": -0.5834809311757952,
+   "p_neg": 0.0002734510657386755,
+   "n_lato1": 4,
+   "n_ctrl": 5
+  },
+  {
+   "studio": "SRP396315",
+   "tipo": "inversa",
+   "confronto": "MeT-5A, EWSWT1+KTS-KTS",
+   "eventi": 28,
+   "T": 3.018295177157671,
+   "S": 0.25419946893703776,
+   "p_neg": 0.9972532793678072,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP396315",
+   "tipo": "inversa",
+   "confronto": "MeT-5A, EWSWT1+KTS",
+   "eventi": 27,
+   "T": 3.3576860104388695,
+   "S": 0.31790435301257436,
+   "p_neg": 0.9987848110297092,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP396315",
+   "tipo": "inversa",
+   "confronto": "MeT-5A, EWSWT1-KTS",
+   "eventi": 28,
+   "T": 2.146396215816245,
+   "S": 0.2107196019307442,
+   "p_neg": 0.979507631185594,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "perdita",
+   "confronto": "BER-DSRCT, shRNA dox",
+   "eventi": 28,
+   "T": -3.819918370014178,
+   "S": -0.36434650140965125,
+   "p_neg": 0.0003556416401084176,
+   "n_lato1": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "perdita",
+   "confronto": "BOD-DSRCT, shRNA dox",
+   "eventi": 27,
+   "T": -1.9096051305419413,
+   "S": -0.44240454499015475,
+   "p_neg": 0.03363823163205241,
+   "n_lato1": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "perdita",
+   "confronto": "JN-DSRCT-1, shRNA dox",
+   "eventi": 26,
+   "T": -2.454536133501211,
+   "S": -0.20764467776787746,
+   "p_neg": 0.010706762712537767,
+   "n_lato1": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "perdita",
+   "confronto": "SK-DSRCT2, shRNA dox",
+   "eventi": 28,
+   "T": -2.6363035789949176,
+   "S": -0.22525365739053185,
+   "p_neg": 0.006862344882283363,
+   "n_lato1": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "inversa",
+   "confronto": "LP9, E+/-KTS",
+   "eventi": 26,
+   "T": 2.112345604778118,
+   "S": 0.1500095664345236,
+   "p_neg": 0.9775911568700792,
+   "n_lato1": 2,
+   "n_ctrl": 4
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "inversa",
+   "confronto": "LP9, E+KTS",
+   "eventi": 28,
+   "T": 1.4961998206022966,
+   "S": 0.16654577182463856,
+   "p_neg": 0.9268998114965254,
+   "n_lato1": 2,
+   "n_ctrl": 4
+  },
+  {
+   "studio": "SRP480141",
+   "tipo": "inversa",
+   "confronto": "LP9, E-KTS",
+   "eventi": 26,
+   "T": 0.20548220359363048,
+   "S": 0.06579448734631956,
+   "p_neg": 0.5805702911318662,
+   "n_lato1": 2,
+   "n_ctrl": 4
+  },
+  {
+   "studio": "SRP509744",
+   "tipo": "perdita",
+   "confronto": "JN, siRNA",
+   "eventi": 30,
+   "T": -1.0377334614662175,
+   "S": -0.06306484446325317,
+   "p_neg": 0.15398493397753002,
+   "n_lato1": 3,
+   "n_ctrl": 3
+  }
+ ],
+ "z_studi_perdita": -5.647959816583614,
+ "confermata": true
+}

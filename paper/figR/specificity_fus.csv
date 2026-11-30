@@ -1,0 +1,51 @@
+ordine,gruppo,classe,S,studio
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-1.049929918042055,SRP185614
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.11820205703173879,SRP278407
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.18382771382252241,SRP278407
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-1.5220968270908244,SRP201842
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.9631690387837515,SRP201842
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.4200474465918191,SRP291297
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-1.0686122198007142,SRP316026
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.9729676522508086,SRP300739
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.6434449674084933,SRP300739
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-1.1281291802750952,SRP300739
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.16826926511437446,SRP339581
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.7138182553901631,SRP347456
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-1.0086573444932307,SRP438234
+1,"EWSR1::FLI1, Ewing sarcoma","EWSR1, small round cell",-0.41597099076508803,SRP419970
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.6684578439728454,SRP221999
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.7804018434582025,SRP221999
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.5834809311757952,SRP396315
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.36434650140965125,SRP480141
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.44240454499015475,SRP480141
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.20764467776787746,SRP480141
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.22525365739053185,SRP480141
+2,"EWSR1::WT1, DSRCT","EWSR1, small round cell",-0.06306484446325317,SRP509744
+3,"EWSR1::ATF1, clear cell sarcoma",other sarcomas,-0.20041674678217436,SRP328539
+3,"EWSR1::ATF1, clear cell sarcoma",other sarcomas,-0.5722209611335527,SRP474482
+4,"ASPSCR1::TFE3, alveolar soft part sarcoma",other sarcomas,-0.26841099069531643,SRP295482
+4,"ASPSCR1::TFE3, alveolar soft part sarcoma",other sarcomas,-0.35514263118534867,SRP295485
+4,"ASPSCR1::TFE3, alveolar soft part sarcoma",other sarcomas,-0.024151458948265373,SRP402135
+4,"ASPSCR1::TFE3, alveolar soft part sarcoma",other sarcomas,-0.1532548281446101,SRP445817
+5,"PAX3::FOXO1, alveolar rhabdomyosarcoma",other sarcomas,-0.17712213854363779,ERP117094
+5,"PAX3::FOXO1, alveolar rhabdomyosarcoma",other sarcomas,-0.20756310341631162,SRP427877
+5,"PAX3::FOXO1, alveolar rhabdomyosarcoma",other sarcomas,-0.37924599766600475,SRP427877
+6,"SS18::SSX, synovial sarcoma",other sarcomas,0.15695978689762025,SRP126663
+6,"SS18::SSX, synovial sarcoma",other sarcomas,0.14835798126535965,SRP126663
+6,"SS18::SSX, synovial sarcoma",other sarcomas,-0.22472743798041966,SRP126663
+6,"SS18::SSX, synovial sarcoma",other sarcomas,-0.5775090652164035,SRP568902
+6,"SS18::SSX, synovial sarcoma",other sarcomas,-0.8098784469145249,SRP568902
+7,"FUS::DDIT3, myxoid liposarcoma",other sarcomas,-0.046698886454963985,SRP337871
+7,"FUS::DDIT3, myxoid liposarcoma",other sarcomas,-0.04963999929540025,SRP327483
+7,"FUS::DDIT3, myxoid liposarcoma",other sarcomas,-0.04044698961513136,SRP327483
+7,"FUS::DDIT3, myxoid liposarcoma",other sarcomas,-0.01621071935201294,SRP327483
+8,"RUNX1::RUNX1T1, acute myeloid leukemia",leukemia and carcinoma,-0.14077702674829434,SRP291095
+8,"RUNX1::RUNX1T1, acute myeloid leukemia",leukemia and carcinoma,0.07767666455637078,SRP268835
+8,"RUNX1::RUNX1T1, acute myeloid leukemia",leukemia and carcinoma,-0.12800277195918305,SRP601296
+8,"RUNX1::RUNX1T1, acute myeloid leukemia",leukemia and carcinoma,-0.37565892085318575,SRP601296
+9,"PML::RARA, acute promyelocytic leukemia",leukemia and carcinoma,-0.7905679471312651,SRP186203
+10,"KMT2A::AFF1, infant leukemia model",leukemia and carcinoma,0.14252428070841955,SRP293797
+11,"TMPRSS2::ERG, prostate cancer",leukemia and carcinoma,-0.32379734019748513,SRP132915
+11,"TMPRSS2::ERG, prostate cancer",leukemia and carcinoma,0.0682337589722569,SRP562704
+12,"Cells without the fusion, same guide RNA",control,-0.05862695897345967,SRP427877
+12,"Cells without the fusion, same guide RNA",control,-0.008060014139298018,SRP427877

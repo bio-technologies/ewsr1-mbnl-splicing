@@ -1,0 +1,53 @@
+== i 18 campioni della curva
+        run   dose  eventi  pannello  MBNL1  MBNL2
+SRR22906057    0.0      30     0.617 -2.183 -5.211
+SRR22906063    0.0      31     0.557 -2.847 -5.970
+SRR22906069    0.0      26     0.555 -2.683 -5.908
+SRR22906056  100.0      31     0.545 -2.164 -5.338
+SRR22906062  100.0      30     0.577 -2.021 -5.693
+SRR22906068  100.0      24     0.507 -3.163 -5.536
+SRR22906055  170.0      31     0.455 -1.507 -5.567
+SRR22906061  170.0      31     0.492 -1.367 -5.618
+SRR22906067  170.0      29     0.497 -1.880 -5.555
+SRR22906054  250.0      31     0.400 -0.720 -5.597
+SRR22906060  250.0      30     0.388 -0.701 -5.917
+SRR22906066  250.0      31     0.439 -1.039 -5.602
+SRR22906053  280.0      29     0.318 -0.366 -5.225
+SRR22906059  280.0      30     0.363 -0.493 -5.563
+SRR22906065  280.0      30     0.357 -0.822 -5.509
+SRR22906052 1000.0      28     0.333  0.162 -5.568
+SRR22906058 1000.0      30     0.323  0.307 -5.548
+SRR22906064 1000.0      27     0.320  0.481 -4.683
+
+== media per dose
+        pannello  MBNL1  MBNL2
+dose                          
+0.0        0.576 -2.571 -5.697
+100.0      0.543 -2.449 -5.522
+170.0      0.481 -1.585 -5.580
+250.0      0.409 -0.820 -5.705
+280.0      0.346 -0.560 -5.432
+1000.0     0.325  0.316 -5.266
+
+== validita' della curva (18 campioni)
+  dose - pannello: -0.956 (serve <= -0,70) | dose - MBNL1: +0.956 (serve >= +0,70)
+  -> PASSA
+
+== taratura nelle unita' di S
+ dose      S  dMBNL1
+  100 -0.407   0.122
+  170 -0.770   0.986
+  250 -1.229   1.751
+  280 -1.498   2.011
+ 1000 -1.753   2.887
+  k = -0.6715 di S per ogni log2 di MBNL1 (5 dosi; correlazione -1.000)
+  dose massima: MBNL1 x 7.4 rispetto a dose 0
+  lo spostamento che vediamo nel Ewing (S = -0.84) corrisponde a +1.25 log2 di MBNL1, cioe' 2.4 volte
+  lo spostamento che vediamo nel DSRCT (S = -0.4) corrisponde a +0.60 log2 di MBNL1, cioe' 1.5 volte
+
+== nuovo screening: 13993 confronti. Residuo tarato R' = S - k x variazione di MBNL1
+  mediana generale -0.0087
+  controllo negativo (MBNL spento, 4): R' mediano -0.0066 -> PASSA
+  controllo positivo (ripetizioni espanse, 6): R' positivo in 4 su 6 -> PASSA
+
+  controlli superati: la classifica si legge (vedi results/calibration_words.csv)

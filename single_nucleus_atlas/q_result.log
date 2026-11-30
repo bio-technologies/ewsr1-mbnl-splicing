@@ -1,0 +1,43 @@
+
+=== REPLICA St. Jude: EWING, bersagli Ewing (CRITERIO): campioni con almeno 1.000 cellule 6
+              tumore protocollo      n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM8890394  SJ001321     Nuclei  14175   710  -0.589  0.245      -0.019    1.087         0.02  0.570      -0.065    2.647         0.00
+GSM8890395  SJ049193     Nuclei   2397   120  -0.177 -0.168       0.018   -0.776         0.78  0.278      -0.175    0.471         0.17
+GSM8890396  SJ049193     Nuclei   6287   315  -0.128  0.116      -0.011    0.989         0.17 -0.051       0.029   -0.344         0.67
+GSM8890397  SJ063826     Nuclei   3224   160  -0.207 -0.243       0.108   -1.260         0.87 -0.078       0.089   -0.693         0.70
+GSM8890398  SJ063829     Nuclei   9009   450  -0.256  0.026       0.009    0.118         0.44  0.049      -0.023    0.424         0.37
+GSM8890399  SJ063834     Nuclei  11723   585  -0.154  0.026       0.000    0.224         0.37  0.130      -0.056    0.992         0.14
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 1 campioni di 1 tumori
+  -> NON VALUTABILE
+
+=== REPLICA St. Jude: DSRCT, bersagli DSRCT: campioni con almeno 1.000 cellule 1
+              tumore protocollo      n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM8890443  SJ049192     Nuclei  10615   530  -0.407  0.315       0.066    1.419         0.01  0.485       0.025    2.123          0.0
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 0 campioni di 0 tumori
+  -> NON VALUTABILE
+
+=== REPLICA St. Jude: osteosarcoma, bersagli Ewing (controllo): campioni con almeno 1.000 cellule 21
+              tumore protocollo      n  n_lo  tenuti  MBNL1  caso_MBNL1  z_MBNL1  quota_MBNL1  MBNL2  caso_MBNL2  z_MBNL2  quota_MBNL2
+GSM8890407  SJ001108     Nuclei   8741   435  -0.034  0.005      -0.005    0.097         0.50 -0.023       0.002   -0.168         0.63
+GSM8890408  SJ001112     Nuclei   8748   438  -0.115  0.012       0.010    0.031         0.52 -0.002      -0.034    0.223         0.40
+GSM8890409  SJ003939     Nuclei   7045   350   0.011  0.024      -0.021    0.260         0.39 -0.021      -0.008   -0.046         0.55
+GSM8890411  SJ010929     Nuclei   5334   265  -0.317  0.180       0.030    1.153         0.16  0.079       0.042    0.327         0.40
+GSM8890412  SJ012409     Nuclei   6285   315  -0.187  0.006       0.025   -0.152         0.57  0.011       0.020   -0.042         0.50
+GSM8890414  SJ013769     Nuclei  11512   575  -0.061  0.044      -0.008    0.912         0.14 -0.015      -0.005   -0.123         0.50
+GSM8890415  SJ016015     Nuclei  23798  1190   0.014  0.017      -0.001    0.384         0.36  0.001       0.001    0.002         0.49
+GSM8890417  SJ030101     Nuclei   3333   165  -0.082 -0.045       0.011   -0.547         0.70  0.008       0.020   -0.069         0.58
+GSM8890418  SJ030279     Nuclei   4535   225  -0.121  0.014       0.004    0.104         0.41 -0.022      -0.002   -0.165         0.57
+GSM8890419  SJ030441     Nuclei   1426    70  -0.070 -0.015       0.028   -0.198         0.64 -0.152       0.084   -0.512         0.69
+GSM8890420  SJ046149     Nuclei   2955   150  -0.978  0.084       0.058    0.159         0.43 -0.072       0.080   -0.510         0.72
+GSM8890421  SJ063819     Nuclei   6090   305  -0.084 -0.031       0.004   -0.364         0.61 -0.060       0.011   -0.265         0.61
+GSM8890437  SJ001105     Nuclei   4905   245  -0.088 -0.004      -0.037    0.200         0.40 -0.406      -0.019   -0.650         0.80
+GSM8890438  SJ013768     Nuclei   3298   165   0.042 -0.014       0.001   -0.071         0.55 -0.005      -0.006    0.002         0.54
+GSM8890442  SJ063833     Nuclei   7241   360  -0.097 -0.032      -0.008   -0.275         0.66  0.032      -0.019    0.250         0.40
+GSM8890444  SJ001107     Nuclei   5128   255   0.035  0.026      -0.014    0.271         0.39 -0.025      -0.006   -0.081         0.57
+GSM8890445  SJ001116     Nuclei   6565   330  -0.054  0.010       0.032   -0.252         0.61 -0.009       0.011   -0.082         0.55
+GSM8890448  SJ030605     Nuclei   2590   130   0.030  0.013      -0.047    0.294         0.43 -0.018      -0.017   -0.001         0.55
+GSM8890450  SJ030272     Nuclei   1071    55  -0.094 -0.020      -0.020   -0.000         0.55 -0.553      -0.327   -0.132         0.64
+GSM8890452  SJ063833     Nuclei   9288   465  -0.026 -0.010       0.005   -0.215         0.60 -0.025      -0.015   -0.060         0.50
+GSM8890453  SJ001132     Nuclei   2930   145  -0.083 -0.009      -0.049    0.243         0.42  0.027       0.014    0.050         0.41
+  validi (bersagli tenuti da parte <= -0,5 e almeno 50 cellule spente): 1 campioni di 1 tumori
+  -> NON VALUTABILE

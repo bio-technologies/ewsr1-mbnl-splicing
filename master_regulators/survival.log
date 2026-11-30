@@ -1,0 +1,14 @@
+
+=== MBNL2 ===
+A (GSE17679): 32 pazienti, 16 decessi | alto contro basso: rischio x0.40 [0.14; 1.12], p di Wald 0.081 | vivi a 5 anni: basso 33%, alto 69%
+B (GSE63155): 46 pazienti, 14 decessi | alto contro basso: rischio x0.83 [0.29; 2.36], p di Wald 0.721 | vivi a 5 anni: basso 67%, alto 73%
+C (GSE63156): 39 pazienti, 11 decessi | alto contro basso: rischio x0.27 [0.07; 1.02], p di Wald 0.054 | vivi a 5 anni: basso 59%, alto 94%
+D (ICGC): 54 pazienti, 26 decessi | alto contro basso: rischio x0.79 [0.36; 1.71], p di Wald 0.548 | vivi a 5 anni: basso 55%, alto 59%
+insieme: 171 pazienti, 67 decessi | Stouffer z -2.31, p 0.0206 | log-rank stratificato p 0.0254 | rischio x0.58 [0.35; 0.94] | vivi a 5 anni: basso 56%, alto 72%
+
+=== MBNL1 ===
+A (GSE17679): 32 pazienti, 16 decessi | alto contro basso: rischio x0.91 [0.34; 2.42], p di Wald 0.847 | vivi a 5 anni: basso 49%, alto 55%
+B (GSE63155): 46 pazienti, 14 decessi | alto contro basso: rischio x0.99 [0.34; 2.86], p di Wald 0.989 | vivi a 5 anni: basso 70%, alto 72%
+C (GSE63156): 39 pazienti, 11 decessi | alto contro basso: rischio x1.17 [0.36; 3.85], p di Wald 0.795 | vivi a 5 anni: basso 74%, alto 78%
+D (ICGC): 54 pazienti, 26 decessi | alto contro basso: rischio x0.98 [0.46; 2.12], p di Wald 0.964 | vivi a 5 anni: basso 58%, alto 56%
+insieme: 171 pazienti, 67 decessi | Stouffer z 0.00, p 0.9971 | log-rank stratificato p 0.9811 | rischio x0.99 [0.61; 1.61] | vivi a 5 anni: basso 63%, alto 65%

@@ -1,0 +1,39 @@
+corse 114 | senza misura: 0 []
+
+ESPERIMENTI DEL VERDETTO (lato 1 = fusione spenta, lato 2 = fusione accesa; T e S negativi = verso la forma adulta)
+   studio                                                                  esperimento          n  esoni      T  p_neg      S  verso_adulto      giunzione      K  NR0B1  NKX2_2  MBNL1  MBNL2  divisione  valido
+SRP273158                                                            A673, siRNA, 72 h 2 contro 2     25 -1.162  0.128 -0.190            15 EWSR1e7-FLI1e6 -0.867 -2.132  -1.212 -0.543  1.556     -1.438    True
+SRP316442               A673, shRNA con vettore vuoto contro shRNA con EWS/FLI rimessa 3 contro 3     28 -4.879  0.000 -0.428            24 EWSR1e7-FLI1e7 -5.652 -0.684  -1.072  0.932  0.806     -0.325    True
+SRP340258                                                                 A673, esiRNA 2 contro 2     25 -2.378  0.013 -0.281            15 EWSR1e7-FLI1e6 -0.609 -1.954  -1.333  0.117  1.309     -0.209    True
+SRP433058                                  A673, shRNA inducibile (sh908), doxiciclina 3 contro 3     28 -0.213  0.416  0.050            16 EWSR1e7-FLI1e6 -0.099  0.503  -0.119  0.143 -0.031     -0.132    True
+SRP505795                                              A673, CRISPR (sgFLI1), 7 giorni 4 contro 2     13 -2.784  0.008 -0.706            11 EWSR1e7-FLI1e6  0.194 -2.164  -2.343  1.048  1.897     -0.206   False
+SRP505795                                            EWS502, degradazione (dTAG), 24 h 3 contro 3     16 -1.068  0.151 -0.087             9 EWSR1e7-FLI1e5 -0.193 -2.450  -0.564 -0.146  0.703     -0.740    True
+SRP650013 CHP-100, shRNA con vettore vuoto contro shRNA di controllo e EWS/FLI rimessa 3 contro 6     30 -2.623  0.007 -0.344            22 EWSR1e7-FLI1e7 -5.318 -3.309  -2.001  0.482  1.728     -0.657    True
+SRP665172                         A673 (Asp14), shRNA inducibile, 7 giorni, RNA totale 3 contro 3     14 -2.940  0.006 -1.856            11 EWSR1e7-FLI1e6 -6.621 -2.512  -1.921  1.773  2.015     -0.802    True
+   SRP665172, lato spento secondo il trascritto di fusione: X (titolo knockdown)
+
+A PARTE (senza verdetto; nelle accensioni lato 1 = fusione espressa: atteso T > 0)
+                                                                 tipo    studio                                                      esperimento          n  esoni      T  p_neg      S  verso_adulto       giunzione      K  NR0B1  NKX2_2  MBNL1  MBNL2  divisione  valido
+a parte: secondo esperimento della stessa linea e dello stesso studio SRP505795                          A673-dHALO, degradazione (VH0032), 24 h 3 contro 3     19 -0.940  0.180 -0.121             8  EWSR1e7-FLI1e6  0.009 -0.658  -0.845 -0.382  0.305     -0.248   False
+                                        a parte: un campione per lato SRP169096                                  Ews1 (coltura da tumore), shRNA 1 contro 1     25 -2.950  0.003 -0.531            20  EWSR1e7-FLI1e5 -1.352 -2.078  -0.625  0.641  1.752     -3.651    True
+                                        a parte: un campione per lato SRP169096                                  Ews2 (coltura da tumore), shRNA 1 contro 1     24 -2.639  0.007 -0.387            17 EWSR1e10-FLI1e6 -0.218 -3.204  -2.182  0.126  1.005     -1.726    True
+                a parte: fusione espressa in cellule che non la hanno SRP316582   HEK-293EBNA, EWS/FLI espressa (714) contro vettore vuoto (197) 3 contro 3     30  0.039  0.515  0.008            15  EWSR1e7-FLI1e7  7.187  3.046  -0.041 -0.071 -0.233     -0.018   False
+                a parte: fusione espressa in cellule che non la hanno SRP273158 HEK293T, EWS-FLI1 espressa da plasmide contro siRNA di controllo 3 contro 3     30 -1.171  0.125 -0.128            18  EWSR1e7-FLI1e6  7.839  0.090  -0.561 -0.340 -0.538     -0.158   False
+
+VERDETTO: esperimenti validi 7 su 8 | studi 7 | T < 0 in 7 su 7 (100%) | S mediano -0.281 | z per studio -5.18 (p a una coda 1.1e-07)
+   -> CONFERMA (attesi: almeno 6 esperimenti di 4 studi, T < 0 in almeno l'80%, S mediano <= -0,25, p < 0,01)
+   non validi: SRP505795 A673, CRISPR (sgFLI1), 7 giorni (K +0.19, NR0B1 -2.16, S -0.71)
+
+CONTO COMPLESSIVO (i 14 della raccolta fissata prima, i 4 dei due studi misurati dopo, gli esperimenti validi di questa prova): 25 esperimenti di 19 studi | T < 0 in 25 | S mediano -0.428
+                   esperimenti  negativi  S_mediano
+gruppo                                             
+i 14                        14        14     -0.838
+i 4 dei due studi            4         4     -0.396
+prova EST                    7         7     -0.281
+
+descrittivo (7 esperimenti validi con espressione): S contro variazione di MBNL1, Spearman -0.75 | contro MBNL2 -0.75
+   MBNL2 aumenta in 6 su 7 (mediana +1.31) | MBNL1 aumenta in 5 su 7 (mediana +0.14)
+   quota di S spiegata dalla quantita' di MBNL1 (pendenza -0,591): A673 -1.69, A673 1.29, A673 0.25, A673 -1.70, EWS502 -1.00, CHP-100 0.83, A673 0.56
+doppioni fra gli studi di questa prova: 0 
+
+doppioni (stesso numero di letture di una corsa di un altro studio): 0 

@@ -1,0 +1,16 @@
+fusione,tipo,studio,linea,id,nota
+MLL-AF4,perdita,SRP082679,SEM,72856,siRNA contro MLL-AF4
+RUNX1-RUNX1T1,perdita,SRP035930,Kasumi-1,28323,siRNA contro RUNX1-ETO
+RUNX1-EVI1,perdita,SRP090333,SKH-1,74937,fusione t(3;21) non nell elenco ma trovata dal titolo; 10 giorni contro mismatch 10 giorni
+PAX3-FOXO1,perdita,SRP077230,RMS,66547,shRNA inducibile 1 contro 1
+SS18-SSX,perdita,SRP140586,sinoviale,129743,shSS18-SSX1 contro DMSO
+BCR-ABL1,accensione,SRP075717,progenitori del cordone,64563,BCR-ABL contro vettore
+ETV6-RUNX1,accensione,ERP106519,cellule B da staminali,10948,stessa popolazione IL7R+
+TMPRSS2-ERG,accensione,SRP132915,LNCaP,124483,ERG contro vettore vuoto
+BCR-ABL1,inibitore,SRP048701,KCL-22 imatinib,35840,
+BCR-ABL1,inibitore,SRP048701,KCL-22 nilotinib,35841,
+BCR-ABL1,inibitore,SRP048701,KCL-22 GNF-2,35842,
+MLL,inibitore,SRP187053,menina VTP-50469,166800,
+MLL,inibitore,SRP214853,MV4;11 DOT1L,174717,
+MLL,inibitore,SRP181136,DOT1L EPZ-5676,161709,
+MLL,inibitore,SRP181136,menina BAY-155,161708,

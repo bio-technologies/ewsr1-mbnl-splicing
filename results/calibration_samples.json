@@ -1,0 +1,110 @@
+[
+{
+"gsm": "GSM6900476",
+"tit": "HEK293 cell, Doxycyline 0 ng/ml, rep1",
+"srx": "SRX18863548",
+"run": "SRR22906069"
+},
+{
+"gsm": "GSM6900477",
+"tit": "HEK293 cell, Doxycyline 100 ng/ml, rep1",
+"srx": "SRX18863549",
+"run": "SRR22906068"
+},
+{
+"gsm": "GSM6900478",
+"tit": "HEK293 cell, Doxycyline 170 ng/ml, rep1",
+"srx": "SRX18863550",
+"run": "SRR22906067"
+},
+{
+"gsm": "GSM6900479",
+"tit": "HEK293 cell, Doxycyline 250 ng/ml, rep1",
+"srx": "SRX18863551",
+"run": "SRR22906066"
+},
+{
+"gsm": "GSM6900480",
+"tit": "HEK293 cell, Doxycyline 280 ng/ml, rep1",
+"srx": "SRX18863552",
+"run": "SRR22906065"
+},
+{
+"gsm": "GSM6900481",
+"tit": "HEK293 cell, Doxycyline 1000 ng/ml, rep1",
+"srx": "SRX18863553",
+"run": "SRR22906064"
+},
+{
+"gsm": "GSM6900482",
+"tit": "HEK293 cell, Doxycyline 0 ng/ml, rep2",
+"srx": "SRX18863554",
+"run": "SRR22906063"
+},
+{
+"gsm": "GSM6900483",
+"tit": "HEK293 cell, Doxycyline 100 ng/ml, rep2",
+"srx": "SRX18863555",
+"run": "SRR22906062"
+},
+{
+"gsm": "GSM6900484",
+"tit": "HEK293 cell, Doxycyline 170 ng/ml, rep2",
+"srx": "SRX18863556",
+"run": "SRR22906061"
+},
+{
+"gsm": "GSM6900485",
+"tit": "HEK293 cell, Doxycyline 250 ng/ml, rep2",
+"srx": "SRX18863557",
+"run": "SRR22906060"
+},
+{
+"gsm": "GSM6900486",
+"tit": "HEK293 cell, Doxycyline 280 ng/ml, rep2",
+"srx": "SRX18863558",
+"run": "SRR22906059"
+},
+{
+"gsm": "GSM6900487",
+"tit": "HEK293 cell, Doxycyline 1000 ng/ml, rep2",
+"srx": "SRX18863559",
+"run": "SRR22906058"
+},
+{
+"gsm": "GSM6900488",
+"tit": "HEK293 cell, Doxycyline 0 ng/ml, rep3",
+"srx": "SRX18863560",
+"run": "SRR22906057"
+},
+{
+"gsm": "GSM6900489",
+"tit": "HEK293 cell, Doxycyline 100 ng/ml, rep3",
+"srx": "SRX18863561",
+"run": "SRR22906056"
+},
+{
+"gsm": "GSM6900490",
+"tit": "HEK293 cell, Doxycyline 170 ng/ml, rep3",
+"srx": "SRX18863562",
+"run": "SRR22906055"
+},
+{
+"gsm": "GSM6900491",
+"tit": "HEK293 cell, Doxycyline 250 ng/ml, rep3",
+"srx": "SRX18863563",
+"run": "SRR22906054"
+},
+{
+"gsm": "GSM6900492",
+"tit": "HEK293 cell, Doxycyline 280 ng/ml, rep3",
+"srx": "SRX18863564",
+"run": "SRR22906053"
+},
+{
+"gsm": "GSM6900493",
+"tit": "HEK293 cell, Doxycyline 1000 ng/ml, rep3",
+"srx": "SRX18863565",
+"run": "SRR22906052"
+}
+]

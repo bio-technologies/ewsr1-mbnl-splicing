@@ -1,0 +1,29 @@
+serie	studio	etichetta	esperimenti	motivo
+GSE141493	SRP234742	fuori		spenti KLF15, NKX2-2, TCF4; la fusione non è toccata
+GSE156387	SRP277893	fuori		spenti KDM5A e PHF2; la fusione non è toccata
+GSE150777	SRP262164	ammesso; a parte	EWIma1 siEF1 contro siCT (2 contro 2); espressa: EWIma1 contro MSC_Pat_SPC	modello ingegnerizzato con la traslocazione; hMPC con la fusione differiscono dal controllo anche per TP53 e CDKN2A: non usati
+GSE148494	SRP256218	fuori		spento HOXD13 (e RNA nascente); la fusione non è toccata
+GSE141888	SRP237320	a parte	espressa: tumori nel topo da hMSLC con EWSR1-FLI1 contro controllo (linfomi, 2 contro 2)	fusione espressa in cellule che non la hanno; tessuti tumorali, non colture
+GSE160898		già misurato		superserie: GSE160895-7 (SRP291297, fra i 14), GSE173376 (SRP316442, prova EST), GSE173414 (SRP316582, a parte)
+GSE116492	SRP151746	fuori		STAG2 tolto; la fusione non è toccata
+GSE125529	SRP181669	a parte	espressa: hMPro con EWS-FLI1 inducibile contro vettore, passaggio p8, senza libreria di ORF	fusione espressa in cellule che non la hanno
+GSE150244	SRP261076	fuori		TRIM8 degradato; EWS/FLI in più in cellule di Ewing che la hanno già (TC71)
+GSE171205	SRP312797	fuori		cellule singole
+GSE173185	SRP316026	già misurato		sottoserie GSE173183 = SRP316026, fra i 14 (A673, shRNA contro ri-espressione)
+GSE184679	SRP338430	fuori		spento FEZF1; la fusione non è toccata
+GSE232739		ammesso	A673: shRNA inducibile contro la fusione, doxiciclina 72 ore (EF low) contro non trattate (EF high), 3 contro 3	
+GSE231453		a parte	A673 (shA673-1c): doxiciclina 4 giorni, tempo 0 (3) contro tempo 0 senza doxiciclina della serie GSE198177 (stesso laboratorio)	nella serie non c'è un controllo senza spegnimento; il controllo sta in un'altra serie: riportato a parte
+GSE243183		ammesso	TC-32, TC-71, A673: siFLI1 contro siNeg, 3 contro 3 per linea	superserie GSE243184: da controllare ES-5838 con siERG
+GSE243279		fuori		ETS1 espresso; la fusione non è toccata
+GSE185132	SRP339581	già misurato		sottoserie GSE185130 = SRP339581, fra i 14 (TC71, iEF contro iLuc)
+GSE194374		a parte	espressa: U2OS con mCherry-EWS-FLI1 contro U2OS normali, 3 contro 3	A673 con LY2835219: farmaco, fuori
+GSE232072		a parte	espressa: U2OS con mCherry-EWS-FLI1 contro U2OS con mCherry, 3 contro 3	mutanti e farmaco fuori; stesso laboratorio di GSE194374
+GSE249578		ammesso	A673: shRNA contro la fusione con vettore vuoto (KD) contro lo stesso con EWS::FLI rimessa (wtEF), 3 contro 3	costrutti DBD e DBD+ sono mutanti: fuori
+GSE268944		ammesso	TTC-466 (EWSR1::ERG): shRNA contro la fusione con vettore vuoto (KD) contro lo stesso con la fusione rimessa (wtEF), 3 contro 3	costrutti DBD e DBD+ fuori
+GSE246854		fuori		spento KCNA2; la fusione non è toccata
+GSE272957		a parte	espressa: tre linee hMSLC con EWS-FLI1 contro lentivirus di controllo, 2 contro 2 per linea	sottoserie di GSE272960
+GSE272960		già contato		superserie di GSE272957
+GSE211743		fuori		negli RNA-seq sono spenti KDM6A e KDM6B; la fusione non è toccata
+GSE267223		fuori		STAG2, STAG1, EZH2, SUZ12 tolti; la fusione non è toccata
+GSE263234		a parte	espressa: 293T senza ARID1A con ARID1A rimessa, EWS-FLI1 contro vettore vuoto, 2 contro 2	
+GSE214257		fuori		farmaco YK-4-279 e DHX9 spento; la fusione non è toccata

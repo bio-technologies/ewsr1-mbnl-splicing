@@ -1,0 +1,44 @@
+origine,fusione,studio,esperimento,esoni,T,S,p_neg,validita,z
+già riportati (26),EWSR1::ATF1,SRP328539,"DTC1, siRNA",30,-1.996082,-0.200417,0.027696,non controllata,-1.915794
+già riportati (26),EWSR1::ATF1,SRP474482,siRNA,28,-3.333628,-0.572221,0.001249,non controllata,-3.023517
+già riportati (26),FUS::DDIT3,SRP337871,"MLS402-91, siRNA",28,-0.80044,-0.046699,0.215221,non controllata,-0.788434
+già riportati (26),FUS::DDIT3,SRP327483,"1765, shRNA",24,-0.974482,-0.04964,0.169978,non controllata,-0.954252
+già riportati (26),FUS::DDIT3,SRP327483,"1BD5, shRNA",23,0.380096,-0.040447,0.64624,non controllata,0.37519
+già riportati (26),FUS::DDIT3,SRP327483,"3AA3, shRNA",25,0.546171,-0.016211,0.705005,non controllata,0.538851
+già riportati (26),SS18::SSX,SRP126663,"Aska, shRNA",28,0.542884,0.15696,0.704168,non controllata,0.536427
+già riportati (26),SS18::SSX,SRP126663,"HSSY2, shRNA",25,1.186576,0.148358,0.876496,non controllata,1.157646
+già riportati (26),SS18::SSX,SRP126663,"SYO1, shRNA",24,-2.386742,-0.224727,0.012805,non controllata,-2.232066
+già riportati (26),SS18::SSX,SRP568902,"HSSY, CRISPR",16,-1.610779,-0.577509,0.064033,non controllata,-1.521773
+già riportati (26),SS18::SSX,SRP568902,"SYOI, CRISPR",18,-4.065517,-0.809878,0.000402,non controllata,-3.351221
+già riportati (26),PAX3::FOXO1,ERP117094,"RH4, shRNA",29,-1.148944,-0.177122,0.13015,non controllata,-1.125683
+già riportati (26),PAX3::FOXO1,SRP427877,"RH4, CRISPR",29,-1.957406,-0.207563,0.030168,non controllata,-1.878334
+già riportati (26),PAX3::FOXO1,SRP427877,"RH41, CRISPR",26,-4.633336,-0.379246,4.8e-05,non controllata,-3.899518
+già riportati (26),ASPSCR1::TFE3,SRP295482,"ASPS1, siRNA",31,-2.008765,-0.268411,0.026818,non controllata,-1.929762
+già riportati (26),ASPSCR1::TFE3,SRP295485,"FU-UR-1, shRNA",25,-3.350688,-0.355143,0.00133,non controllata,-3.004424
+già riportati (26),ASPSCR1::TFE3,SRP402135,"ASPS1, siRNA (2)",27,-0.739094,-0.024151,0.233235,non controllata,-0.728233
+già riportati (26),ASPSCR1::TFE3,SRP445817,"ASPS-KY, degradazione 24 h",30,-0.271852,-0.153255,0.393831,non controllata,-0.269348
+già riportati (26),RUNX1::RUNX1T1,SRP291095,"Kasumi-1, siRNA",24,-1.447018,-0.140777,0.080692,non controllata,-1.40043
+già riportati (26),RUNX1::RUNX1T1,SRP268835,"Kasumi-1, degradazione 24 h",23,0.899327,0.077677,0.810892,non controllata,0.881186
+già riportati (26),RUNX1::RUNX1T1,SRP601296,"Kasumi-1, siRNA (LNP), giorno 3",26,-1.049632,-0.128003,0.151964,non controllata,-1.028045
+già riportati (26),RUNX1::RUNX1T1,SRP601296,"SKNO-1, siRNA (LNP), giorno 3",25,-2.558844,-0.375659,0.008615,non controllata,-2.381749
+già riportati (26),PML::RARA,SRP186203,"NB4, shRNA",27,-2.755553,-0.790568,0.005281,non controllata,-2.556889
+già riportati (26),TMPRSS2::ERG,SRP132915,"VCaP, shRNA",24,-1.61204,-0.323797,0.060296,non controllata,-1.552293
+già riportati (26),TMPRSS2::ERG,SRP562704,"VCaP, siRNA",27,0.380725,0.068234,0.64675,non controllata,0.37656
+ricerca a tappeto,ASPSCR1::TFE3,SRP505949,"s-TFE, fusione tolta (CRISPR)",30,-0.331041,0.058903,0.371497,non verificabile (ASPSCR1 -0.21),-0.327891
+ricerca a tappeto,ASPSCR1::TFE3,SRP505949,"FU-UR-1, shRNA inducibile",29,0.916733,0.128214,0.816444,non verificabile (TFE3 -0.22),0.901896
+ricerca a tappeto,SS18::SSX,SRP140586,"HS-SY-II, shRNA",24,-4.694273,-0.309693,5e-05,valido (SSX1 -1.37),-3.890592
+ricerca a tappeto,PAX3::FOXO1,SRP293781,"RH4, CRISPR, 7 giorni",30,-3.028909,-0.44856,0.002558,non verificabile (PAX3 -0.55),-2.799638
+ricerca a tappeto,PAX3::FOXO1,SRP335527,"Rh30, degradazione della proteina (dTAG 72 ore)",29,-1.720841,-0.08091,0.048157,non verificabile (degradazione della proteina),-1.662992
+ricerca a tappeto,PAX3::FOXO1,SRP572995,"Rh4, shRNA inducibile, 7 giorni",28,-1.919326,-0.503407,0.032785,non verificabile (espressione non disponibile),-1.841352
+ricerca a tappeto,PAX3::FOXO1,SRP679789,"Rh30, CRISPR-Cas13b sul punto di fusione (due guide)",30,-0.476212,-0.01077,0.318746,non verificabile (espressione non disponibile),-0.471208
+ricerca a tappeto,PAX3::FOXO1,SRP477829,"RH4, shRNA inducibile (sh4) contro shSCR",31,-2.784029,-0.404802,0.004603,non verificabile (espressione non disponibile),-2.604308
+ricerca a tappeto,PAX3::FOXO1,ERP132098,"Rh4, shRNA con vettore vuoto contro fusione rimessa, 48 ore",30,-1.687355,-0.145583,0.051132,non verificabile (espressione non disponibile),-1.633975
+ricerca a tappeto,RUNX1::RUNX1T1,ERP121468,"Kasumi-1, shRNA, 9 giorni",23,-3.4834,-0.56331,0.001053,non verificabile (espressione non disponibile),-3.074862
+ricerca a tappeto,RUNX1::RUNX1T1,SRP115595,"Kasumi-1, siRNA (2017)",25,0.480643,0.117519,0.682439,non verificabile (espressione non disponibile),0.47453
+ricerca a tappeto,PML::RARA,SRP494467,"NB4, shRNA con vettore vuoto contro fusione rimessa",24,-0.575137,-0.147181,0.285391,non verificabile (espressione non disponibile),-0.5669
+ricerca a tappeto,KMT2A::AFF1,SRP082679,"SEM, siRNA (2016)",26,-0.420964,-0.006841,0.338689,non verificabile (espressione non disponibile),-0.416044
+ricerca a tappeto,RUNX1::RUNX1T1,SRP035930,"Kasumi-1, siRNA (2014)",25,-2.29351,-0.321793,0.015439,non verificabile (RUNX1T1 -0.60),-2.158641
+ricerca a tappeto,TMPRSS2::ERG,SRP396075,"VCaP, siRNA contro ERG, due oligo (2023)",24,2.525071,0.140406,0.990542,non verificabile (ERG -0.60),2.347182
+ricerca a tappeto,TMPRSS2::ERG,SRP700758,"VCaP, shRNA inducibile contro ERG (2026)",26,0.823224,0.065669,0.790918,non verificabile (espressione non disponibile),0.809611
+ricerca a tappeto,RUNX1::RUNX1T1,SRP384263,"Kasumi-1, shRNA shAE (2022)",23,0.884671,0.117547,0.807049,non verificabile (RUNX1T1 -0.94),0.867073
+ricerca a tappeto,RUNX1::RUNX1T1,SRP610618,"Kasumi-1, shRNA shAE (2025)",25,1.57033,0.209623,0.935285,non verificabile (espressione non disponibile),1.516353

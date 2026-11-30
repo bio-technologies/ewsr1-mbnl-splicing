@@ -1,0 +1,21 @@
+run con errore: []
+   studio    tipo              confronto  eventi      T      S  p_neg  n_lato1  n_ctrl
+SRP221999 perdita             BER, siRNA      28 -5.022 -0.668  0.000        3       3
+SRP221999 perdita              JN, siRNA      30 -5.417 -0.780  0.000        3       3
+SRP396315 perdita              JN, shRNA      28 -3.920 -0.583  0.000        4       5
+SRP396315 inversa MeT-5A, EWSWT1+KTS-KTS      28  3.018  0.254  0.997        3       3
+SRP396315 inversa     MeT-5A, EWSWT1+KTS      27  3.358  0.318  0.999        3       3
+SRP396315 inversa     MeT-5A, EWSWT1-KTS      28  2.146  0.211  0.980        3       3
+SRP480141 perdita   BER-DSRCT, shRNA dox      28 -3.820 -0.364  0.000        2       2
+SRP480141 perdita   BOD-DSRCT, shRNA dox      27 -1.910 -0.442  0.034        2       2
+SRP480141 perdita  JN-DSRCT-1, shRNA dox      26 -2.455 -0.208  0.011        2       2
+SRP480141 perdita   SK-DSRCT2, shRNA dox      28 -2.636 -0.225  0.007        2       2
+SRP480141 inversa           LP9, E+/-KTS      26  2.112  0.150  0.978        2       4
+SRP480141 inversa             LP9, E+KTS      28  1.496  0.167  0.927        2       4
+SRP480141 inversa             LP9, E-KTS      26  0.205  0.066  0.581        2       4
+SRP509744 perdita              JN, siRNA      30 -1.038 -0.063  0.154        3       3
+
+PERDITA: confronti valutabili 8 da 4 studi | negativi 8 | S mediano -0.40 | z per studio -5.65 (p 8.1e-09)
+condizioni: (a) True (b) True (c) True (d) True -> ESITO: CONFERMATA
+solo linee non presenti nel preprint (BOD, SK-DSRCT2): [{'confronto': 'BOD-DSRCT, shRNA dox', 'T': -1.91, 'S': -0.44}, {'confronto': 'SK-DSRCT2, shRNA dox', 'T': -2.64, 'S': -0.23}]
+INVERSA: confronti 6 | positivi 6 | z per studio +2.71 (p a una coda nel verso positivo 0.0033) -> SOSTENUTA

@@ -1,0 +1,13 @@
+chiave	studio	esito	righe	esempi
+GSE111252	SRP133668	nessuna manipolazione della fusione nel testo	0	
+GSE125941	SRP183018	nessuna manipolazione della fusione nel testo	0	
+GSE145678	SRP250273	da leggere	1	FUS-CHOP and ISWI chromatin remodeling in human myxoid liposar
+GSE149650	SRP259345	nessuna manipolazione della fusione nel testo	0	
+GSE179720	SRP327483	da leggere	6	-#-# ; experimental condition: genotype: FUS-DDIT# fusion shSCR ; chip antibody: N/A || -#-# ; experimental condition: genotype: FUS-DDIT# fusion shDDIT# ; chip antibody: N/A || S-#-# ; experimental condition: genotype: FUS-DDIT# fusion shSCR ; chip antibody: N/A || S-#-# ; experimental condition: genotype: FUS-DDIT# fusion shDDIT# ; chip antibody: N/A
+GSE184436	SRP337871	da leggere	4	Fusion protein-driven IGF-IR/PI#K/AKT signals deregulate Hippo pathway || siRNA-mediated knockdown of FUS-DDIT# and YAP# in MLS #-# || osarcoma ; cell line: MLS#-# ; treatment: DDIT# siRNA
+GSE191132	SRP351306	nessuna manipolazione della fusione nel testo	0	
+GSE230773	SRP434860	nessuna manipolazione della fusione nel testo	0	
+GSE248354	SRP473219	nessuna manipolazione della fusione nel testo	0	
+GSE248661	SRP474387	nessuna manipolazione della fusione nel testo	0	
+GSE267611	SRP507986	nessuna manipolazione della fusione nel testo	0	
+SRP488627	SRP488627	da leggere	18	   SRX#   FUS-CHOP + OptoMBP cells, dox-treated, light replicate #    SRP#     || ey    cell_line  HEK#T    sample_type  FUS-CHOP OptoMBP cells    treatment  doxycycline treated, light-incubated, replicate  ||    SRX#   FUS-CHOP + OptoMBP cells, dox-treated, dark replicate #    SRP#     || ey    cell_line  HEK#T    sample_type  FUS-CHOP OptoMBP cells    treatment  doxycycline treated, dark-incubated, replicate # ||    SRX#   FUS-CHOP + OptoMBP cells, no doxycycline, light replicate #    SRP#     ||    SRX#   FUS-CHOP + OptoMBP cells, no doxycycline, dark replicate #    SRP#    

@@ -1,0 +1,29 @@
+varianti valutabili per corsa: {'CD99 clone 2 rep 2': 180, 'CD99 clone 1 rep 2': 180, 'CD99 clone 2 rep 1': 177, 'CD99 clone 1 rep 1': 177, 'CD44 clone 2 rep 2': 219, 'CD44 clone 1 rep 2': 223, 'CD44 clone 2 rep 1': 214, 'CD44 clone 1 rep 1': 213}
+
+== controllo interno: le due repliche della stessa popolazione e clone (atteso >= 0,69)
+  CD44 clone 1: 0.963 su 109 varianti
+  CD44 clone 2: 0.991 su 109 varianti
+  CD99 clone 1: 0.957 su 93 varianti
+  CD99 clone 2: 0.926 su 95 varianti
+
+== fra popolazioni e cloni (corse sommate)
+  CD44 clone 1 contro CD44 clone 2: 0.968 su 126 varianti
+  CD44 clone 1 contro CD99 clone 1: 0.885 su 104 varianti
+  CD44 clone 1 contro CD99 clone 2: 0.848 su 105 varianti
+  CD44 clone 2 contro CD99 clone 1: 0.876 su 105 varianti
+  CD44 clone 2 contro CD99 clone 2: 0.865 su 104 varianti
+  CD99 clone 1 contro CD99 clone 2: 0.945 su 109 varianti
+
+-> STESSO INDIVIDUO (CD44 alte contro CD99 alte nei due cloni: 0.885 e 0.865; soglia 0,69)
+
+== BRAF V600E (copertura dell'allele normale / mutato)
+  CD44 alte: normale 6.7, mutato 4.1 (quota del mutato 0.38)
+  CD99 alte: normale 12.5, mutato 9.7 (quota del mutato 0.44)
+     CD44 clone 1 rep 1: normale 0.0, mutato 1.0
+     CD44 clone 1 rep 2: normale 5.5, mutato 2.0
+     CD44 clone 2 rep 1: normale 1.1, mutato 1.0
+     CD44 clone 2 rep 2: normale 0.0, mutato 0.1
+     CD99 clone 1 rep 1: normale 2.0, mutato 4.4
+     CD99 clone 1 rep 2: normale 7.5, mutato 1.0
+     CD99 clone 2 rep 1: normale 2.0, mutato 2.0
+     CD99 clone 2 rep 2: normale 1.0, mutato 2.4

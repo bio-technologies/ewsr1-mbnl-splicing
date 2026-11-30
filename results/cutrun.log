@@ -1,0 +1,45 @@
+siti di consenso FLI1 (cromosomi 1-22 e X): 12350
+
+segnale per campione: mediana sui siti | media sul fondo (3.000 finestre lontane dai siti)
+       0 nM rep1: siti 0.0096 | fondo 0.00209
+       0 nM rep2: siti 0.0052 | fondo 0.00182
+       0 nM rep3: siti 0.0810 | fondo 0.01936
+       0 nM rep4: siti 0.1193 | fondo 0.04204
+       0 nM rep5: siti 0.0227 | fondo 0.01164
+       0 nM rep6: siti 0.0152 | fondo 0.00806
+     1.5 nM rep1: siti 0.0151 | fondo 0.00729
+     1.5 nM rep2: siti 0.0247 | fondo 0.01375
+       5 nM rep1: siti 0.0159 | fondo 0.00903
+       5 nM rep2: siti 0.0149 | fondo 0.00974
+      15 nM rep1: siti 0.0190 | fondo 0.01287
+      15 nM rep2: siti 0.0147 | fondo 0.00969
+      50 nM rep1: siti 0.0112 | fondo 0.00847
+      50 nM rep2: siti 0.0096 | fondo 0.00635
+     150 nM rep1: siti 0.0150 | fondo 0.00986
+     150 nM rep2: siti 0.0113 | fondo 0.00723
+
+siti che si staccano (frazione a 150 nM <= 0,25): 851 su 12350 (7%) | frazione rimasta a 150 nM: mediana 0.69
+   dose di meta' distacco dei siti che si staccano: quartili [0.99 1.76 4.96] nM
+   accordo fra le repliche 1-4 e 5-6 a 0 nM (Spearman sui siti): +0.40
+
+geni (A2.2, 24 ore): accesi dalla fusione 1041, spenti 1244, che non cambiano 2291
+
+(0) VALIDITA'
+   c        s        e  seg0  fr1.5   fr5  fr15  fr50  fr150  stacca    dm
+chrX 30308315 30308669 0.025  0.842 0.621 0.372 0.000  0.488   False 4.983
+chrX 30310295 30310774 0.004  0.934 4.153 3.605 2.011  1.147   False 1.713
+  geni accesi con un sito che si stacca entro 50 kb: 75 su 1006 (7%) | che non cambiano 153 su 2225 (7%) | OR 1.09, p 0.3 -> NON PASSA
+
+(1) MBNL2: siti nel gene +/- 100 kb: 3 (si staccano 0)
+    c        s        e  distanza_kb  classe  seg0  seg0_rep1_4  fr1.5   fr5  fr15  fr50  fr150  stacca     dm
+chr13 97266454 97266681       44.235   altro 0.018        0.014  0.000 0.755 1.488 0.000  1.247   False  0.615
+chr13 97433117 97433834      211.143 singolo 0.035        0.071  0.709 0.788 0.456 0.257  0.440   False  7.279
+chr13 97438773 97439784      216.946   altro 0.015        0.033  0.803 0.919 1.062 0.928  1.468   False 70.820
+(2) almeno un sito che si stacca con meta' distacco fra 3,1 e 12,3 nM (RNA di MBNL2 6,15 nM): False
+
+(1) MBNL1: siti nel gene +/- 100 kb: 1 (si staccano 0)
+   c         s         e  distanza_kb classe  seg0  seg0_rep1_4  fr1.5   fr5  fr15  fr50  fr150  stacca    dm
+chr3 152436823 152437413       168.19  altro 0.014        0.038  0.727 1.263 1.108 0.691   1.39   False 2.897
+
+(3) geni spenti dalla fusione con un sito che si stacca nel gene +/- 100 kb: 164 su 1194 (14%) | che non cambiano 289 su 2225 (13%) | OR 1.07, p 0.29 -> i geni spenti NON hanno questi siti piu' spesso: un sito vicino a MBNL2 e' il fondo normale
+    per confronto, geni accesi con un sito che si stacca nel gene +/- 100 kb: 137 su 1006 (14%)

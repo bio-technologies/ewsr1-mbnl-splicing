@@ -1,0 +1,19 @@
+colonne TPM: ['TONC1_CRISPRi_NegCtrl', 'TONC2_CRISPRi_NegCtrl', 'TONC3_CRISPRi_NegCtrl', 'TONC4_CRISPRi_NegCtrl', 'TOPX1_CRISPRi_PAX7', 'TOPX2_CRISPRi_PAX7', 'TOPX3_CRISPRi_PAX7', 'TOPX4_CRISPRi_PAX7']
+ gene                  tipo    studio                                   cellule          n              lib  gene_ctrl  gene_lfc  MBNL2_ctrl  MBNL2  MBNL1_ctrl  MBNL1  valido
+IKZF2             riduzione GSE163400                    cellule CAR T (CRISPR) 2 contro 2    35-37 milioni      44.28      0.21       42.70   0.01      635.87   0.09   False
+IKZF2             riduzione GSE179433                             Hut78 (shRNA) 2 contro 2    21-20 milioni     296.94     -0.57       24.53  -0.22      198.28   0.18   False
+IKZF2             riduzione GSE131589         T regolatrici fetali IL2 (CRISPR) 6 contro 7     6-37 milioni     194.06     -0.37       34.37  -0.35      718.24  -0.10   False
+ PAX7             riduzione GSE320129                            A549 (CRISPRi) 4 contro 4 TPM degli autori       1.19     -1.05       16.89   0.34       68.56   0.21    True
+IKZF2 descrittivo_riduzione GSE131589    T regolatrici fetali TGF-beta (CRISPR) 6 contro 7     9-40 milioni     294.77     -0.28       50.08   0.22      642.19   0.18   False
+ PAX7            accensione GSE180919        fibroblasti HFF (PAX7 transitorio) 3 contro 6    11-14 milioni       0.57      6.53       51.39   0.17      124.82   0.16    True
+ PAX7            accensione GSE145575        cellule muscolari da iPS (CRISPRa) 2 contro 3    16-19 milioni       7.16      6.57       56.55  -0.17       75.52   0.05    True
+IKZF2            accensione GSE135452 T regolatrici ingegnerizzate CD4 (Helios) 3 contro 3    31-35 milioni       8.95      7.33       16.22  -0.09      672.40  -0.04    True
+
+LETTURA (solo riduzioni con il criterio, una per studio e tipo di cellula)
+  IKZF2: confronti validi 0 (non validi 3) | MBNL2 nei validi  | MBNL1  -> nessun confronto valido
+  PAX7: confronti validi 1 (non validi 0) | MBNL2 nei validi +0.34 | MBNL1 +0.21 -> non deciso
+
+IKZF2 in EW-1 (GSE293630): 7241 picchi | entro 1 kb da un inizio di gene: hg38 127, hg19 297 -> genoma hg19
+  MBNL2 (chr13:97874586): picco di IKZF2 entro 1 kb False
+  MBNL1 (chr3:151986717): picco di IKZF2 entro 1 kb False
+  promotori con picco: tutti i geni della firma 2.7% | spenti dalla fusione 8.1% | che non cambiano 2.2% | accesi 3.9%

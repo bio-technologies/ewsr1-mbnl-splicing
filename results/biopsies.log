@@ -1,0 +1,28 @@
+16 unita' malato x fase | esoni con copertura >= 10 nel 90% delle unita': 19 (ne servono 10)
+    paz fase  esoni  punteggio  cols
+    003 Post     19      0.460     3
+    003  Pre     19      0.392     2
+    012 Post     19      0.448     0
+    012  Pre     19      0.471     0
+    013 Post     19      0.589     2
+    013  Pre     19      0.605     3
+    016 Post     19      0.469     3
+    016  Pre     19      0.442     2
+025-031 Post     19      0.335     3
+025-031  Pre      4        NaN     3
+    029 Post     19      0.373     3
+    029  Pre     19      0.323     3
+    032 Post     19      0.439     3
+    032  Pre     19      0.442     3
+    038 Post     19      0.623     3
+    038  Pre     19      0.623     3
+
+13 unita' (7 malati), 9946 geni espressi
+punteggio contro MBNL1: Spearman -0.621, p di permutazione a una coda 0.0138 | posizione fra tutti i geni (lato negativo): 288 su 9946 (2.90%)
+-> lettura fissata prima (<= -0,45, p < 0,05, nel 5% piu' estremo): SEGNALE
+
+== descrittivi
+MBNL2 -0.786 (posizione 0.8%)
+solo biopsie "prima" (6 malati): MBNL1 -0.543
+solo biopsie "dopo" (7): MBNL1 -0.607
+primi 15 geni (piu' negativi): IL32, CFL2, SQSTM1, SMYD2, P4HA2, MAP2K1, PPP1CB, CAP2, NES, HSPB8, USP13, LYN, GASK1B, BAG3, CRYAB

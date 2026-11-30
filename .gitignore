@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dati/
+locale/
+insiemi/
+nat/
+reproduce/report.tsv

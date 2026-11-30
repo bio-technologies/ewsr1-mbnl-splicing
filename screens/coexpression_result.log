@@ -1,0 +1,29 @@
+regoloni 692 | archi 79987 | bersagli per regolone: mediana 92 | fattori accesi dalla fusione fra i centroidi: 21
+
+=== MBNL2 (livello mediano log2 CPM 4.19): fattori con MBNL2 fra i bersagli 7, con verso negativo 0
+  fattori accesi dalla fusione con verso negativo su MBNL2: 0 | 200 geni dello stesso decile: mediana 0, 95 percentile 0, massimo 2 | quota >= osservato 1.000 -> non speciale
+
+=== MBNL1 (livello mediano log2 CPM 6.95): fattori con MBNL1 fra i bersagli 9, con verso negativo 0
+  fattori accesi dalla fusione con verso negativo su MBNL1: 0 | 200 geni dello stesso decile: mediana 0, 95 percentile 0, massimo 4 | quota >= osservato 1.000 -> non speciale
+
+MBNL2: tutti i fattori con MBNL2 fra i bersagli (verso negativo prima)
+    tf  modo  forza  ewing_med  dsrct_kd  dsrct_ac  acceso_fusione  lincs_media  lincs_linee  lincs_quota  archivio_n  archivio_max verdetto
+  ATF6 0.402  0.010        NaN     0.368     0.318           False       -0.112          7.0        0.429           0           NaN         
+ARID5B 0.442  0.010      1.727     1.478    -0.431           False        0.493          6.0        1.000           0           NaN         
+ MEF2A 0.466  0.010      0.323    -0.085     0.218           False        0.019          6.0        0.500           0           NaN         
+ CREB5 0.486  0.099      0.706       NaN       NaN           False          NaN          NaN          NaN           3        -0.996         
+ FOSL2 0.493  0.139      2.548    -0.044     0.187           False        0.691          7.0        0.857           0           NaN         
+ FOXO3 0.498  0.158      0.489     0.071    -0.354           False        0.182          7.0        0.429           0           NaN         
+  ATF3 0.536  0.574      0.931     1.053    -0.394           False       -0.116          7.0        0.429           2        -0.012         
+
+MBNL1: tutti i fattori con MBNL1 fra i bersagli (verso negativo prima)
+    tf  modo  forza  ewing_med  dsrct_kd  dsrct_ac  acceso_fusione  lincs_media  lincs_linee  lincs_quota  archivio_n  archivio_max verdetto
+GTF2A1 0.410  0.010        NaN    -0.116     0.111           False       -0.242          8.0        0.250           0           NaN         
+ TEAD1 0.418  0.010        NaN     0.256    -0.335           False       -0.064          7.0        0.429          20         0.582         
+  ZHX1 0.442  0.010     -0.336    -0.166     0.492           False          NaN          NaN          NaN           0           NaN         
+  TET2 0.453  0.010     -0.068     0.202     0.461           False          NaN          NaN          NaN           0           NaN         
+ PBRM1 0.459  0.010        NaN    -0.208     0.435           False        0.244          7.0        0.857           0           NaN         
+ CLOCK 0.461  0.040        NaN    -0.292    -0.208           False        0.511          8.0        1.000           0           NaN         
+  ATF1 0.472  0.069     -0.085    -0.026    -0.075           False        0.363          6.0        1.000           0           NaN         
+ MEF2A 0.494  0.109      0.323    -0.085     0.218           False        0.460          6.0        0.833           0           NaN         
+ZNF148 0.540  0.733        NaN    -0.169     0.257           False          NaN          NaN          NaN           0           NaN         

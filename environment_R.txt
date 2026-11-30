@@ -1,0 +1,5 @@
+R 4.6.2 
+DESeq2 1.52.0 
+survival 3.8.12 
+corto 1.4.0 
+estimate 1.0.13 

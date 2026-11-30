@@ -1,0 +1,161 @@
+fase;;chiave;;etichetta;;motivo
+ewing;;GSE130025;;fuori;;cellule singole
+ewing;;GSE133228;;serie madre;;contiene serie già contate (SRP201842 e SRP278407, fra i 14)
+ewing;;GSE141889;;serie madre;;contiene GSE140328 (microarray) e GSE141888 (già etichettata)
+ewing;;GSE150722;;fuori;;IGF2BP3 spento; la fusione non è toccata
+ewing;;GSE150783;;serie madre;;contiene GSE150777 (già etichettata)
+ewing;;GSE164373;;serie madre;;contiene GSE164372 (= SRP300739, fra i 14)
+ewing;;GSE179720;;altra fusione;;FUS::DDIT3 (SRP327483, contato fra le altre fusioni)
+ewing;;GSE180196;;altra fusione;;EWSR1::ATF1 (SRP328539, contato fra le altre fusioni)
+ewing;;GSE224005;;serie madre;;contiene GSE224004 (= SRP419970, fra i 14)
+ewing;;GSE243184;;serie madre;;contiene GSE243183 (ammessa)
+ewing;;GSE248221;;fuori;;FLI1 normale espresso in cheratinociti; nessuna fusione
+ewing;;GSE268437;;fuori;;un campione per lato (A673.shEF contro A673.shcontrol)
+ewing;;GSE286100;;fuori;;composti chimici; i campioni con la fusione spenta sono di altre serie già contate
+ewing;;GSE293632;;serie madre;;contiene GSE293629 (= SRP576045, già misurato)
+ewing;;GSE321679;;altra fusione;;lo spegnimento riguarda PAX3::FOXO1 (contato lì)
+ewing;;GSE215354;;fuori;;SIX1 spento; la fusione non è toccata
+ewing;;GSE215416;;fuori;;SIX1 spento; la fusione non è toccata
+ewing;;SRP475939;;già contato;;stesso studio di GSE249578 (ammessa)
+ewing;;SRP510168;;già contato;;stesso studio di GSE268944 (ammessa)
+ewing_prima;;GSE103837;;a parte;;TC32, un campione per lato (già fra gli esperimenti dell'archivio; non rimisurato)
+ewing_prima;;GSE119974;;fuori;;HNRNPH1 spento; la fusione non è toccata
+ewing_prima;;GSE122537;;serie madre;;contiene GSE122535 (ammessa) e GSE122536 (a parte)
+ewing_prima;;GSE37752;;fuori;;ERG espresso in cellule di prostata; non riguarda l'Ewing
+ewing_prima;;GSE60889;;fuori;;libreria del solo estremo 3'
+ewing_prima;;GSE61953;;serie madre;;contiene GSE61950 (a parte)
+ewing_prima;;GSE80492;;fuori;;spugne di microRNA; la fusione non è spenta nei campioni
+ewing_prima;;GSE92741;;serie madre;;contiene GSE92739 (ammessa)
+ewing_prima;;GSE94278;;serie madre;;contiene GSE94277 (a parte); le cellule staminali con la fusione espressa non hanno letture pubbliche
+ewing_prima;;GSE94503;;serie madre;;contiene GSE94502 (ammessa)
+ewing_prima;;GSE80126;;fuori;;studio tecnico sulla degradazione dell'RNA
+ewing_prima;;SRP015733;;fuori;;EWSR1 normale spento, non la fusione
+ewing_prima;;GSE109483;;a parte;;fusione espressa in hMSC-hTERT con HOTAIR (4 contro 4); gli altri campioni riguardano HOTAIR
+dsrct;;GSE212979;;serie madre;;contiene serie già contate (SRP396315)
+dsrct;;GSE263523;;serie madre;;contiene serie già contate (SRP509744)
+ccs;;GSE180198;;serie madre;;contiene GSE180196 (= SRP328539, già misurato)
+ccs;;GSE267611;;fuori;;farmaco (seclidemstat); nessuno spegnimento di EWSR1::ATF1
+mls;;GSE145678;;fuori;;nessuna manipolazione della fusione
+mls;;SRP488627;;fuori;;fusione espressa, non spenta
+asps;;GSE162490;;fuori;;farmaco (CB-5083), serie nel tempo
+asps;;GSE162575;;fuori;;fusione espressa in HEK, non spenta
+asps;;GSE162576;;fuori;;farmaco (CB-5083), serie nel tempo
+asps;;GSE162609;;serie madre;;contiene serie già contate (SRP295482, SRP295485)
+asps;;GSE215265;;serie madre;;lo spegnimento (hASPS, siTFE3) è su microarray (GSE186789)
+asps;;GSE268092;;fuori;;altre fusioni di TFE3 (NONO, PRCC, SFPQ) in linee renali
+asps;;GSE268093;;serie madre;;contiene GSE268092 (fuori)
+asps;;GSE269083;;fuori;;altra fusione (PRCC::TFE3)
+asps;;GSE281477;;fuori;;altra fusione (NONO::TFE3)
+ss;;GSE108929;;già misurato;;SRP128693: non leggibile (3 esoni)
+ss;;GSE113229;;serie madre;;contiene GSE113227 (ammessa)
+ss;;GSE131309;;fuori;;cellule singole
+ss;;GSE139054;;fuori;;fusione espressa, non spenta
+ss;;GSE148723;;fuori;;fusione espressa e poi tolta in cellule di topo (C3H10T1/2)
+ss;;GSE211455;;fuori;;fusione espressa, non spenta
+ss;;GSE211456;;serie madre;;contiene GSE211455 e GSE240473 (fuori)
+ss;;GSE240473;;fuori;;fusione marcata in cellule staminali; non spenta
+ss;;GSE291301;;fuori;;DNMT1 e agenti demetilanti; la fusione non è spenta
+ss;;GSE80126;;fuori;;studio tecnico sulla degradazione dell'RNA
+arms;;GSE120771;;serie madre;;contiene GSE121106 (farmaci)
+arms;;GSE121106;;fuori;;farmaci
+arms;;GSE152358;;fuori;;DDX5 spento; la fusione non è toccata
+arms;;GSE152359;;fuori;;G9a spento; la fusione non è toccata
+arms;;GSE157095;;serie madre;;contiene GSE201224 (fusione espressa)
+arms;;GSE183281;;serie madre;;contiene GSE183297 (ammessa)
+arms;;GSE201224;;fuori;;fusione espressa in mioblasti, non spenta
+arms;;GSE208146;;fuori;;farmaci e mutanti del dominio di attivazione
+arms;;GSE218274;;serie madre;;contiene GSE218357 e GSE241645 (fusione espressa)
+arms;;GSE218357;;fuori;;fusione espressa in cellule staminali, non spenta
+arms;;GSE218974;;fuori;;cellule singole
+arms;;GSE219199;;fuori;;un campione per lato (shRNA contro la fusione)
+arms;;GSE227597;;fuori;;cellule singole
+arms;;GSE227603;;serie madre;;contiene GSE227594 (= SRP427877, già misurato)
+arms;;GSE241645;;fuori;;fusione espressa, non spenta
+arms;;GSE242690;;fuori;;farmaco (piperacetazina)
+arms;;GSE253892;;fuori;;fusione espressa, non spenta
+arms;;GSE253895;;serie madre;;contiene GSE253892 (fuori)
+arms;;GSE297127;;fuori;;cellule singole; fusione espressa a dosi
+arms;;GSE331041;;fuori;;fusione espressa in più a dosi, non spenta
+arms;;GSE83724;;fuori;;un campione per lato (serie nel tempo)
+arms;;GSE83728;;serie madre;;contiene GSE83724 (fuori)
+aml;;GSE119901;;fuori;;fusione espressa, non spenta
+aml;;GSE125043;;fuori;;RNA circolare della fusione spento, non la fusione
+aml;;GSE137671;;fuori;;fusione espressa, non spenta
+aml;;GSE137672;;fuori;;fusione espressa, non spenta
+aml;;GSE137673;;serie madre;;contiene GSE137671 e GSE137672 (fuori)
+aml;;GSE153281;;serie madre;;contiene GSE153264 (= SRP268835, già misurato)
+aml;;GSE181137;;fuori;;miR-130a ridotto; la fusione non è toccata
+aml;;GSE181140;;serie madre;;contiene GSE181137 (fuori)
+aml;;GSE207234;;serie madre;;contiene GSE207233 (ammessa)
+aml;;GSE217113;;serie madre;;contiene GSE217109 (= SRP601296, già misurato)
+aml;;GSE23730;;fuori;;un solo campione di RNA-seq
+aml;;GSE251728;;fuori;;RUNX1 normale spento, non la fusione
+aml;;GSE251729;;serie madre;;contiene GSE251728 (fuori)
+aml;;GSE270185;;fuori;;campioni di pazienti
+aml;;GSE306372;;già contato;;stessi campioni dello studio SRP610618 (ammesso); il resto è USP5
+aml;;GSE338360;;fuori;;fusione espressa, non spenta
+aml;;GSE60131;;serie madre;;contiene GSE54478 (ammessa)
+aml;;GSE84358;;fuori;;ASXL2 spento; la fusione non è toccata
+aml;;GSE84365;;serie madre;;contiene GSE84358 (fuori)
+aml;;GSE87285;;altra fusione;;RUNX1::EVI1 (SKH-1)
+aml;;GSE87286;;serie madre;;contiene GSE87285 (altra fusione)
+pml;;GSE137104;;già misurato;;SRP221048: i campioni con ATRA sono copie dei controlli; nessuno spegnimento della fusione
+pml;;GSE137105;;serie madre;;contiene GSE137104
+pml;;GSE224815;;altra fusione;;STRN3::RARA
+pml;;GSE224816;;serie madre;;contiene GSE224815 e GSE239350 (altra fusione)
+pml;;GSE239350;;altra fusione;;STRN3::RARA
+pml;;GSE243437;;già misurato;;SRP461461: fusione espressa in cellule CD34+, non spenta
+pml;;GSE299161;;già misurato;;SRP590523: acido retinoico, non uno spegnimento mirato
+pml;;GSE282987;;fuori;;METTL3 e METTL14 in K562; la fusione non c'entra
+pml;;GSE80126;;fuori;;studio tecnico sulla degradazione dell'RNA
+erg;;GSE110657;;serie madre;;contiene GSE110656 (= SRP132915, già misurato)
+erg;;GSE14092;;fuori;;tre campioni di RNA-seq di LNCaP nel tempo; nessuno spegnimento
+erg;;GSE14097;;serie madre;;contiene GSE14092 (fuori)
+erg;;GSE188557;;fuori;;APC e Wnt; la fusione non è toccata
+erg;;GSE310978;;fuori;;studio tecnico (letture lunghe, cellule singole)
+erg;;GSE31728;;fuori;;tumori di pazienti
+mll;;GSE118947;;fuori;;fusione espressa in precursori, non spenta
+mll;;GSE123441;;fuori;;MBNL1 spento; la fusione non è toccata
+mll;;GSE128342;;fuori;;farmaci (DOT1L, PRMT5)
+mll;;GSE135113;;fuori;;cellule recuperate dal cervello di topo; nessuno spegnimento
+mll;;GSE135115;;serie madre;;contiene GSE135113 (fuori)
+mll;;GSE151385;;fuori;;RNA nascente
+mll;;GSE151390;;serie madre;;contiene GSE151385 (RNA nascente)
+mll;;GSE151793;;fuori;;HDAC7; la fusione non è toccata
+mll;;GSE162041;;a parte;;la fusione viene creata con CRISPR in cellule fetali (SRP293797: era contata per errore come spegnimento)
+mll;;GSE167234;;fuori;;confronto fra cellule fetali e adulte; nessuno spegnimento
+mll;;GSE178660;;fuori;;CCND3 spento; la fusione non è toccata
+mll;;GSE181973;;fuori;;libreria del solo estremo 3' (MACE)
+mll;;GSE202447;;fuori;;campioni di pazienti
+mll;;GSE202451;;serie madre;;contiene GSE202447 (fuori)
+mll;;GSE215928;;serie madre;;HOXA9; la fusione non è toccata
+mll;;GSE216017;;fuori;;HOXA9; la fusione non è toccata
+mll;;GSE228296;;fuori;;la fusione viene creata con CRISPR, non spenta
+mll;;GSE228298;;serie madre;;contiene GSE228296 (fuori)
+mll;;GSE243276;;fuori;;struttura della cromatina; nessuno spegnimento
+mll;;GSE268574;;fuori;;HDAC7 indotto; la fusione non è toccata
+mll;;GSE278786;;fuori;;popolazioni di blasti; nessuno spegnimento
+mll;;GSE295316;;fuori;;la fusione viene creata; nessuno spegnimento
+mll;;GSE295919;;fuori;;LIN28B; la fusione non è spenta
+mll;;GSE296245;;fuori;;popolazioni di blasti; nessuno spegnimento
+mll;;GSE297639;;fuori;;farmaci (CDK6, LSD1)
+mll;;GSE304109;;fuori;;RNA circolare della fusione spento, non la fusione
+mll;;GSE311674;;fuori;;varianti della fusione espresse, non spente
+mll;;GSE311933;;fuori;;varianti della fusione espresse, non spente
+mll;;GSE79284;;fuori;;BRD9; la fusione non è toccata
+mll;;GSE79391;;serie madre;;contiene GSE79284 (fuori)
+mll;;GSE82117;;fuori;;ENL degradata; la fusione non è toccata
+mll;;GSE82118;;serie madre;;contiene GSE82117 (fuori)
+mll;;GSE83671;;fuori;;RNA nascente e farmaco (inibitore di DOT1L)
+mll;;GSE89485;;fuori;;AFF4 e UBE2O spenti; la fusione non è toccata
+mll;;SRP329929;;fuori;;cellule singole
+mll;;SRP537354;;fuori;;Musashi-2; la fusione non è toccata
+mll;;GSE162441;;fuori;;FLT3-ITD; la fusione non è spenta
+mll;;GSE163932;;fuori;;FLT3-ITD acceso o spento; la fusione non è toccata
+mll;;GSE168648;;fuori;;altra fusione (CALM-AF10) e farmaci
+mll;;GSE168649;;serie madre;;contiene GSE168648 (fuori)
+mll;;GSE239684;;fuori;;HOXA9; la fusione non è toccata
+mll;;GSE243299;;serie madre;;contiene GSE243276 (fuori)
+mll;;GSE249078;;fuori;;menina e PRC1.1; la fusione non è toccata
+ewing;;GSE150777;;non misurabile;;letture non pubbliche (su EGA): EWIma1 con siEF1 contro siCT, 2 contro 2
+ewing;;GSE141888;;non misurabile;;letture non pubbliche (su EGA): tumori nel topo da hMSLC con EWSR1-FLI1 contro controllo

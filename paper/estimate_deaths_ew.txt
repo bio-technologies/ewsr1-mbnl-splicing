@@ -1,0 +1,6 @@
+Ewing, stima alta (1,55 per milione a tutta la popolazione): 514 casi ogni anno -> 180 morti ogni anno
+Ewing, stima bassa (2,93 per milione, solo 1-19 anni): 232 casi ogni anno -> 81 morti ogni anno
+DSRCT, centrale (0,3 per milione): 99 casi ogni anno -> 76 morti ogni anno
+DSRCT, bassa (0,2 per milione): 66 casi ogni anno -> 51 morti ogni anno
+DSRCT, alta (0,5 per milione): 166 casi ogni anno -> 127 morti ogni anno
+nel testo: circa cento morti ogni anno per ciascuno dei due tumori (ordine di grandezza; stime fra 50 e 200)

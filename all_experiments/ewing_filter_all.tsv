@@ -1,0 +1,156 @@
+chiave	studio	esito	righe	esempi
+ERP130061	ERP130061	nessuna manipolazione della fusione nel testo	0	
+GSE116495		nessuna manipolazione della fusione nel testo	0	
+GSE122632	SRP169096	da leggere	4	c culture from Ewing sarcoma, sample #, with shRNA against EWSFLI# ; lin#b status: positive ; shRNA: EWSFLI# ; || Ews#.crispr_lin#b ; Spherogenic culture from Ewing sarc || Ews#.crispr_lin#b_gfp ; Spherogenic culture from Ewing 
+GSE124523	SRP174951	nessuna manipolazione della fusione nel testo	0	
+GSE125529	SRP181669	nessuna manipolazione della fusione nel testo	0	
+GSE130019	SRP192976	da leggere	49	Single cell RNA-Seq of A#/TR/shEF cell line - time course || ng sarcoma ; A#TRshEF cells after #days of Dox inducing downregulation of EWS-FLI#
+GSE130025		da leggere	48	ng sarcoma ; A#TRshEF cells after #days of Dox inducing downregulation of EWS-FLI#
+GSE132762	SRP201472	nessuna manipolazione della fusione nel testo	0	
+GSE132966	SRP201842	da leggere	6	nd STAG# knock-out and proficient models and silenced for EWS-FLI#) || d with siRNA for #h (non-targeting control, siCT or targeting the EWS-FLI# fusion transcript, siEF#), RNA were extracted from  || ; Ewing sarcoma cell line (A#) ; genotype: siEF# ; cell line: Ewing sarcoma cell line (A#) || ; Ewing sarcoma cell line (TC#) ; genotype: siEF# ; cell line: Ewing sarcoma cell line (TC#)
+GSE133228		da leggere	8	; Ewing sarcoma cell line (A#) ; genotype: siEF# ; cell line: Ewing sarcoma cell line (A#) || ; Ewing sarcoma cell line (TC#) ; genotype: siEF# ; cell line: Ewing sarcoma cell line (TC#) || ; Ewing sarcoma cell line (CHLA-#) ; sirna: siEF# ; timepoint: #h || _R# ; Ewing sarcoma cell line (EW#) ; sirna: siEF# ; timepoint: #h
+GSE141493	SRP234742	nessuna manipolazione della fusione nel testo	0	
+GSE141888	SRP237320	nessuna manipolazione della fusione nel testo	0	
+GSE141889		da leggere	6	: Embryonic Stem Cells ; genotype/variation: ectopic EWSR#/FLI# expression || chymal Stem Like Cells ; genotype/variation: ectopic EWSR#/FLI# expression
+GSE148494	SRP256218	nessuna manipolazione della fusione nel testo	0	
+GSE150244	SRP261076	da leggere	2	profiling of Ewing sarcoma cells after TRIM# knockout and EWS/FLI over-expression || # Ewing sarcoma cells engineered to express doxycycline-inducible EWS/FLI-HA was treated with either water control
+GSE150722	SRP262048	da leggere	1	s assessed by western blot in stable IGF#BP# knockdown EWS cellular models compared to controls while r
+GSE150777	SRP262164	da leggere	4	 from an EwS patient (MSCPat) ; stag#: Mut ; ewsr#-fli#: EWSR#-FLI# (siCTRL) ; tp#: Mut ; cdkn#a: Mut ||  from an EwS patient (MSCPat) ; stag#: Mut ; ewsr#-fli#: EWSR#-FLI# low (siEWSR#-FLI#) ; tp#: Mut ; cdkn#a: Mut
+GSE150783		da leggere	4	 from an EwS patient (MSCPat) ; stag#: Mut ; ewsr#-fli#: EWSR#-FLI# (siCTRL) ; tp#: Mut ; cdkn#a: Mut ||  from an EwS patient (MSCPat) ; stag#: Mut ; ewsr#-fli#: EWSR#-FLI# low (siEWSR#-FLI#) ; tp#: Mut ; cdkn#a: Mut
+GSE154944	SRP273158	da leggere	10	"Fusion protein EWS-FLI# is incorporated into a protein granule in cells || : A# ; cell origin: Ewing sarcoma ; sirna: siEF ; time point: # hours post-siRNA transfecti || ll line: A# ; cell origin: Ewing sarcoma ; sirna: siEWSR# ; time point: # hours post-siRNA transfec || ll line: A# ; cell origin: Ewing sarcoma ; sirna: siE-EF ; time point: # hours post-siRNA transfecti || # hours post-siRNA transfection ; treatment: siRNA ""siEWSR#"", #' CUACUAGAUGCAGAGACCCUU #'"
+GSE156387	SRP277893	nessuna manipolazione della fusione nel testo	0	
+GSE156653	SRP278407	da leggere	6	RNA-seq data of knowk-down of STAG# or EWSR#-FLI# in Ewing sarcoma cell lines (siCT, siEF# & siSA#) || at #h with different siRNAs: siCT, siSA###, siSA###, siRNA targeting EWSR#-FLI# fusion transcript type # (CHLA-# & CHLA-# || ; Ewing sarcoma cell line (CHLA-#) ; sirna: siEF# ; timepoint: #h || _R# ; Ewing sarcoma cell line (EW#) ; sirna: siEF# ; timepoint: #h
+GSE159525	SRP287814	nessuna manipolazione della fusione nel testo	0	
+GSE160897	SRP291297	da leggere	9	Endogenous EWS/FLI was knocked-down in the Ewing sarcoma A# cell line a || #-#_#R#: iEF + Empty vector (#) Replicate # ; A# cell || #-#_#R#: iEF + EF (#) Replicate # ; A# cells ; disease sta || #-#_#R#: iEF + EF DBD (#) Replicate # ; A# cells ; disease  || #-#_#R#: iEF + EF DBD+ (#) Replicate # ; A# cells ; diseas
+GSE160898		da leggere	26	#-#_#R#: iEF + Empty vector (#) Replicate # ; A# cell || #-#_#R#: iEF + EF (#) Replicate # ; A# cells ; disease sta || #-#_#R#: iEF + EF DBD (#) Replicate # ; A# cells ; disease  || #-#_#R#: iEF + EF DBD+ (#) Replicate # ; A# cells ; diseas ||  was performed on A# cells with endogenous EWS/FLI knocked-down. ; #_comb.bw ||  was performed on A# cells with endogenous EWS/FLI knocked-down and EWS/FLI cDNA (EF(#)) was expres
+GSE162053	SRP293954	nessuna manipolazione della fusione nel testo	0	
+GSE163333	SRP298159	nessuna manipolazione della fusione nel testo	0	
+GSE163334	SRP298157	nessuna manipolazione della fusione nel testo	0	
+GSE163335		nessuna manipolazione della fusione nel testo	0	
+GSE163886	SRP299618	nessuna manipolazione della fusione nel testo	0	
+GSE164372	SRP300739	da leggere	13	# cells was extracted #h post transfection (siCT or siEWSR#-FLI#) or prior doxycycline (day #) and # days aft || ma cell line ; cell line: SKNMC ; condition: siEF# ; time: #h || oma cell line ; cell line: TC# ; condition: siEF# ; time: #h ||  cell line ; cell line: MHH-ES# ; condition: siEF# ; time: #h || Ewing sarcoma cell line ; cell line: A#/TR/shEF inducible ; condition: no_dox ; time: Day# || Ewing sarcoma cell line ; cell line: A#/TR/shEF inducible ; condition: dox ; time: Day#
+GSE164373		da leggere	12	ma cell line ; cell line: SKNMC ; condition: siEF# ; time: #h || oma cell line ; cell line: TC# ; condition: siEF# ; time: #h ||  cell line ; cell line: MHH-ES# ; condition: siEF# ; time: #h || Ewing sarcoma cell line ; cell line: A#/TR/shEF inducible ; condition: no_dox ; time: Day# || Ewing sarcoma cell line ; cell line: A#/TR/shEF inducible ; condition: dox ; time: Day#
+GSE165973	SRP304255	nessuna manipolazione della fusione nel testo	0	
+GSE171205	SRP312797	da leggere	1	EWS single cells ; Ewing Sarcoma cell line EW-# ; ce
+GSE173183	SRP316026	da leggere	17	Endogenous EWS/FLI was knocked-down in the Ewing sarcoma A# cell line a || iEF + Empty vector (#) [#-#_#R#] ; A#  || iEF + EWS/FLI (#) [#-#_#R#] ; A# cells ; cel || iEF + EWS/ERG (#) [#-#_#R#] ; A# cells ; cell li || iEF + EWS/ETV# (#) [#-#_#R#] ; A# cells ; ce || iEF + EWS/FEV (#) [#-#_#R#] ; A# cells ; cel
+GSE173184	SRP316021	da leggere	17	Endogenous EWS/FLI was knocked-down in the Ewing sarcoma A# cell line a || iEF-#_FLAG_rep# ; A# cells ; cell line: A# || iEF-FUS-ERG_FLAG_rep# ; A# cells ; cell line:  || iEF-FUS-ETV#_FLAG_rep# ; A# cells ; cell line: || iEF-FUS-FEV_FLAG_rep# ; A# cells ; cell line: 
+GSE173185		da leggere	32	iEF + Empty vector (#) [#-#_#R#] ; A#  || iEF + EWS/FLI (#) [#-#_#R#] ; A# cells ; cel || iEF + EWS/ERG (#) [#-#_#R#] ; A# cells ; cell li || iEF + EWS/ETV# (#) [#-#_#R#] ; A# cells ; ce || iEF + EWS/FEV (#) [#-#_#R#] ; A# cells ; cel || iEF + FUS/ERG (FERG) [#-#_FERGR#] ; A# cells ; cell 
+GSE173376	SRP316442	da leggere	19	Endogenous EWS/FLI was knocked-down in the Ewing sarcoma A# cell line a ||  was performed on A# cells with endogenous EWS/FLI knocked-down. ; #_comb.bw ||  was performed on A# cells with endogenous EWS/FLI knocked-down and EWS/FLI cDNA (EF(#)) was expres ||  was performed on A# cells with endogenous EWS/FLI knocked-down and EWS/FLI cDNA mutant (EF DBD (DBD) ||  was performed on A# cells with endogenous EWS/FLI knocked-down and EWS/FLI cDNA mutant (EF DBD+ (DBD ||  was performed on A# cells with endogenous EWS/FLI knocked-down and EWS/FLI cDNA mutant (EF DBD+ DN (
+GSE173414	SRP316582	nessuna manipolazione della fusione nel testo	0	
+GSE179720	SRP327483	da leggere	6	 experimental condition: genotype: FUS-DDIT# fusion shSCR ; chip antibody: N/A ||  experimental condition: genotype: FUS-DDIT# fusion shDDIT# ; chip antibody: N/A
+GSE180196	SRP328539	da leggere	6	es perturbed systems; cells transfected with siRNA directed against EWSR#-ATF#, or cells infected with an EWSR#-ATF# || wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: DTC# (CVCL_#J#) || wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript. Technical replicate. ; cell line || heel CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: SU-CCS-# (RRID:CVCL_
+GSE181551	SRP331331	nessuna manipolazione della fusione nel testo	0	
+GSE181554		nessuna manipolazione della fusione nel testo	0	
+GSE182513		nessuna manipolazione della fusione nel testo	0	
+GSE184421	SRP337843	nessuna manipolazione della fusione nel testo	0	
+GSE184679	SRP338430	nessuna manipolazione della fusione nel testo	0	
+GSE185130	SRP339581	da leggere	3	A# and TC# Ewing sarcoma cells containing EWS/FLI or depleted of EWS/FLI using RNAi || TC# Ewing sarcoma cells ; transduced shrna: iEF ; replicate: # ; RNA-seq
+GSE185132		da leggere	2	TC# Ewing sarcoma cells ; transduced shrna: iEF ; replicate: # ; RNA-seq
+GSE185429	SRP340258	da leggere	3	scriptional profile of A# cells upon USP#X knockdown and EWS-FLI# knockdown. || esiFLI#_rep# ; A# cells, EWS-FLI# knockdown ; cell line: A# ; cell type: Ewi
+GSE189418	SRP347456	da leggere	6	RD-EF-sgNEG-rep# ; human Rhabdomyosarcoma cancer cell  || RD-EF-sgETV#_#_rep# ; human Rhabdomyosarcoma cancer ce
+GSE190962	SRP351328	nessuna manipolazione della fusione nel testo	0	
+GSE190963		nessuna manipolazione della fusione nel testo	0	
+GSE194374	SRP356665	da leggere	9	age: Bone ; treatment: Untreated ; genotype: Overexpressing EWS-FLI# || reatment: #.#μM LY# for #h ; genotype: Overexpressing EWS-FLI#
+GSE195803	SRP357572	nessuna manipolazione della fusione nel testo	0	
+GSE195804	SRP357573	nessuna manipolazione della fusione nel testo	0	
+GSE200529	SRP368645	nessuna manipolazione della fusione nel testo	0	
+GSE211743	SRP393270	nessuna manipolazione della fusione nel testo	0	
+GSE213545	SRP397684	nessuna manipolazione della fusione nel testo	0	
+GSE214257	SRP399809	nessuna manipolazione della fusione nel testo	0	
+GSE220780	SRP412604	nessuna manipolazione della fusione nel testo	0	
+GSE224004	SRP419970	da leggere	8	Effect of CHD# and EWS-FLI# knockdown on gene expression of Ewing sarcoma cell || arcoma cells (SKNMC) upon # and # hours of EWS-FLI# or CHD# silencing by inducible shRNA expression. || SKNMC ; cell type: Ewing Sarcoma ; genotype: EWS-FLI# knockdown ; treatment: shFLI# ; time: #h ; ES_gtf#_DE_#hshFLI_vs_#
+GSE224005		da leggere	6	SKNMC ; cell type: Ewing Sarcoma ; genotype: EWS-FLI# knockdown ; treatment: shFLI# ; time: #h ; ES_gtf#_DE_#hshFLI_vs_#
+GSE229906	SRP433058	nessuna manipolazione della fusione nel testo	0	
+GSE231453	SRP435506	da leggere	2	A-Seq of Ewing sarcoma shA#-#c cells after knockdown of EWS::FLI# || #-#c cells were cultivated with doxycyclin (dox) for # days to knockdown EWS::FLI#, treated with ActD and RNA sequenced a
+GSE232072	SRP436672	nessuna manipolazione della fusione nel testo	0	
+GSE232739	SRP438234	da leggere	8	Gene expression profile upon EWSR#::FLI# knockdown in Ewing sarcoma cells A# in vitro || e genetically enginereed to express specific shRNAs against EWS::FLI# upon doxycycline stimulation (A#/TR/shEF). || ell line: A# ; genotype: enginereed with a EWSR#::FLI# shRNA (doxycycline inducible) ; treatment: untreated || ell line: A# ; genotype: enginereed with a EWSR#::FLI# shRNA (doxycycline inducible) ; treatment: doxicicline #h (shEF expressi
+GSE233376	SRP439429	nessuna manipolazione della fusione nel testo	0	
+GSE236399	SRP447213	da leggere	4	cus-selective targeting the oncogenic fusion EWSR#-FLI# in Ewing sarcoma by CRISPR/dCas# silencers. || ine: A# ; vector: pLV-KRAB ; transduction (grna): gRNA mix (vs EWSR#-FLI# promoter) ; A#-All-gRNA-#_S#
+GSE243183	SRP460509	da leggere	10	 A# and ES-#) were analyzed by RNA-seq. EWSR#::FLI# was depleted by transfection with siRNA (siFLI# or siER || TC-# siFLI#, rep # ; TC-# ; cell line: TC-# ; cell typ || A# siFLI#, rep # ; A# ; cell line: A# ; cell type:
+GSE243184		da leggere	9	TC-# siFLI#, rep # ; TC-# ; cell line: TC-# ; cell typ || A# siFLI#, rep # ; A# ; cell line: A# ; cell type:
+GSE243279	SRP460641	da leggere	1	lation of gene expression in the presence of EWSR#::FLI#, we ectopically expressed ETS# in TC-# cells, generatin
+GSE245914	SRP467564	nessuna manipolazione della fusione nel testo	0	
+GSE246854	SRP469853	nessuna manipolazione della fusione nel testo	0	
+GSE248221		da leggere	1	talized human keratinocytes cell ; genotype: FLI# overexpression ; treatment: Transfection ; fpkm_MIGRFLI#
+GSE248354	SRP473219	nessuna manipolazione della fusione nel testo	0	
+GSE249578		da leggere	4	In A# cells, we knock-down endogenous EWS::FLI with shRNA  (KD) and rescued with FLAG  || ll type: Ewing sarcoma cell line ; genotype: KD of EWS::FLI ; treatment: empty vector rescue ; iEF#
+GSE256506	SRP491425	nessuna manipolazione della fusione nel testo	0	
+GSE263234	SRP499800	da leggere	6	ARID#A IDR Targets EWS-FLI# Condensates and Finetunes Productive Chromat || mediated gene transcriptional regulation, we overexpressed EWS-FLI# and ARID#A WT or ΔIDR#b in ARID#A-knockout # || e: Human Embryonic Kidney ; genotype: ARID#A knockout ; treatment: O/E EWS-FLI# || ARID#A-knockout #T, O/E ARID#A WT, O/E EWS-FLI#, repeat # ; #T ; cell line: #T ; ce
+GSE263503	SRP500372	nessuna manipolazione della fusione nel testo	0	
+GSE263504	SRP500373	da leggere	8	Identification of genes regulated by knockdown of EWS-FLI# in Ewing sarcoma cells. || RNA-seq in Ewing sarcoma cell lines with #h siRNA-mediated knockdown of EWS-FLI# or siControl. || ll type: Ewing sarcoma cell line ; genotype: EWS-FLI# KD ; treatment: siEWS-FLI# #h
+GSE263651	SRP500766	nessuna manipolazione della fusione nel testo	0	
+GSE266633	SRP505795	da leggere	13	Using previously described EWS::FLI# degrader cell lines (A#-dHALO and EWS::# dTAG)  || A#-sgFLI#-#_RNA_steadystate_REP#_#_ATGTCA_S# ; E || A#-sgFLI#-#_RNA_steadystate_REP#_#_CCGTCC_S# ; E || A#-sgFLI#-#_RNA_steadystate_REP#_#_GTAGAG_S# ; E || A#-sgFLI#-#_RNA_steadystate_REP#_#_GTCCGC_S# ; E || uide rna: sgLuciferase ; time: # days ; A#-sgFLI#-#_vs_A#-sgLuc_diffexp_sorted_rmdup.csv
+GSE267222	SRP507042	nessuna manipolazione della fusione nel testo	0	
+GSE267223		nessuna manipolazione della fusione nel testo	0	
+GSE267611	SRP507986	da leggere	4	C-# ; cell type: Ewing sarcoma ; genotype: knockdown/rescue with EWSR#::ERG (#) construct ; treatment: iERG# ; repli
+GSE268437	SRP510231	da leggere	1	A#.shEF.TG.ITP ; A-# ; cell line: A-# ; cell typ
+GSE268944		da leggere	4	In TTC-# cells, we knock-down endogenous EWSR#::ERG with shRNA  (KD) and rescued with FLAG tagge || ll type: Ewing sarcoma cell line ; genotype: KD of EWS::ERG ; treatment: empty vector rescue ; iEF#_co
+GSE270004	SRP514257	nessuna manipolazione della fusione nel testo	0	
+GSE272957	SRP521923	nessuna manipolazione della fusione nel testo	0	
+GSE272960		nessuna manipolazione della fusione nel testo	0	
+GSE275159	SRP527550	nessuna manipolazione della fusione nel testo	0	
+GSE279738	SRP539205	nessuna manipolazione della fusione nel testo	0	
+GSE286100	SRP556010	da leggere	1	tional datasets. That data is from GSE# (iEF and iLuc samples) and GSE# (A#_DMSO an
+GSE288384	SRP560704	nessuna manipolazione della fusione nel testo	0	
+GSE290895	SRP567438	da leggere	12	EWS# cells with Chr#-# KO control - Day # - replicate # ; EWS# ; cel || EWS# cells with LacZ KO control - Day # - replicate # ; EWS# ; cel || EWS# cells with BCL# KO guide # - Day # - replicate # ; EWS# ; cel
+GSE291060	SRP567852	da leggere	1	xperiment, A# cells in bulk, untagged A# single cell clones, EF-dTAG clones A#.# and B#.# were sequenced wit
+GSE291136		nessuna manipolazione della fusione nel testo	0	
+GSE293629	SRP576045	da leggere	6	SK-N-MC, siEF#, R# ; D#T# ; tissue: D#T# ; cell line: || MHH, ES#, siEF#, R# ; D#T# ; tissue: D#T# ; cell line: || TC-#, siEF#, R# ; D#T# ; tissue: D#T# ; cell line:
+GSE293632		da leggere	6	SK-N-MC, siEF#, R# ; D#T# ; tissue: D#T# ; cell line: || MHH, ES#, siEF#, R# ; D#T# ; tissue: D#T# ; cell line: || TC-#, siEF#, R# ; D#T# ; tissue: D#T# ; cell line:
+GSE298880	SRP589648	nessuna manipolazione della fusione nel testo	0	
+GSE299137	SRP590238	nessuna manipolazione della fusione nel testo	0	
+GSE299432	SRP591051	nessuna manipolazione della fusione nel testo	0	
+GSE301793	SRP598962	nessuna manipolazione della fusione nel testo	0	
+GSE304126	SRP605704	da leggere	5	tion; Ewing sarcoma cells engineered with an auxin-inducible degron in the EWSR#-FLI# fusion were treated with #nM IAA to || ll type: Ewing sarcoma cell line ; genotype: EWS-FLI-AID ; treatment: DMSO ; Library name: A#_EWSFL || ll type: Ewing sarcoma cell line ; genotype: EWS-FLI-AID ; treatment: IAA ; Library name: A#_EWSFLI_AID_IAA_rep#
+GSE305545	SRP609111	nessuna manipolazione della fusione nel testo	0	
+GSE311851	SRP650013	da leggere	6	P-# ; cell type: Ewing sarcoma ; genotype: EWS::FLI knockdown ; treatment: iEWS::FLI shRNA, empty pMSCV ; Library name: samp || P-# ; cell type: Ewing sarcoma ; genotype: EWS::FLI rescue ; treatment: iEWS::FLI shRNA, # EWS::FLI rescue ; Library na
+GSE314154	SRP656037	da leggere	5	cell lines across treatment conditions using shRNA or siRNA against FLI# and STAG#. || ted with non-targeting guide RNA followed by siRNA against FLI#. Cells were cultured for # hours with siRNA || d with STAG#-targeting guide RNA followed by siRNA against FLI#. Cells were cultured for # hours with siRNA
+GSE316978	SRP664762	da leggere	10	Bulk RNAseq data of TC# with or without knockdown of EWS::FLI# achieved with a #-hr incubation with siEF o || TC#-siEF-#hr-biolrep# ; TC# ; cell line: TC# ; cel ||  ; Library name: TC#hrM# ; Sample name in siEWS-FLI_RNAseq_genes_count.csv: TC#hrM# ||  ; Library name: TC#hrN# ; Sample name in siEWS-FLI_RNAseq_genes_count.csv: TC#hrN#
+GSE317136	SRP665172	da leggere	7	ncluded in the analysis, as well as A-#/TR/shEF before and after administration of doxycycli || Asp#, EWSR#::FLI# knockdown, total RNA, replicate # ; A-# ; cell l ||  Clone of Ewing sarcoma A-# cell line with doxycycline inducible EWS-FLI# knockdown construct; Column name in featureC
+GSE318194	SRP672093	da leggere	4	effects of EWS-FLI# expression, we generated EWS-FLI# knockout cells in an Ewing sarcoma cell line, A# || A#, EWS-FLI# knockout, replicate # ; Bone and soft tissue ; tis
+GSE321679		da leggere	1	Programmable and selective silencing of oncogenic fusion transcripts by CRISPR-Cas#b via breakpoint 
+GSE322664	SRP680353	nessuna manipolazione della fusione nel testo	0	
+GSE325674	SRP685900	nessuna manipolazione della fusione nel testo	0	
+GSE332630	SRP702431	nessuna manipolazione della fusione nel testo	0	
+GSE338238	SRP716948	nessuna manipolazione della fusione nel testo	0	
+GSE344416	SRP728734	nessuna manipolazione della fusione nel testo	0	
+GSE350144	SRP743701	nessuna manipolazione della fusione nel testo	0	
+SRP185614	SRP185614	da leggere	18	   SRX#   RNA-Seq of siFLI# HUVEC cells    SRP#  PRJNA#     ||    SRS#  SAMN#  HUVEC-siFLI#   RNA-Seq of siFLI# HUVEC cells   #  Homo sapiens      biopro ||    SRX#   RNA-Seq of siERG HUVEC cells    SRP#  PRJNA#     ||    SRS#  SAMN#  HUVEC-siERG   RNA-Seq of siERG HUVEC cells   #  Homo  ||    SRX#   RNA-Seq of siERG HeLa cells    SRP#  PRJNA#     ||    SRS#  SAMN#  HeLa-siERG   HeLa-siERG   #  Homo sapiens      biopr
+SRP290107	SRP290107	nessuna manipolazione della fusione nel testo	0	
+SRP347503	SRP347503	da leggere	4	   SRX#   PacBio long-read seq of EWSR# and EWS-FLI# from siFLI# TC-# cells    SRP#  PRJNA#     || ng sarcoma    sample_type  RNA    treatment  siFLI#    BioSampleModel  Human     ||    SRX#   PacBio long-read seq of EWSR# and EWS-FLI# from siHNRNPH# TC-# cells    SRP#  PRJNA#  ||    SRX#   PacBio long-read seq of EWSR# and EWS-FLI# from siNEG TC-# cells    SRP#  PRJNA#    
+SRP475939	SRP475939	da leggere	14	A#    disease  Ewing sarcoma    treatment  Knock down of EWS::FLI    replicate  rep #    unique identifie
+SRP510168	SRP510168	da leggere	21	-#    disease  Ewing sarcoma    treatment  Knock down of EWS::FLI    replicate  rep #    unique identifie || -#    disease  Ewing sarcoma    treatment  Knock down of EWS::FLI    replicate  rep #    unique identifi
+SRP532724	SRP532724	nessuna manipolazione della fusione nel testo	0	
+SRP713530	SRP713530	nessuna manipolazione della fusione nel testo	0	
+ERP182068	ERP182068	nessuna manipolazione della fusione nel testo	0	
+GSE111004	SRP133292	nessuna manipolazione della fusione nel testo	0	
+GSE115871	SRP150642	nessuna manipolazione della fusione nel testo	0	
+GSE116492	SRP151746	nessuna manipolazione della fusione nel testo	0	
+GSE153834	SRP270253	nessuna manipolazione della fusione nel testo	0	
+GSE154112	SRP271127	nessuna manipolazione della fusione nel testo	0	
+GSE166621	SRP305867	nessuna manipolazione della fusione nel testo	0	
+GSE182378	SRP333132	nessuna manipolazione della fusione nel testo	0	
+GSE182677	SRP333909	nessuna manipolazione della fusione nel testo	0	
+GSE183658	SRP336141	nessuna manipolazione della fusione nel testo	0	
+GSE185379	SRP340156	nessuna manipolazione della fusione nel testo	0	
+GSE189355	SRP347291	nessuna manipolazione della fusione nel testo	0	
+GSE198177	SRP363148	nessuna manipolazione della fusione nel testo	0	
+GSE215352	SRP402259	nessuna manipolazione della fusione nel testo	0	
+GSE215354	SRP402258	da leggere	10	Effect of shRNA-mediated knockdown of SIX# in EWS-# cells in vitro ||  cell type: Ewing sarcoma cells ; treatment: shScramble ; EWS_#_SCR_# || EWS-# shSIX# KD# Biological Replicate # ; EWS-# ; ce
+GSE215416		da leggere	9	 cell type: Ewing sarcoma cells ; treatment: shScramble ; EWS_#_SCR_# || EWS-# shSIX# KD# Biological Replicate # ; EWS-# ; ce
+GSE215881	SRP402995	nessuna manipolazione della fusione nel testo	0	
+GSE225214	SRP422289	nessuna manipolazione della fusione nel testo	0	
+GSE230734		nessuna manipolazione della fusione nel testo	0	
+GSE234239	SRP441348	nessuna manipolazione della fusione nel testo	0	
+GSE235379	SRP444912	nessuna manipolazione della fusione nel testo	0	
+GSE252963	SRP482946	nessuna manipolazione della fusione nel testo	0	
+GSE256410	SRP491127	nessuna manipolazione della fusione nel testo	0	
+GSE260551	SRP492531	nessuna manipolazione della fusione nel testo	0	
+GSE263430	SRP500296	nessuna manipolazione della fusione nel testo	0	
+GSE267994	SRP508964	nessuna manipolazione della fusione nel testo	0	
+GSE272903		nessuna manipolazione della fusione nel testo	0	
+GSE274115	SRP524598	nessuna manipolazione della fusione nel testo	0	
+GSE301794		nessuna manipolazione della fusione nel testo	0	
+GSE333200	SRP703585	nessuna manipolazione della fusione nel testo	0	
+SRP550081	SRP550081	nessuna manipolazione della fusione nel testo	0	
+SRP606745	SRP606745	nessuna manipolazione della fusione nel testo	0	

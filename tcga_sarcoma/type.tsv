@@ -1,0 +1,225 @@
+id	tipo
+TCGA-3B-A9HJ-01	dedifferentiated liposarcoma
+TCGA-3B-A9HL-01	dedifferentiated liposarcoma
+TCGA-3B-A9HP-01	leiomyosarcoma (lms)
+TCGA-3B-A9HQ-01	leiomyosarcoma (lms)
+TCGA-3B-A9HR-01	leiomyosarcoma (lms)
+TCGA-3B-A9HS-01	leiomyosarcoma (lms)
+TCGA-3B-A9HT-01	leiomyosarcoma (lms)
+TCGA-3B-A9HU-01	leiomyosarcoma (lms)
+TCGA-3B-A9HV-01	leiomyosarcoma (lms)
+TCGA-3B-A9HX-01	leiomyosarcoma (lms)
+TCGA-3B-A9HY-01	leiomyosarcoma (lms)
+TCGA-3B-A9HZ-01	leiomyosarcoma (lms)
+TCGA-3B-A9I0-01	leiomyosarcoma (lms)
+TCGA-3B-A9I1-01	leiomyosarcoma (lms)
+TCGA-3B-A9I3-01	leiomyosarcoma (lms)
+TCGA-3R-A8YX-01	dedifferentiated liposarcoma
+TCGA-DX-A1KU-01	dedifferentiated liposarcoma
+TCGA-DX-A1KW-01	dedifferentiated liposarcoma
+TCGA-DX-A1KX-01	dedifferentiated liposarcoma
+TCGA-DX-A1KY-01	dedifferentiated liposarcoma
+TCGA-DX-A1KZ-01	dedifferentiated liposarcoma
+TCGA-DX-A1L0-01	dedifferentiated liposarcoma
+TCGA-DX-A1L1-01	dedifferentiated liposarcoma
+TCGA-DX-A1L2-01	dedifferentiated liposarcoma
+TCGA-DX-A1L3-01	dedifferentiated liposarcoma
+TCGA-DX-A1L4-01	dedifferentiated liposarcoma
+TCGA-DX-A23R-01	dedifferentiated liposarcoma
+TCGA-DX-A23U-01	dedifferentiated liposarcoma
+TCGA-DX-A23V-01	dedifferentiated liposarcoma
+TCGA-DX-A23Y-01	dedifferentiated liposarcoma
+TCGA-DX-A23Z-01	dedifferentiated liposarcoma
+TCGA-DX-A240-01	dedifferentiated liposarcoma
+TCGA-DX-A2IZ-01	dedifferentiated liposarcoma
+TCGA-DX-A2J0-01	dedifferentiated liposarcoma
+TCGA-DX-A3LS-01	dedifferentiated liposarcoma
+TCGA-DX-A3LT-01	dedifferentiated liposarcoma
+TCGA-DX-A3LW-01	dedifferentiated liposarcoma
+TCGA-DX-A3LY-01	dedifferentiated liposarcoma
+TCGA-DX-A3M1-01	dedifferentiated liposarcoma
+TCGA-DX-A3U5-01	dedifferentiated liposarcoma
+TCGA-DX-A3U7-01	leiomyosarcoma (lms)
+TCGA-DX-A3U8-01	leiomyosarcoma (lms)
+TCGA-DX-A3U9-01	leiomyosarcoma (lms)
+TCGA-DX-A3UA-01	leiomyosarcoma (lms)
+TCGA-DX-A3UD-01	leiomyosarcoma (lms)
+TCGA-DX-A3UE-01	leiomyosarcoma (lms)
+TCGA-DX-A3UF-01	leiomyosarcoma (lms)
+TCGA-DX-A48J-01	leiomyosarcoma (lms)
+TCGA-DX-A48K-01	leiomyosarcoma (lms)
+TCGA-DX-A48L-01	leiomyosarcoma (lms)
+TCGA-DX-A48N-01	dedifferentiated liposarcoma
+TCGA-DX-A48O-01	leiomyosarcoma (lms)
+TCGA-DX-A48P-01	leiomyosarcoma (lms)
+TCGA-DX-A48R-01	leiomyosarcoma (lms)
+TCGA-DX-A48U-01	leiomyosarcoma (lms)
+TCGA-DX-A6B7-01	leiomyosarcoma (lms)
+TCGA-DX-A6B8-01	leiomyosarcoma (lms)
+TCGA-DX-A6B9-01	leiomyosarcoma (lms)
+TCGA-DX-A6BA-01	leiomyosarcoma (lms)
+TCGA-DX-A6BB-01	leiomyosarcoma (lms)
+TCGA-DX-A6BE-01	dedifferentiated liposarcoma
+TCGA-DX-A6BG-01	dedifferentiated liposarcoma
+TCGA-DX-A6BH-01	dedifferentiated liposarcoma
+TCGA-DX-A6YQ-01	myxofibrosarcoma
+TCGA-DX-A6YR-01	myxofibrosarcoma
+TCGA-DX-A6YS-01	myxofibrosarcoma
+TCGA-DX-A6YT-01	myxofibrosarcoma
+TCGA-DX-A6YU-01	myxofibrosarcoma
+TCGA-DX-A6YV-01	myxofibrosarcoma
+TCGA-DX-A6YX-01	myxofibrosarcoma
+TCGA-DX-A6YZ-01	myxofibrosarcoma
+TCGA-DX-A6Z0-01	myxofibrosarcoma
+TCGA-DX-A6Z2-01	leiomyosarcoma (lms)
+TCGA-DX-A7EF-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A7EI-01	dedifferentiated liposarcoma
+TCGA-DX-A7EL-01	leiomyosarcoma (lms)
+TCGA-DX-A7EM-01	leiomyosarcoma (lms)
+TCGA-DX-A7EN-01	leiomyosarcoma (lms)
+TCGA-DX-A7ES-01	dedifferentiated liposarcoma
+TCGA-DX-A7EU-01	myxofibrosarcoma
+TCGA-DX-A8BG-01	myxofibrosarcoma
+TCGA-DX-A8BH-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BJ-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BM-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BN-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BP-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BQ-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BR-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BS-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BT-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BU-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-A8BV-01	myxofibrosarcoma
+TCGA-DX-A8BX-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AATS-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2E-01	myxofibrosarcoma
+TCGA-DX-AB2F-01	dedifferentiated liposarcoma
+TCGA-DX-AB2H-01	dedifferentiated liposarcoma
+TCGA-DX-AB2J-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2L-01	myxofibrosarcoma
+TCGA-DX-AB2O-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2P-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2Q-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2S-01	myxofibrosarcoma
+TCGA-DX-AB2T-01	myxofibrosarcoma
+TCGA-DX-AB2V-01	myxofibrosarcoma
+TCGA-DX-AB2X-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB2Z-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-DX-AB30-01	myxofibrosarcoma
+TCGA-DX-AB32-01	myxofibrosarcoma
+TCGA-DX-AB36-01	dedifferentiated liposarcoma
+TCGA-DX-AB3A-01	dedifferentiated liposarcoma
+TCGA-DX-AB3B-01	altri
+TCGA-FX-A2QS-01	dedifferentiated liposarcoma
+TCGA-FX-A3NJ-01	leiomyosarcoma (lms)
+TCGA-FX-A3NK-01	dedifferentiated liposarcoma
+TCGA-FX-A3RE-01	leiomyosarcoma (lms)
+TCGA-FX-A3TO-01	altri
+TCGA-FX-A76Y-01	leiomyosarcoma (lms)
+TCGA-FX-A8OO-01	altri
+TCGA-HB-A2OT-01	altri
+TCGA-HB-A3L4-01	leiomyosarcoma (lms)
+TCGA-HB-A3YV-01	altri
+TCGA-HB-A43Z-01	leiomyosarcoma (lms)
+TCGA-HB-A5W3-01	leiomyosarcoma (lms)
+TCGA-HS-A5N7-01	leiomyosarcoma (lms)
+TCGA-HS-A5N8-01	leiomyosarcoma (lms)
+TCGA-HS-A5N9-01	leiomyosarcoma (lms)
+TCGA-HS-A5NA-01	leiomyosarcoma (lms)
+TCGA-IE-A3OV-01	leiomyosarcoma (lms)
+TCGA-IE-A4EH-01	leiomyosarcoma (lms)
+TCGA-IE-A4EI-01	leiomyosarcoma (lms)
+TCGA-IE-A4EJ-01	altri
+TCGA-IE-A4EK-01	leiomyosarcoma (lms)
+TCGA-IE-A6BZ-01	altri
+TCGA-IF-A3RQ-01	dedifferentiated liposarcoma
+TCGA-IF-A4AJ-01	leiomyosarcoma (lms)
+TCGA-IF-A4AK-01	leiomyosarcoma (lms)
+TCGA-IS-A3K6-01	leiomyosarcoma (lms)
+TCGA-IS-A3K8-01	leiomyosarcoma (lms)
+TCGA-IW-A3M4-01	leiomyosarcoma (lms)
+TCGA-IW-A3M5-01	leiomyosarcoma (lms)
+TCGA-IW-A3M6-01	leiomyosarcoma (lms)
+TCGA-JV-A5VE-01	leiomyosarcoma (lms)
+TCGA-JV-A5VF-01	leiomyosarcoma (lms)
+TCGA-JV-A75J-01	leiomyosarcoma (lms)
+TCGA-K1-A3PN-01	leiomyosarcoma (lms)
+TCGA-K1-A3PO-01	leiomyosarcoma (lms)
+TCGA-K1-A42W-01	leiomyosarcoma (lms)
+TCGA-K1-A42X-01	leiomyosarcoma (lms)
+TCGA-K1-A6RT-01	leiomyosarcoma (lms)
+TCGA-K1-A6RU-01	myxofibrosarcoma
+TCGA-K1-A6RV-01	leiomyosarcoma (lms)
+TCGA-KD-A5QS-01	leiomyosarcoma (lms)
+TCGA-KD-A5QT-01	leiomyosarcoma (lms)
+TCGA-KD-A5QU-01	leiomyosarcoma (lms)
+TCGA-KF-A41W-01	leiomyosarcoma (lms)
+TCGA-LI-A67I-01	myxofibrosarcoma
+TCGA-LI-A9QH-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-MB-A5YA-01	leiomyosarcoma (lms)
+TCGA-MB-A8JK-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-MB-A8JL-01	leiomyosarcoma (lms)
+TCGA-MJ-A68H-01	leiomyosarcoma (lms)
+TCGA-MJ-A68J-01	myxofibrosarcoma
+TCGA-MJ-A850-01	altri
+TCGA-MO-A47P-01	dedifferentiated liposarcoma
+TCGA-MO-A47R-01	leiomyosarcoma (lms)
+TCGA-N1-A6IA-01	leiomyosarcoma (lms)
+TCGA-PC-A5DK-01	leiomyosarcoma (lms)
+TCGA-PC-A5DL-01	leiomyosarcoma (lms)
+TCGA-PC-A5DM-01	leiomyosarcoma (lms)
+TCGA-PC-A5DN-01	leiomyosarcoma (lms)
+TCGA-PC-A5DO-01	leiomyosarcoma (lms)
+TCGA-PC-A5DP-01	leiomyosarcoma (lms)
+TCGA-PT-A8TR-01	leiomyosarcoma (lms)
+TCGA-QC-A6FX-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-QC-A7B5-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-QC-AA9N-01	altri
+TCGA-QQ-A5VA-01	dedifferentiated liposarcoma
+TCGA-QQ-A5VB-01	leiomyosarcoma (lms)
+TCGA-QQ-A5VC-01	leiomyosarcoma (lms)
+TCGA-QQ-A5VD-01	leiomyosarcoma (lms)
+TCGA-QQ-A8VB-01	altri
+TCGA-QQ-A8VD-01	altri
+TCGA-QQ-A8VF-01	leiomyosarcoma (lms)
+TCGA-QQ-A8VG-01	altri
+TCGA-QQ-A8VH-01	altri
+TCGA-RN-A68Q-01	altri
+TCGA-SG-A6Z4-01	pleomorphic 'mfh' / undifferentiated pleomorphic sarcoma
+TCGA-SG-A6Z7-01	dedifferentiated liposarcoma
+TCGA-SG-A849-01	altri
+TCGA-SI-A71O-01	altri
+TCGA-SI-A71P-01	altri
+TCGA-SI-A71Q-01	altri
+TCGA-SI-AA8B-01	altri
+TCGA-SI-AA8C-01	altri
+TCGA-UE-A6QT-01	altri
+TCGA-UE-A6QU-01	altri
+TCGA-VT-A80G-01	altri
+TCGA-VT-A80J-01	altri
+TCGA-VT-AB3D-01	altri
+TCGA-WK-A8XQ-01	dedifferentiated liposarcoma
+TCGA-WK-A8XS-01	leiomyosarcoma (lms)
+TCGA-WK-A8XT-01	altri
+TCGA-WK-A8XX-01	leiomyosarcoma (lms)
+TCGA-WK-A8XY-01	leiomyosarcoma (lms)
+TCGA-WK-A8XZ-01	leiomyosarcoma (lms)
+TCGA-WK-A8Y0-01	altri
+TCGA-WP-A9GB-01	leiomyosarcoma (lms)
+TCGA-X2-A95T-01	leiomyosarcoma (lms)
+TCGA-X6-A7WA-01	leiomyosarcoma (lms)
+TCGA-X6-A7WB-01	leiomyosarcoma (lms)
+TCGA-X6-A7WC-01	leiomyosarcoma (lms)
+TCGA-X6-A7WD-01	leiomyosarcoma (lms)
+TCGA-X6-A8C2-01	altri
+TCGA-X6-A8C3-01	myxofibrosarcoma
+TCGA-X6-A8C4-01	altri
+TCGA-X6-A8C5-01	leiomyosarcoma (lms)
+TCGA-X6-A8C6-01	myxofibrosarcoma
+TCGA-X6-A8C7-01	altri
+TCGA-X9-A971-01	leiomyosarcoma (lms)
+TCGA-X9-A973-01	altri
+TCGA-Z4-A9VC-01	dedifferentiated liposarcoma
+TCGA-Z4-AAPF-01	altri
+TCGA-Z4-AAPG-01	altri

@@ -1,0 +1,81 @@
+firme (27628, 978) | geni spenti 4342 | linee 8
+
+== MBNL1 | geni spenti valutabili 3808 | media delle medie -0.029, ds 0.402
+   controllo: shMBNL1 -> z di MBNL1: media -2.98 in 8 linee (quota positiva 0.00)
+   controllo: shMBNL2 -> z di MBNL1: media -0.06 in 7 linee (quota positiva 0.43)
+   geni che spenti alzano MBNL1 (media >= 1, positivi >= 75%): 5
+         media  linee  quota_pos  giu14  med14
+gene                                          
+ANKRD10   1.30      6        1.0      6   0.22
+RXRB      1.12      7        1.0      5   0.17
+PKN1      1.07      8        1.0     10  -0.05
+KCNN4     1.05      7        1.0     -1    NaN
+TOMM34    1.05      7        1.0     10  -0.18
+   CANDIDATI (anche giu in >= 12 confronti Ewing su 14): 0 []
+   quasi (giu in >= 10 su 14): ['PKN1', 'TOMM34']
+
+== MBNL2 | geni spenti valutabili 3808 | media delle medie 0.119, ds 0.340
+   controllo: shMBNL1 -> z di MBNL2: media 0.60 in 8 linee (quota positiva 0.75)
+   controllo: shMBNL2 -> z di MBNL2: media -2.09 in 7 linee (quota positiva 0.00)
+   geni che spenti alzano MBNL2 (media >= 1, positivi >= 75%): 19
+           media  linee  quota_pos  giu14  med14
+gene                                            
+PSMB2       1.42      7       1.00     -1    NaN
+RPL7        1.30      5       1.00      9  -0.13
+NDUFS8      1.21      6       1.00     11  -0.06
+UBQLN2      1.19      8       1.00      1   0.19
+OR10Z1      1.18      7       1.00     -1    NaN
+SRPRB       1.17      8       1.00     -1    NaN
+PSMD1       1.16      6       0.83     10  -0.19
+KLHDC9      1.10      8       1.00     -1    NaN
+APOE        1.09      8       1.00      2   1.35
+NUDT14      1.09      8       1.00     12  -0.22
+NPSR1       1.07      8       1.00     -1    NaN
+PSMD2       1.06      8       0.88     -1    NaN
+VCP         1.06      6       1.00     -1    NaN
+HDAC5       1.06      7       1.00      6   0.11
+CAPNS2      1.05      6       1.00     -1    NaN
+TNFRSF10A   1.05      7       1.00      8  -0.12
+CFL1        1.03      6       0.83      5   0.12
+VAMP3       1.02      7       0.86      2   0.25
+NDUFS6      1.01      8       1.00     12  -0.29
+   CANDIDATI (anche giu in >= 12 confronti Ewing su 14): 2 ['NUDT14', 'NDUFS6']
+   quasi (giu in >= 10 su 14): ['NDUFS8', 'PSMD1']
+
+atteso per caso (200 geni misurati a caso): geni che "alzano" mediana 7 (5-95 perc. 0-79); candidati completi mediana 0, 95 perc. 7, massimo 27
+
+sospetti noti, z di MBNL1 :
+   shEZH2    media -0.39  linee 8  quota positiva 0.00
+   shHDAC1   media +0.29  linee 8  quota positiva 0.75
+   shHDAC2   media -0.20  linee 8  quota positiva 0.38
+   shHDAC3   media +0.03  linee 8  quota positiva 0.38
+   shKDM1A   media +0.35  linee 7  quota positiva 1.00
+   shMYBL2   media +0.18  linee 8  quota positiva 0.50
+   shE2F1    media +0.14  linee 8  quota positiva 0.62
+   shPRKCB   media -0.06  linee 7  quota positiva 0.43
+   shEWSR1   media +0.03  linee 6  quota positiva 0.50
+   shFLI1    media -0.37  linee 7  quota positiva 0.14
+   shSOX2    media -0.28  linee 8  quota positiva 0.25
+   shMYC     media -0.22  linee 8  quota positiva 0.25
+   shBRD4    media -0.40  linee 7  quota positiva 0.14
+   shTP53    media +0.62  linee 8  quota positiva 1.00
+   shYAP1    media +0.16  linee 5  quota positiva 0.80
+   shTEAD1   media -0.06  linee 7  quota positiva 0.43
+
+sospetti noti, z di MBNL2 :
+   shEZH2    media +0.54  linee 8  quota positiva 1.00
+   shHDAC1   media +0.45  linee 8  quota positiva 0.75
+   shHDAC2   media +0.24  linee 8  quota positiva 0.62
+   shHDAC3   media +0.48  linee 8  quota positiva 0.75
+   shKDM1A   media +0.04  linee 7  quota positiva 0.43
+   shMYBL2   media +0.16  linee 8  quota positiva 0.62
+   shE2F1    media +0.22  linee 8  quota positiva 0.75
+   shPRKCB   media +0.77  linee 7  quota positiva 0.86
+   shEWSR1   media -0.05  linee 6  quota positiva 0.33
+   shFLI1    media +0.39  linee 7  quota positiva 0.71
+   shSOX2    media +0.17  linee 8  quota positiva 0.62
+   shMYC     media +0.10  linee 8  quota positiva 0.62
+   shBRD4    media -0.06  linee 7  quota positiva 0.57
+   shTP53    media -0.17  linee 8  quota positiva 0.38
+   shYAP1    media -0.26  linee 5  quota positiva 0.60
+   shTEAD1   media +0.48  linee 7  quota positiva 0.86

@@ -1,0 +1,50 @@
+CpG letti: 272 | campioni: 108 | mediana dei valori 0.786
+linee comuni: 18 []
+
+== MBNL1 promotore: 26 CpG
+   metilazione media per linea: mediana 0.242, da 0.194 a 0.295 | A673 0.271
+   (1) Spearman metilazione-livello del gene: +0.02, p a una coda 0.524 (attesi <= -0,5 e < 0,05) | con la risposta allo spegnimento: +0.38
+   (2) spento meno acceso: mediana +0.001; scende di almeno 0,05 in 0 linee su 16
+
+== MBNL1 secondo_inizio: 1 CpG
+   meno di 3 CpG: non valutabile
+
+== MBNL1 GGAA: 0 CpG
+   meno di 3 CpG: non valutabile
+
+== MBNL1, tutti i CpG del gene +/- 100 kb che variano (102): con |Spearman| >= 0,6 col livello: 0 | rimescolati: mediana 0, 95° 3
+                    pos   rho  media  A673
+cg20388822  152466920.0 -0.52   0.43  0.16
+cg20409397  152312375.0 -0.36   0.78  0.83
+cg25607284  152298847.0 -0.36   0.07  0.07
+cg25006077  152458228.0 -0.28   0.66  0.82
+cg15869663  152268408.0 -0.27   0.39  0.68
+cg24446129  152292129.0 -0.25   0.86  0.88
+cg15000031  152379585.0 -0.23   0.62  0.66
+cg18832411  152472191.0 -0.20   0.54  0.20
+                    pos   rho  media  A673
+cg21210021  152260789.0  0.43   0.86  0.87
+cg22391218  152414995.0  0.43   0.87  0.88
+cg13989603  152257152.0  0.56   0.85  0.87
+cg18503195  152193812.0  0.60   0.73  0.77
+
+== MBNL2 promotore: 11 CpG
+   metilazione media per linea: mediana 0.156, da 0.106 a 0.413 | A673 0.180
+   (1) Spearman metilazione-livello del gene: -0.10, p a una coda 0.349 (attesi <= -0,5 e < 0,05) | con la risposta allo spegnimento: +0.10
+   (2) spento meno acceso: mediana +0.003; scende di almeno 0,05 in 0 linee su 16
+
+== MBNL2, tutti i CpG del gene +/- 100 kb che variano (108): con |Spearman| >= 0,6 col livello: 1 | rimescolati: mediana 1, 95° 3
+                   pos   rho  media  A673
+cg09234546  97273476.0 -0.49   0.52  0.24
+cg18842353  97141797.0 -0.45   0.16  0.08
+cg18973863  97141858.0 -0.38   0.29  0.19
+cg21304508  97141263.0 -0.38   0.33  0.15
+cg05676204  97276246.0 -0.36   0.73  0.76
+cg21613620  97274987.0 -0.31   0.36  0.18
+cg00046899  97125435.0 -0.31   0.09  0.07
+cg12853247  97275464.0 -0.29   0.18  0.10
+                   pos   rho  media  A673
+cg06784689  97338856.0  0.54   0.88  0.90
+cg06155414  97241056.0  0.54   0.82  0.85
+cg15958034  97237141.0  0.58   0.84  0.85
+cg05041591  97363875.0  0.64   0.87  0.89

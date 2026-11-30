@@ -1,0 +1,7 @@
+corse 30 con errore: []
+         confronto  nt  MBNL2  MBNL1  NR0B1  NKX2_2  divisione  cpm_MBNL2_ctl  eventi     T     S
+ Romidepsin 2.5 nM   3   1.14  -0.71   0.44   -1.95      -1.04           6.04      26 -0.47 -0.03
+   Romidepsin 5 nM   3   1.20  -1.09   0.06   -3.43      -1.19           6.04      27  0.66  0.04
+ Panobinostat 5 nM   3   0.32  -0.40  -0.26    0.01      -0.37           6.04      27 -1.60 -0.25
+Panobinostat 10 nM   3   0.86  -0.30   0.01    0.03      -0.74           6.04      27 -1.29 -0.30
+replicata (MBNL2 >= +0,8 in almeno 3 su 4): 3 su 4 | montaggio (T<0 e S<=-0,25 in almeno 3 su 4): 1 su 4

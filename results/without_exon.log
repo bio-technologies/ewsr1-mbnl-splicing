@@ -1,0 +1,36 @@
+CONTROLLO DEL PROGRAMMA (con tutti e 32 gli esoni deve ridare i valori pubblicati)
+  Ewing: esperimenti pubblicati 47 | ritrovati 47 | differenza massima di S 0.000040 | di T 0.000035
+  DSRCT: esperimenti pubblicati 14 | ritrovati 14 | differenza massima di S 0.000000 | di T 0.000000
+  -> CONTROLLO SUPERATO
+
+(a) SARCOMA DI EWING, FUSIONE SPENTA (attesi senza l'esone: T < 0 in almeno l'80% e S mediano <= -0,25)
+  dal 2020: 37 esperimenti | con 32 esoni: T < 0 in 36, S mediano -0.428 | senza l'esone: leggibili 37, T < 0 in 35 (95%), S mediano -0.394
+  fino al 2019: 10 esperimenti | con 32 esoni: T < 0 in 9, S mediano -0.591 | senza l'esone: leggibili 10, T < 0 in 9 (90%), S mediano -0.543
+  tutti: 47 esperimenti | con 32 esoni: T < 0 in 45, S mediano -0.497 | senza l'esone: leggibili 47, T < 0 in 44 (94%), S mediano -0.450
+  i primi 14: 14 esperimenti | con 32 esoni: T < 0 in 14, S mediano -0.838 | senza l'esone: leggibili 14, T < 0 in 14 (100%), S mediano -0.814
+  linee diverse da A673: 23 esperimenti | con 32 esoni: T < 0 in 22, S mediano -0.353 | senza l'esone: leggibili 23, T < 0 in 22 (96%), S mediano -0.329
+  l'esone di MBNL1 è leggibile in 44 esperimenti su 47 | variazione di S togliendolo: mediana +0.049, la più grande +0.339 (SRP201842, A673, siRNA)
+  esperimenti in cui cambia il segno di T: 1 SRP656037 A673, siRNA 72 ore (-0.12 -> +0.13)
+  -> REGGE
+
+(b) DSRCT (attesi senza l'esone: spegnimenti T < 0 in 8 su 8 e S mediano <= -0,25; accensioni T > 0 in almeno 5 su 6)
+  spegnimenti: 8 | con 32 esoni S mediano -0.403 | senza l'esone T < 0 in 8, S mediano -0.405
+  accensioni: 6 | con 32 esoni S mediano +0.189 | senza l'esone T > 0 in 5, S mediano +0.186
+  -> REGGE
+
+(c) SPOSTAMENTO CONTRO AUMENTO DI MBNL1, 44 esperimenti con l'espressione (attesi senza l'esone: rho <= -0,30, p < 0,01)
+  con 32 esoni rho -0.503 (p 0.0005) | senza l'esone rho -0.490 (p 0.0007) | senza l'esone, contro MBNL2 -0.384
+  -> REGGE
+
+(d) CURVA A DOSI DI MBNL1 (HEK293, rMATS): esoni della firma ritrovati 29; l'esone di MBNL1 è fra questi: True
+  con l'esone: rho dose-punteggio -0.975, pendenza -0.5908 (pubblicata -0.5908) | senza: rho -0.975, pendenza -0.6078 (+2.9%)
+  S per dose con l'esone: [-0.407, -0.77, -1.229, -1.498, -1.753] | senza: [-0.388, -0.773, -1.256, -1.546, -1.815]
+  quota spiegata dalla quantità di MBNL1: primi 14 Ewing 0.277 -> senza l'esone 0.313 | DSRCT 0.847 -> 0.898 | tutti i 44 Ewing 0.277 -> 0.363
+  (attesi senza l'esone: rho <= -0,70; pendenza entro il 20%; Ewing 0,28 ± 0,10; DSRCT 0,85 ± 0,20)
+  -> REGGE
+
+(e) ESPERIMENTI NOTI DI PERDITA DI MBNL: valutabili 21 | differenza massima fra T ricalcolato e pubblicato 0.000000
+  con 32 esoni: segno atteso in 19 su 21 | senza l'esone: valutabili 21, segno atteso in 19 (attesi almeno 17)
+  -> REGGE
+
+ESITO: TUTTO REGGE SENZA L'ESONE DI MBNL1

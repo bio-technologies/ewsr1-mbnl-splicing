@@ -1,0 +1,17 @@
+corse 74 | con errore []
+
+===== SRP455459: campioni 18 | esoni dell insieme fisso 16 | in ARCHS4 18
+  (a) tra 17 campioni, 23386 geni
+   (a): MBNL1 -0.703, posizione 431 su 23386 (1.84%)
+   (a): MBNL2 -0.662, posizione 626 su 23386 (2.68%)
+      primi: FBXO32 -0.93, MB -0.93, MYOZ1 -0.91, SYNE1 -0.90, PYGM -0.90, NMRK2 -0.90, MITF -0.90, TRDN -0.90
+  (b) dentro lo stesso malato, 8 malati
+   (b): MBNL1 -0.476, posizione 2122 su 23386 (9.07%)
+   (b): MBNL2 -0.452, posizione 2307 su 23386 (9.86%)
+      primi: ATP8A2P2 -1.00, HSPB7 -1.00, EXTL1 -1.00, CACNG1 -0.98, PDE4DIP -0.98, SNTA1 -0.98, FABP3 -0.98, SHISA4 -0.98
+  PROVA R1: REPLICATA
+  punteggio prima/metà cura (mediana): {'mid': 0.372, 'pre': 0.552} | MBNL1: {'mid': 6.92, 'pre': 6.23}
+
+===== SRP539879: campioni 26 | esoni dell insieme fisso 12 | in ARCHS4 0
+   {}
+  PROVA R2: NON VALUTABILE (nessun campione in ARCHS4)

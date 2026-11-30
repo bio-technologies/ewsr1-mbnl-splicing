@@ -1,0 +1,14 @@
+studio,esperimento,tipo,campioni,in_archs4,milioni,MBNL1,MBNL2,NR0B1,NKX2_2,MKI67,CCNB1,PLK1,CDC20,AURKA,FLI1,EWSR1,CD44,divisione
+SRP273158,"A673, siRNA, 72 h",verdetto,4,4,42 / 52,-0.54319,1.556008,-2.132094,-1.212078,-1.947977,-1.10956,-1.847297,-1.042685,-1.242305,-1.903452,-0.653729,4.062766,-1.437965
+SRP316442,"A673, shRNA con vettore vuoto contro shRNA con EWS/FLI rimessa",verdetto,6,6,97 / 116,0.932164,0.805695,-0.684465,-1.072169,-0.318007,-0.313645,-0.317942,-0.186296,-0.488906,-0.535824,-0.295475,2.873442,-0.324959
+SRP340258,"A673, esiRNA",verdetto,4,4,79 / 130,0.116989,1.308768,-1.954153,-1.332814,0.081338,-0.142603,-0.44698,-0.204181,-0.332632,-1.059924,-0.249559,3.586863,-0.209012
+SRP433058,"A673, shRNA inducibile (sh908), doxiciclina",verdetto,6,0,,,,,,,,,,,,,,
+SRP505795,"A673, CRISPR (sgFLI1), 7 giorni",verdetto,6,0,,,,,,,,,,,,,,
+SRP505795,"EWS502, degradazione (dTAG), 24 h",verdetto,6,0,,,,,,,,,,,,,,
+SRP650013,"CHP-100, shRNA con vettore vuoto contro shRNA di controllo e EWS/FLI rimessa",verdetto,9,0,,,,,,,,,,,,,,
+SRP665172,"A673 (Asp14), shRNA inducibile, 7 giorni, RNA totale",verdetto,6,0,,,,,,,,,,,,,,
+SRP505795,"A673-dHALO, degradazione (VH0032), 24 h",a parte: secondo esperimento della stessa linea e dello stesso studio,6,0,,,,,,,,,,,,,,
+SRP169096,"Ews1 (coltura da tumore), shRNA",a parte: un campione per lato,2,2,41 / 42,0.641168,1.752085,-2.077702,-0.624921,-4.678006,-3.42366,-3.443688,-3.987827,-2.723117,-0.90579,-0.240103,1.225064,-3.65126
+SRP169096,"Ews2 (coltura da tumore), shRNA",a parte: un campione per lato,2,2,46 / 42,0.125773,1.004857,-3.204477,-2.181797,-2.946398,-1.713972,-2.580342,-1.77644,0.388927,-0.74926,-0.319642,5.879889,-1.725645
+SRP316582,"HEK-293EBNA, EWS/FLI espressa (714) contro vettore vuoto (197)",a parte: fusione espressa in cellule che non la hanno,6,6,78 / 107,-0.0708,-0.233482,3.045735,-0.041177,0.019227,0.021673,-0.094751,-0.022516,-0.014542,3.548698,0.521037,-0.332903,-0.018182
+SRP273158,"HEK293T, EWS-FLI1 espressa da plasmide contro siRNA di controllo",a parte: fusione espressa in cellule che non la hanno,6,6,50 / 59,-0.340477,-0.537978,0.089845,-0.56077,-0.541279,-0.044872,-0.220274,0.082656,-0.067662,14.496304,6.702842,0.905438,-0.158286

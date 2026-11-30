@@ -1,0 +1,11 @@
+estimate 1.0.13 
+
+=== DSRCT dei pazienti (57 tumori) ===
+tumori 57 | ESTIMATE contro il nostro punteggio di cellule normali: stroma +0.89, immunitario +0.67, somma +0.81
+MBNL1 contro stroma +0.51, immunitario +0.54 | punteggio di splicing contro stroma -0.70, immunitario -0.56
+E1 splicing-MBNL1: semplice -0.738 | nostro punteggio fermo -0.555 | stroma e immunitario ESTIMATE fermi -0.642 (p perm. 0.0001) | per paziente (34) -0.632 (p 0.0001)
+E2 attivita' della fusione-MBNL1: semplice -0.641 | nostro punteggio e proliferazione fermi -0.434 | stroma, immunitario, proliferazione fermi -0.379 (p perm. 0.0018) | per paziente (34) -0.290 (p 0.0512)
+   (descrittivo) attivita' della fusione-splicing, stessi fattori fermi: +0.605 | attivita' contro stroma -0.73, immunitario -0.79
+
+=== sarcomi di adulti TCGA ===
+E3 tumori 224 | splicing-MBNL1: tipo fermo -0.629 | tipo, stroma e immunitario fermi -0.659 (p perm. 0.0001) | MBNL1 contro stroma +0.01, immunitario +0.11 (tipo fermo)

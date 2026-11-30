@@ -1,0 +1,40 @@
+== 1) le 4 giunzioni di MBNL1, una per una (abbondanza / riferimenti, log2)
+        lMBNL1_0  lMBNL1_1  lMBNL1_2  lMBNL1_3
+dose                                          
+0.0       -2.047    -1.799    -4.116    -3.662
+100.0     -1.854    -1.572    -4.561    -4.098
+170.0     -0.877    -0.582    -3.879    -4.336
+250.0     -0.061     0.300    -4.492    -5.390
+280.0      0.207     0.579    -4.463    -6.078
+1000.0     0.907     1.603    -4.890    -7.146
+
+  Spearman di ogni giunzione con la dose (serve >= +0,70 per dire che sale):
+   giunzione MBNL1_0: rho +0.969  (dose 0 -2.05 -> dose max +0.91)  -> sale
+   giunzione MBNL1_1: rho +0.962  (dose 0 -1.80 -> dose max +1.60)  -> sale
+   giunzione MBNL1_2: rho -0.455  (dose 0 -4.12 -> dose max -4.89)  -> NON sale
+   giunzione MBNL1_3: rho -0.969  (dose 0 -3.66 -> dose max -7.15)  -> NON sale
+
+  giunzioni che salgono: 2 su 4 -> la media sottostima l'induzione: ricalcolo solo su quelle che salgono
+
+== 2) la curva con la quantita' usata, e le pendenze locali
+ dose      S    dM  pend_locale
+  100 -0.407 0.224       -1.813
+  170 -0.770 1.192       -0.376
+  250 -1.229 2.047       -0.536
+  280 -1.498 2.320       -0.988
+ 1000 -1.753 3.218       -0.284
+  intervallo utilizzabile (pendenze consecutive entro un fattore 2): da +0.22 a +2.32 log2 di MBNL1
+  pendenza piu' ripida -1.813 | piu' piatta -0.284 | retta per l'origine -0.591 (prima era -0.6715)
+
+== 3) quanta parte dello spostamento spiega la quantita' di MBNL1, con ciascuna pendenza
+  (spostamento di MBNL1: Ewing mediano +0.37 log2, DSRCT +0.54; intervallo utilizzabile da +0.22 a +2.32)
+           pendenza      k  DSRCT  Ewing
+        piu' piatta -0.284  0.407  0.133
+retta per l'origine -0.591  0.847  0.277
+        piu' ripida -1.813  2.600  0.849
+  (pendenza "piu' ripida": il DSRCT viene sovra-spiegato 2.60 > 1,3 -> si scarta)
+
+== lettura fissata prima
+  lo spostamento di MBNL1 dell'Ewing cade DENTRO l'intervallo utilizzabile
+  quota dell'Ewing con le pendenze ammesse: da 0.13 a 0.28
+  -> (a) la quota resta come scritta

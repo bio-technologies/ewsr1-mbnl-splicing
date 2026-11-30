@@ -1,0 +1,63 @@
+ordine,gruppo,S,studio
+1,Myotonic dystrophy patients,1.8378797780003218,SRP082676
+1,Myotonic dystrophy patients,1.6793124757223745,SRP057118
+1,Myotonic dystrophy patients,0.7613627594429203,SRP182023
+1,Myotonic dystrophy patients,0.8399479641754244,SRP182023
+1,Myotonic dystrophy patients,0.30721447798012136,SRP182023
+1,Myotonic dystrophy patients,0.3857996799603208,SRP182023
+1,Myotonic dystrophy patients,0.8665297300507508,SRP187054
+1,Myotonic dystrophy patients,0.9474513762995432,SRP187054
+1,Myotonic dystrophy patients,1.991808989523526,SRP118087
+2,MBNL depleted,1.0218954198298835,SRP068014
+2,MBNL depleted,0.5208958736572773,SRP068014
+2,MBNL depleted,1.2878579166917004,SRP139891
+2,MBNL depleted,0.3097776008719398,SRP077885
+2,MBNL depleted,0.9265827229514277,SRP077885
+3,"Fusion silenced, Ewing sarcoma",-1.049929918042055,SRP185614
+3,"Fusion silenced, Ewing sarcoma",-0.11820205703173879,SRP278407
+3,"Fusion silenced, Ewing sarcoma",-0.18382771382252241,SRP278407
+3,"Fusion silenced, Ewing sarcoma",-1.5220968270908244,SRP201842
+3,"Fusion silenced, Ewing sarcoma",-0.9631690387837515,SRP201842
+3,"Fusion silenced, Ewing sarcoma",-0.4200474465918191,SRP291297
+3,"Fusion silenced, Ewing sarcoma",-1.0686122198007142,SRP316026
+3,"Fusion silenced, Ewing sarcoma",-0.9729676522508086,SRP300739
+3,"Fusion silenced, Ewing sarcoma",-0.6434449674084933,SRP300739
+3,"Fusion silenced, Ewing sarcoma",-1.1281291802750952,SRP300739
+3,"Fusion silenced, Ewing sarcoma",-0.16826926511437446,SRP339581
+3,"Fusion silenced, Ewing sarcoma",-0.7138182553901631,SRP347456
+3,"Fusion silenced, Ewing sarcoma",-1.0086573444932307,SRP438234
+3,"Fusion silenced, Ewing sarcoma",-0.41597099076508803,SRP419970
+4,"Fusion silenced, DSRCT",-0.6684578439728454,SRP221999
+4,"Fusion silenced, DSRCT",-0.7804018434582025,SRP221999
+4,"Fusion silenced, DSRCT",-0.5834809311757952,SRP396315
+4,"Fusion silenced, DSRCT",-0.36434650140965125,SRP480141
+4,"Fusion silenced, DSRCT",-0.44240454499015475,SRP480141
+4,"Fusion silenced, DSRCT",-0.20764467776787746,SRP480141
+4,"Fusion silenced, DSRCT",-0.22525365739053185,SRP480141
+4,"Fusion silenced, DSRCT",-0.06306484446325317,SRP509744
+5,"Fusion expressed, healthy cells",0.25419946893703776,SRP396315
+5,"Fusion expressed, healthy cells",0.31790435301257436,SRP396315
+5,"Fusion expressed, healthy cells",0.2107196019307442,SRP396315
+5,"Fusion expressed, healthy cells",0.1500095664345236,SRP480141
+5,"Fusion expressed, healthy cells",0.16654577182463856,SRP480141
+5,"Fusion expressed, healthy cells",0.06579448734631956,SRP480141
+6,Other fusion oncogenes,-0.20041674678217436,SRP328539
+6,Other fusion oncogenes,-0.5722209611335527,SRP474482
+6,Other fusion oncogenes,-0.046698886454963985,SRP337871
+6,Other fusion oncogenes,-0.04963999929540025,SRP327483
+6,Other fusion oncogenes,-0.04044698961513136,SRP327483
+6,Other fusion oncogenes,-0.01621071935201294,SRP327483
+6,Other fusion oncogenes,0.15695978689762025,SRP126663
+6,Other fusion oncogenes,0.14835798126535965,SRP126663
+6,Other fusion oncogenes,-0.22472743798041966,SRP126663
+6,Other fusion oncogenes,-0.5775090652164035,SRP568902
+6,Other fusion oncogenes,-0.8098784469145249,SRP568902
+6,Other fusion oncogenes,-0.17712213854363779,ERP117094
+6,Other fusion oncogenes,-0.20756310341631162,SRP427877
+6,Other fusion oncogenes,-0.37924599766600475,SRP427877
+6,Other fusion oncogenes,-0.26841099069531643,SRP295482
+6,Other fusion oncogenes,-0.35514263118534867,SRP295485
+6,Other fusion oncogenes,-0.024151458948265373,SRP402135
+6,Other fusion oncogenes,-0.1532548281446101,SRP445817
+7,Cells without fusion,-0.05862695897345967,SRP427877
+7,Cells without fusion,-0.008060014139298018,SRP427877

@@ -1,0 +1,632 @@
+apl/expression_culture.tsv.gz	made by a command of block c20: python apl_expression.py
+apl/expression_patients.parquet	made by a command of block c20: python apl_expression.py
+archs4_lines/ewing_counts.npy	made by a command of block c20: python archs4_ewing_lines.py estrai > archs4_lines/estrai.log
+archs4_lines/ewing_meta.tsv	made by preparation ewing_samples: python archs4_ewing_samples.py (input: base (ARCHS4))
+archs4_lines/genes.txt	made by a command of block c20: python archs4_ewing_lines.py estrai > archs4_lines/estrai.log
+array/GPL5175.txt	download: group geo of reproduce/data.tsv
+array/m68776.txt.gz	download: group geo of reproduce/data.tsv
+cd44/ena.tsv	download: group ena of reproduce/data.tsv
+cerca_sc/GSE176400.txt	download: group geo of reproduce/data.tsv
+chip/ann/refGene_hg19.txt.gz	download: group base of reproduce/data.tsv
+clip/hg38ToHg19.over.chain.gz	download: group base of reproduce/data.tsv
+dati/ann/gencode.v44.metadata.HGNC.gz	download: group c22 of reproduce/data.tsv
+dati/genomi/hg38.2bit	download: group base of reproduce/data.tsv
+dati/geo/gse224003/GSM7009730_SKNMC_FlagCHD4.macs2.p1e9_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse224003/GSM7009731_SKNMC_HDAC2.macs2.p1e9_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse224003/GSM7009732_SKNMC_MTA2.macs2.p9.Ex_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse224003/GSM7009733_SKNMC_RBBP4.macs2.p1e7_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse224003/GSM7009734_SKNMC_Fli.macs2.p5.Ex_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse224003/GSM7009735_SKNMC_H3K27ac.macs2.p9.Ex_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse263504/GSE263504_raw_counts_ef1.txt.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse291133/GSE291133_tcReadCount.tsv.gz	download: group c22 of reproduce/data.tsv
+dati/geo/gse293629/GSM8887379_D1471T20_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887380_D1471T21_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887381_D1471T22_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887382_D1471T29_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887383_D1471T30_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887384_D1471T31_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887385_D066T23_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887386_D066T31_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887387_D066T24_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887388_D066T32_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887389_D066T21_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887390_D066T27_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887391_D066T22_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887392_D066T28_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887393_D1255T65ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887394_D1255T66ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887395_D1255T67ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887396_D1255T74ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887397_D1255T75ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887398_D1255T76ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887399_D066T25_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887400_D066T29_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887401_D066T26_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/gse293629/GSM8887402_D066T30_ReadsPerGene.out.tab.gz	extracted by python study2025_expression.py from GSE293629_RAW.tar (download: group c22 of reproduce/data.tsv)
+dati/geo/hgnc.tsv	download: group espr of reproduce/data.tsv
+dati/geo/pax7_ikzf2/GSE320129_salmon.merged.gene_tpm.tsv.gz	download: group c22 of reproduce/data.tsv
+dati/geo/pax7_ikzf2/GSM8887403_D523C10_D523C20_narrow_peaks.narrowPeak.gz	download: group c22 of reproduce/data.tsv
+dati/lincs_prep/genes.tsv	made by preparation lincs: python lincs_prepare.py (input: lincs)
+dati/lincs_prep/kd_sh.npy	made by preparation lincs: python lincs_prepare.py (input: lincs)
+dati/lincs_prep/kd_sh.tsv	made by preparation lincs: python lincs_prepare.py (input: lincs)
+dati/trascrittomica/CCLE_TPMLogp1.csv	download: group espr of reproduce/data.tsv
+dati/trascrittomica/Model.csv	download: group espr of reproduce/data.tsv
+dati/trascrittomica/probemap_gencode23.tsv	download: group espr of reproduce/data.tsv
+dati/trascrittomica/tcga.parquet	made by preparation tcga_ccle: python prepare_tcga_ccle_expression.py (input: espr)
+degron/GSE291060_salmon.merged.gene_counts.tsv.gz	download: group geo of reproduce/data.tsv
+dsrct/alias.tsv	download: group ena of reproduce/data.tsv
+dsrct_cohorts/GSE267805_gsm.txt	download: group geo of reproduce/data.tsv
+dsrct_cohorts/gr_bulk/GSE267805_salmon.merged.gene_tpm.csv.gz	download: group geo of reproduce/data.tsv
+dsrct_cohorts/gr_bulk/patients_s.tsv	made by a command of block c12: python dsrct_second_cohort.py corretta > dsrct_cohorts/gr_bulk/test_v3b.log
+dsrct_tumors/ena.tsv	download: group ena of reproduce/data.tsv
+dsrct_tumors/gsm.txt	download: group geo of reproduce/data.tsv
+dsrct_tumors/matrix.txt.gz	download: group geo of reproduce/data.tsv
+ena_ewing.tsv	download: group ena of reproduce/data.tsv
+encode/clip/ENCFF206RIM.bed.gz	download: group annot of reproduce/data.tsv
+encode/clip/ENCFF871NYM.bed.gz	download: group annot of reproduce/data.tsv
+escla/GPL23126.txt	download: group geo of reproduce/data.tsv
+escla/GSE176190_series_matrix.txt.gz	download: group geo of reproduce/data.tsv
+ewing14/counts.npy	made by preparation culture_counts: python ewing14_mbnl_expression.py > ewing14/evaluate.log (input: base (ARCHS4))
+hdac_inhibitors/GSE280573_counts.txt.gz	download: group geo of reproduce/data.tsv
+hdac_inhibitors/ena280573.tsv	download: group ena of reproduce/data.tsv
+insiemi/CellMarker_2024.gmt	download: group annot of reproduce/data.tsv
+insiemi/ENCODE_and_ChEA_Consensus_TFs_from_ChIP-X.gmt	download: group annot of reproduce/data.tsv
+insiemi/GO_Biological_Process_2023.gmt	download: group annot of reproduce/data.tsv
+insiemi/MSigDB_Hallmark_2020.gmt	download: group annot of reproduce/data.tsv
+insiemi/Tabula_Sapiens.gmt	download: group annot of reproduce/data.tsv
+jx_tcga/chr10_73817555_73819531.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr10_73817555_73821681.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr10_73819646_73821681.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr11_72010855_72012400.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr11_72010855_72012894.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr11_72012443_72012894.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_10704149_10709907.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_10704149_10713210.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_10710115_10713210.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_32737162_32737864.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_32737162_32740063.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_32737943_32740063.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_42375075_42384939.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_42375075_42387455.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr12_42384997_42387455.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr13_110893264_110900529.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr13_110893264_110906032.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr13_110900695_110906032.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr15_85658591_85662387.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr15_85658591_85664562.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr15_85662454_85664562.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_17142766_17143555.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_17142766_17146035.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_17143670_17146035.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_45962471_45971858.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_45962471_45978374.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_45971946_45978374.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_50974948_50975862.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_50974948_50977107.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr17_50975902_50977107.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_168004794_168015780.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_168004794_168022987.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_168015952_168022987.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_227213220_227219262.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_227213220_227254063.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_227219421_227254063.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_228353063_228356150.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_228353063_228362575.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_228356194_228362575.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_36361341_36367851.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_36361341_36385722.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr1_36368085_36385722.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr20_63873817_63875815.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr20_63873817_63882718.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr20_63875876_63882718.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr22_29529240_29531077.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr22_29529240_29531830.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr22_29531111_29531830.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_109808405_109808749.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_109808405_109813459.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_109808896_109813459.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_110558048_110562611.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_110558048_110563102.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_110562758_110563102.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_121430178_121445448.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_121430178_121447336.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr2_121445497_121447336.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_152445540_152446703.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_152445540_152447619.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_152446758_152447619.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_37355188_37361242.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_37355188_37366079.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr3_37361306_37366079.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_48383785_48394575.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_48383785_48420124.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_48394654_48420124.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_75514521_75515432.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_75514521_75516771.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr4_75515533_75516771.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr5_88761126_88761268.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr5_88761126_88804597.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr5_88761329_88804597.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_17787876_17789871.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_17787876_17794248.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_17789911_17794248.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_43778919_43780731.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_43778919_43781955.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr6_43780804_43781955.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_50703909_50705139.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_50703909_50755886.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_50705324_50755886.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_843521_849922.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_843521_851383.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr7_850034_851383.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_73688814_73738283.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_73688814_73746782.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_73738350_73746782.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_93917080_93917910.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_93917080_93922015.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr8_93917946_93922015.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr9_93558011_93558580.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr9_93558011_93561108.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chr9_93558719_93561108.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chrX_31121931_31126641.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chrX_31121931_31134101.tsv	download: group snaptron of reproduce/data.tsv
+jx_tcga/chrX_31126674_31134101.tsv	download: group snaptron of reproduce/data.tsv
+logan_snp/ncbiRefSeqSelect.txt.gz	download: group annot of reproduce/data.tsv
+master_regulators/culture_counts.tsv.gz	made by preparation master_regulator_tables: python master_regulators_prepare.py (input: base (ARCHS4), icgc, geo (GSE264741))
+master_regulators/dsrct_tum_counts.tsv.gz	made by preparation master_regulator_tables: python master_regulators_prepare.py (input: base (ARCHS4), icgc, geo (GSE264741))
+master_regulators/icgc_counts.tsv.gz	made by preparation master_regulator_tables: python master_regulators_prepare.py (input: base (ARCHS4), icgc, geo (GSE264741))
+master_regulators/rete_DSRCT.rds	made when missing by: Rscript deseq2_corto_master_regulators.R (block c18)
+master_regulators/rete_Ewing.rds	made when missing by: Rscript deseq2_corto_master_regulators.R (block c18)
+mbnl12/ensembl_paraloghi_MBNL1.json	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/ensembl_versione.json	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/gtex_mediane.json	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/uniprot_Q5VZF2.fasta	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/uniprot_Q5VZF2.json	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/uniprot_Q9NR56.fasta	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+mbnl12/uniprot_Q9NR56.json	fetched by the program itself when missing: python mbnl1_mbnl2_comparison.py (Ensembl, UniProt, GTEx)
+meta.parquet	made by preparation sample_table: python prepare_sample_table.py (input: snaptron (samples.tsv))
+metil/EPIC.hg38.manifest.tsv.gz	download: group annot of reproduce/data.tsv
+metil/GSE176334_series_matrix.txt.gz	download: group geo of reproduce/data.tsv
+nat/archs4_meta.parquet	made by preparation archs4_descriptions: python prepare_archs4_descriptions.py (input: base (ARCHS4))
+other_fusions/ena_arms.tsv	download: group ena of reproduce/data.tsv
+r3/ERP001458.ID.gz	download: group r3 of reproduce/data.tsv
+r3/ERP001458.MM.gz	download: group r3 of reproduce/data.tsv
+r3/ERP001458.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP005342.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP005342.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP005342.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP010280.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP010280.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP010280.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP019989.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP019989.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP019989.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP033559.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP033559.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP033559.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP038702.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP038702.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP038702.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP041962.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP041962.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP041962.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP045905.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP045905.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP045905.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP048562.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP048562.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP048562.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP049607.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP049607.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP049607.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP063510.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP063510.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP063510.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP065825.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP065825.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP065825.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP077885.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP077885.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP077885.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP089788.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP089788.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP089788.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP096722.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP096722.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP096722.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP099405.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP099405.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP099405.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP104405.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP104405.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP104405.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP111756.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP111756.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP111756.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP117619.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP117619.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP117619.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP124244.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP124244.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP124244.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126064.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126064.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126064.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126849.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126849.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP126849.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP142503.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP142503.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP142503.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP144520.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP144520.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP144520.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP149970.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP149970.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP149970.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP160510.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP160510.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP160510.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168620.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168620.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168620.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168621.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168621.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP168621.RR.gz	download: group r3 of reproduce/data.tsv
+r3/SRP186687.ID.gz	download: group r3 of reproduce/data.tsv
+r3/SRP186687.MM.gz	download: group r3 of reproduce/data.tsv
+r3/SRP186687.RR.gz	download: group r3 of reproduce/data.tsv
+results/cal_rmats/GSE221838_d0_v_d1000_SE.MATS.JCEC.txt.gz	download: group geo of reproduce/data.tsv
+results/cal_rmats/GSE221838_d0_v_d100_SE.MATS.JCEC.txt.gz	download: group geo of reproduce/data.tsv
+results/cal_rmats/GSE221838_d0_v_d170_SE.MATS.JCEC.txt.gz	download: group geo of reproduce/data.tsv
+results/cal_rmats/GSE221838_d0_v_d250_SE.MATS.JCEC.txt.gz	download: group geo of reproduce/data.tsv
+results/cal_rmats/GSE221838_d0_vs_d280_SE.MATS.JCEC.txt.gz	download: group geo of reproduce/data.tsv
+samples.tsv	download: group snaptron of reproduce/data.tsv
+samples_tcga.tsv	download: group snaptron of reproduce/data.tsv
+screens/chipatlas/FLI1.10.tsv	download: group annot of reproduce/data.tsv
+screens/chipatlas/FLI1.5.tsv	download: group annot of reproduce/data.tsv
+screens/chipatlas/MYBL2.10.tsv	download: group annot of reproduce/data.tsv
+screens/chipatlas/WT1.10.tsv	download: group annot of reproduce/data.tsv
+screens/coexpression_matrix.tsv.gz	made by a command of block c22: python coexpression_network_prepare.py > screens/coexpression_prep.log
+screens/n2_opentargets.json	fetched by the program itself when missing: python opentargets_genetics.py (Open Targets)
+screens/remap/chr11_57427499_57867499.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr11_57971561_58411561.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr12_124693147_125133147.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr13_40530158_40970158.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr13_97041833_97494120.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr14_49386805_49826805.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr14_69735890_70175890.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr16_88481454_88921454.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr17_39385843_39825843.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr19_21525174_21965174.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr19_36939117_37379117.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr19_55422235_55862235.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr19_56605403_57045403.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr19_5695232_6135232.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_159220344_159660344.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_167327387_167767387.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_1805051_2245051.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_200776551_201216551.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_23338713_23778713.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_28991795_29431795.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_45276969_45716969.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr1_65142706_65582706.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr20_45294041_45734041.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr20_56179503_56619503.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr21_39553631_39993631.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr22_41170633_41610633.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr2_227860820_228300820.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr2_27223338_27663338.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr2_46343588_46783588.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr3_152143631_152565780.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr3_186630586_187070586.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr3_190094076_190534076.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr4_144937119_145377119.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr5_160487665_160927665.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr5_176184519_176624519.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr6_125748506_126188506.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr6_43272061_43712061.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr6_49515881_49955881.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr6_96812740_97252740.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr7_130136772_130576772.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr8_37477900_37917900.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chr9_37370504_37810504.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+screens/remap/chrX_30204206_30409390.json	fetched by the program itself when missing: python remap_binding.py (UCSC, track ReMap 2022)
+stjude/paz_Tumor.tsv	made by preparation pdx_counts: python pdx_counts_prepare.py (input: geo (GSE318841_RAW.tar))
+stjude_cloud/SAMPLE_INFO.tsv	St. Jude Cloud (free account needed): see reproduce/SOURCES.md
+stjude_cloud/all_counts.tsv	made by preparation stjude_cloud_tables: python stjude_cloud_prepare.py; python stjude_cloud_dsrct_prepare.py (input: St. Jude Cloud (account needed))
+stjude_cloud/dsrct_counts.tsv	made by preparation stjude_cloud_tables: python stjude_cloud_prepare.py; python stjude_cloud_dsrct_prepare.py (input: St. Jude Cloud (account needed))
+stjude_cloud/dsrct_fc/SJ*feature-counts.txt	St. Jude Cloud (free account needed): see reproduce/SOURCES.md
+stjude_cloud/dsrct_info.tsv	made by preparation stjude_cloud_tables: python stjude_cloud_prepare.py; python stjude_cloud_dsrct_prepare.py (input: St. Jude Cloud (account needed))
+stjude_cloud/ewing_fc/*feature-counts.txt	St. Jude Cloud (free account needed): see reproduce/SOURCES.md
+stjude_cloud/samples.tsv	made by preparation stjude_cloud_tables: python stjude_cloud_prepare.py; python stjude_cloud_dsrct_prepare.py (input: St. Jude Cloud (account needed))
+stjude_cloud/sarcomi_fc/*feature-counts.txt	St. Jude Cloud (free account needed): see reproduce/SOURCES.md
+study2024/counts.tsv.gz	made by a command of block c22: python study2024_expression.py > study2024/expression.log
+study2025/counts.tsv.gz	made by a command of block c22: python study2025_expression.py > study2025/expression.log
+survival/A_clin.tsv	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/A_z.tsv.gz	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/B_clin.tsv	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/B_z.tsv.gz	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/C_clin.tsv	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/C_z.tsv.gz	made by preparation survival_tables: python survival_prepare.py (input: geo (GSE17679, GSE63157, GPL5175))
+survival/D57_z.tsv.gz	made by a command of block c12: python survival_prepare_icgc.py
+survival/D_clin.tsv	made by a command of block c12: python survival_prepare_icgc_dedup.py
+survival/D_z.tsv.gz	made by a command of block c12: python survival_prepare_icgc_dedup.py
+survival/icgc/DO234421__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234421__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234421__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234428__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234428__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234428__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234430__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234430__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234430__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234432__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234432__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234432__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234434__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234434__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234434__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234436__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234436__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234436__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234438__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234438__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234438__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234440__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234440__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO234440__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50459__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50459__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50459__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50460__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50460__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50460__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50461__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50461__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50461__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50462__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50462__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50463__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50463__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50464__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50464__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50465__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50465__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50465__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50466__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50466__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50466__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50468__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50468__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50468__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50470__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50470__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50472__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50472__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50472__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50474__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50474__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50474__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50476__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50476__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50476__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50479__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50479__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50481__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50481__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50483__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50483__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50483__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50485__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50485__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50485__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50487__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50487__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50487__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50489__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50489__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50489__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50489__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50491__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50491__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50493__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50493__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50495__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50495__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50497__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50497__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50497__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50499__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50499__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50499__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50501__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50501__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50503__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50503__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50505__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50505__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50507__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50507__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50507__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50509__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50509__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50511__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50511__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50511__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50513__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50513__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50513__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50514__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50514__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50514__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50516__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50516__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50516__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50518__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50518__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50518__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50520__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50520__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50522__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50522__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50524__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50524__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50524__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50526__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50526__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50526__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50528__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50528__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50528__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50530__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50530__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50531__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50531__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50533__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50533__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50534__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50534__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50536__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50536__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50537__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50537__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50539__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50539__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50539__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50541__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50541__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50542__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50542__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50543__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50543__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50544__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50544__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50545__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50545__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50545__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50547__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50547__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50547__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50549__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50549__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50549__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50550__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50550__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50550__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50551__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50551__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50551__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50553__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50553__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50553__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50555__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50555__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50555__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50557__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50557__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50557__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50559__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50559__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50561__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50561__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50562__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50562__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50564__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50564__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50565__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50565__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50565__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50567__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50567__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50567__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50568__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50568__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50568__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50570__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50570__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50571__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50571__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50571__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50572__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50572__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50572__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50573__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50573__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50575__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50575__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50577__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50577__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50579__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50579__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50581__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50581__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50581__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50584__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50584__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50584__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50586__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50586__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50586__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50588__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50588__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50591__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50591__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50594__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50594__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50597__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50597__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50599__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50599__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50599__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50601__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50601__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50601__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50604__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50604__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50607__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50607__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50609__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50609__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50612__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50612__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50615__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50615__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50618__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50618__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50621__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50621__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50621__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50623__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50623__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50623__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50625__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50625__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50628__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50628__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50628__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50630__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50630__exp_seq__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50630__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50633__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50633__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50636__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50636__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50636__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50638__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50638__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50641__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50641__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50644__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50644__exp_seq__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50644__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50646__donor__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO50646__specimen__part-00000.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO52536__donor__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO52536__specimen__part-00002.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO52537__donor__part-00001.gz	download: group icgc of reproduce/data.tsv
+survival/icgc/DO52537__specimen__part-00001.gz	download: group icgc of reproduce/data.tsv
+tcga_sarcoma/expression.tsv	made by a command of block c09: python tcga_sarcoma_prepare.py
+trab/SARC037_expected_counts.txt.gz	download: group geo of reproduce/data.tsv
+treehouse/clinical.tsv	download: group treehouse of reproduce/data.tsv
+treehouse/dsrct_all_genes.tsv	made by preparation treehouse_tables: python treehouse_extract_sarcomas.py; python treehouse_extract_dsrct.py (input: treehouse)
+treehouse/sarcomi_all_genes.tsv	made by preparation treehouse_tables: python treehouse_extract_sarcomas.py; python treehouse_extract_dsrct.py (input: treehouse)

@@ -1,0 +1,168 @@
+R 4.6.2 | DESeq2 1.52.0 | corto 1.4.0 
+
+=== GS1: DESeq2, trattato contro controllo, in ogni confronto ===
+MBNL2  Ewing spento: confronti 14 | verso atteso 14 | verso atteso con padj<0.05: 12 | log2FC mediano +1.35 (da +0.36 a +2.90)
+MBNL2  DSRCT spento: confronti 8 | verso atteso 8 | verso atteso con padj<0.05: 7 | log2FC mediano +1.07 (da +0.73 a +2.31)
+MBNL2  DSRCT acceso: confronti 6 | verso atteso 6 | verso atteso con padj<0.05: 4 | log2FC mediano -1.32 (da -1.53 a -0.53)
+MBNL1  Ewing spento: confronti 14 | verso atteso 12 | verso atteso con padj<0.05: 6 | log2FC mediano +0.54 (da -0.18 a +1.47)
+MBNL1  DSRCT spento: confronti 8 | verso atteso 7 | verso atteso con padj<0.05: 5 | log2FC mediano +0.68 (da -0.05 a +0.82)
+MBNL1  DSRCT acceso: confronti 6 | verso atteso 6 | verso atteso con padj<0.05: 2 | log2FC mediano -0.57 (da -0.96 a -0.42)
+MBNL3  Ewing spento: confronti 14 | verso atteso 4 | verso atteso con padj<0.05: 1 | log2FC mediano -0.43 (da -1.89 a +0.81)
+MBNL3  DSRCT spento: confronti 6 | verso atteso 3 | verso atteso con padj<0.05: 2 | log2FC mediano +0.29 (da -0.48 a +1.73)
+MBNL3  DSRCT acceso: confronti 6 | verso atteso 4 | verso atteso con padj<0.05: 0 | log2FC mediano -1.60 (da -2.54 a +0.32)
+ tumore   tipo    studio                         confronto    n  gene  log2FC
+  Ewing spento SRP185614    A673 (ASP14), shRNA inducibile  3v3 MBNL1  1.4706
+  Ewing spento SRP185614    A673 (ASP14), shRNA inducibile  3v3 MBNL2  2.8966
+  Ewing spento SRP278407                     CHLA10, siRNA  2v2 MBNL1 -0.1826
+  Ewing spento SRP278407                     CHLA10, siRNA  2v2 MBNL2  1.0116
+  Ewing spento SRP278407                        EW1, siRNA  2v2 MBNL1  0.1048
+  Ewing spento SRP278407                        EW1, siRNA  2v2 MBNL2  1.2771
+  Ewing spento SRP201842                       A673, siRNA  2v2 MBNL1  0.6230
+  Ewing spento SRP201842                       A673, siRNA  2v2 MBNL2  1.5460
+  Ewing spento SRP201842                       TC71, siRNA  2v2 MBNL1  0.2699
+  Ewing spento SRP201842                       TC71, siRNA  2v2 MBNL2  2.2583
+  Ewing spento SRP291297     A673, shRNA (iEF contro iLuc)  2v2 MBNL1  0.6755
+  Ewing spento SRP291297     A673, shRNA (iEF contro iLuc)  2v2 MBNL2  1.3597
+  Ewing spento SRP316026 A673, shRNA contro ri-espressione  2v2 MBNL1  0.7003
+  Ewing spento SRP316026 A673, shRNA contro ri-espressione  2v2 MBNL2  1.1475
+  Ewing spento SRP300739                    MHH-ES1, siRNA  2v2 MBNL1  0.7095
+  Ewing spento SRP300739                    MHH-ES1, siRNA  2v2 MBNL2  2.0773
+  Ewing spento SRP300739                      SKNMC, siRNA  2v2 MBNL1  0.4609
+  Ewing spento SRP300739                      SKNMC, siRNA  2v2 MBNL2  1.6827
+  Ewing spento SRP300739                 TC71, siRNA (96h)  2v2 MBNL1  0.1296
+  Ewing spento SRP300739                 TC71, siRNA (96h)  2v2 MBNL2  1.3362
+  Ewing spento SRP339581                 TC71, spegnimento  2v2 MBNL1 -0.0518
+  Ewing spento SRP339581                 TC71, spegnimento  2v2 MBNL2  0.3628
+  Ewing spento SRP347456                      A673, CRISPR  2v2 MBNL1  1.0691
+  Ewing spento SRP347456                      A673, CRISPR  2v2 MBNL2  1.2758
+  Ewing spento SRP438234        A673, EF basso contro alto  3v3 MBNL1  0.7166
+  Ewing spento SRP438234        A673, EF basso contro alto  3v3 MBNL2  1.8289
+  Ewing spento SRP419970                      SKNMC, shRNA 6v10 MBNL1  0.1608
+  Ewing spento SRP419970                      SKNMC, shRNA 6v10 MBNL2  0.4310
+  DSRCT spento SRP221999                        BER, siRNA  3v3 MBNL1  0.2141
+  DSRCT spento SRP221999                        BER, siRNA  3v3 MBNL2  1.1582
+  DSRCT spento SRP221999                         JN, siRNA  3v3 MBNL1  0.8176
+  DSRCT spento SRP221999                         JN, siRNA  3v3 MBNL2  2.0708
+  DSRCT spento SRP396315                         JN, shRNA  4v5 MBNL1  0.8180
+  DSRCT spento SRP396315                         JN, shRNA  4v5 MBNL2  1.1019
+  DSRCT acceso SRP396315            MeT-5A, EWSWT1+KTS-KTS  3v3 MBNL1 -0.9583
+  DSRCT acceso SRP396315            MeT-5A, EWSWT1+KTS-KTS  3v3 MBNL2 -1.3747
+  DSRCT acceso SRP396315                MeT-5A, EWSWT1+KTS  3v3 MBNL1 -0.9264
+  DSRCT acceso SRP396315                MeT-5A, EWSWT1+KTS  3v3 MBNL2 -1.5350
+  DSRCT acceso SRP396315                MeT-5A, EWSWT1-KTS  3v3 MBNL1 -0.4862
+  DSRCT acceso SRP396315                MeT-5A, EWSWT1-KTS  3v3 MBNL2 -0.9870
+  DSRCT spento SRP480141              BER-DSRCT, shRNA dox  2v2 MBNL1  0.7803
+  DSRCT spento SRP480141              BER-DSRCT, shRNA dox  2v2 MBNL2  0.9977
+  DSRCT spento SRP480141              BOD-DSRCT, shRNA dox  2v2 MBNL1 -0.0520
+  DSRCT spento SRP480141              BOD-DSRCT, shRNA dox  2v2 MBNL2  0.7367
+  DSRCT spento SRP480141             JN-DSRCT-1, shRNA dox  2v2 MBNL1  0.6332
+  DSRCT spento SRP480141             JN-DSRCT-1, shRNA dox  2v2 MBNL2  1.0291
+  DSRCT spento SRP480141              SK-DSRCT2, shRNA dox  2v2 MBNL1  0.7352
+  DSRCT spento SRP480141              SK-DSRCT2, shRNA dox  2v2 MBNL2  0.7278
+  DSRCT acceso SRP480141                      LP9, E+/-KTS  2v4 MBNL1 -0.6598
+  DSRCT acceso SRP480141                      LP9, E+/-KTS  2v4 MBNL2 -1.3852
+  DSRCT acceso SRP480141                        LP9, E+KTS  2v4 MBNL1 -0.4208
+  DSRCT acceso SRP480141                        LP9, E+KTS  2v4 MBNL2 -0.5327
+  DSRCT acceso SRP480141                        LP9, E-KTS  2v4 MBNL1 -0.4457
+  DSRCT acceso SRP480141                        LP9, E-KTS  2v4 MBNL2 -1.2669
+  DSRCT spento SRP509744                         JN, siRNA  3v3 MBNL1  0.4355
+  DSRCT spento SRP509744                         JN, siRNA  3v3 MBNL2  2.3098
+      padj
+ 4.57e-315
+  0.00e+00
+  2.85e-01
+  2.24e-05
+  3.74e-01
+  2.40e-16
+  5.53e-08
+  1.59e-19
+  1.26e-02
+  9.92e-76
+  1.27e-02
+  5.51e-08
+  4.34e-04
+  1.55e-07
+  8.24e-03
+  2.03e-08
+  1.78e-01
+  5.76e-04
+  7.18e-01
+  3.68e-05
+  9.46e-01
+  3.83e-01
+  1.44e-01
+  8.62e-02
+  7.29e-01
+  7.23e-03
+  4.78e-01
+  1.38e-02
+  8.12e-02
+  2.39e-25
+ 1.60e-112
+ 4.81e-290
+  7.20e-06
+  2.72e-07
+  1.66e-03
+  1.01e-04
+  1.35e-01
+  1.27e-02
+  5.89e-01
+  1.37e-01
+  1.85e-01
+  9.94e-02
+  6.98e-01
+  5.34e-07
+  3.03e-19
+  1.74e-21
+  1.02e-07
+  4.80e-07
+  3.00e-02
+  1.00e-11
+  6.75e-01
+  1.59e-01
+  2.07e-01
+  6.83e-10
+  8.66e-12
+ 4.13e-174
+
+=== GS2: reti corto sui tumori dei pazienti e master regulator ===
+Ewing : tumori 57 geni 19481 centroidi 414 
+Ewing : regolatori con almeno 10 bersagli: 414 | mediana bersagli 1066 
+
+Ewing, fusione spento (14 confronti, 10 studi): regolatori 414; con padj<0.05: 79 positivi, 256 negativi
+   MBNL1   z unito +34.26  padj 1.03e-255  posizione 4 su 414 (1.0% dall'alto)  NES positivo in 14 su 14  bersagli 1922
+   MBNL2   z unito +10.59  padj 9.64e-26  posizione 26 su 414 (6.3% dall'alto)  NES positivo in 14 su 14  bersagli 1055
+   MBNL3   z unito  +8.68  padj 9.55e-18  posizione 31 su 414 (7.5% dall'alto)  NES positivo in 14 su 14  bersagli 1066
+   RBFOX2  z unito  -6.95  padj 6.96e-12  posizione 241 su 414 (58.2% dall'alto)  NES positivo in 1 su 14  bersagli 1498
+   QKI     z unito +35.40  padj 7.18e-273  posizione 2 su 414 (0.5% dall'alto)  NES positivo in 14 su 14  bersagli 1530
+   RBPMS   z unito +33.33  padj 5.02e-242  posizione 5 su 414 (1.2% dall'alto)  NES positivo in 14 su 14  bersagli 1599
+   CELF1   z unito  -1.21  padj 0.254  posizione 143 su 414 (34.5% dall'alto)  NES positivo in 5 su 14  bersagli 591
+   PTBP1   z unito  -6.12  padj 1.65e-09  posizione 223 su 414 (53.9% dall'alto)  NES positivo in 1 su 14  bersagli 676
+   primi 12: KAT2B, QKI, ZFP36L1, MBNL1, RBPMS, AHNAK, DDX5, ERN1, RRAGC, EIF4A3, DDX60, CLK1 
+   ultimi 12: TSEN34, CSTF2, KHSRP, DHX30, CPSF3, DDX31, NCBP2, RPRD1A, MCM2, PRPF6, RBM14, RBMX 
+DSRCT : tumori 57 geni 16860 centroidi 422 
+DSRCT : regolatori con almeno 10 bersagli: 422 | mediana bersagli 871 
+
+DSRCT, fusione spento (8 confronti, 4 studi): regolatori 422; con padj<0.05: 58 positivi, 240 negativi
+   MBNL1   z unito +30.40  padj 4.15e-201  posizione 1 su 422 (0.2% dall'alto)  NES positivo in 8 su 8  bersagli 2988
+   MBNL2   z unito +28.58  padj 6.46e-178  posizione 2 su 422 (0.5% dall'alto)  NES positivo in 8 su 8  bersagli 2676
+   MBNL3   z unito  +5.13  padj 7.79e-07  posizione 26 su 422 (6.2% dall'alto)  NES positivo in 8 su 8  bersagli 801
+   RBFOX2  z unito  -0.07  padj 0.949  posizione 106 su 422 (25.1% dall'alto)  NES positivo in 4 su 8  bersagli 1058
+   QKI     z unito -10.16  padj 2.05e-23  posizione 380 su 422 (90.0% dall'alto)  NES positivo in 1 su 8  bersagli 668
+   RBPMS   z unito +11.52  padj 9.3e-30  posizione 13 su 422 (3.1% dall'alto)  NES positivo in 8 su 8  bersagli 949
+   CELF1   z unito -24.22  padj 5.71e-128  posizione 416 su 422 (98.6% dall'alto)  NES positivo in 0 su 8  bersagli 2150
+   PTBP1   z unito  -0.72  padj 0.524  posizione 126 su 422 (29.9% dall'alto)  NES positivo in 2 su 8  bersagli 464
+   primi 12: MBNL1, MBNL2, PIK3R1, AHNAK, PABPC1, ZBTB7A, SLC38A2, CWC25, PRPF18, AHNAK2, ZFP36L1, DDX59 
+   ultimi 12: SNRNP35, PSIP1, PRPF38A, GEMIN5, RBM8A, CELF1, SRSF1, CSTF2, ELAVL1, HEXIM1, RBM38, MCM2 
+
+DSRCT, fusione acceso (6 confronti, 2 studi): regolatori 422; con padj<0.05: 82 positivi, 65 negativi
+   MBNL1   z unito -17.51  padj 1.37e-66  posizione 422 su 422 (100.0% dall'alto)  NES positivo in 0 su 6  bersagli 2988
+   MBNL2   z unito -10.36  padj 2.03e-23  posizione 421 su 422 (99.8% dall'alto)  NES positivo in 0 su 6  bersagli 2676
+   MBNL3   z unito  -1.66  padj 0.202  posizione 321 su 422 (76.1% dall'alto)  NES positivo in 3 su 6  bersagli 801
+   RBFOX2  z unito  -0.31  padj 0.845  posizione 248 su 422 (58.8% dall'alto)  NES positivo in 3 su 6  bersagli 1058
+   QKI     z unito  +0.47  padj 0.768  posizione 190 su 422 (45.0% dall'alto)  NES positivo in 4 su 6  bersagli 668
+   RBPMS   z unito  -4.13  padj 0.000273  posizione 402 su 422 (95.3% dall'alto)  NES positivo in 1 su 6  bersagli 949
+   CELF1   z unito  +7.10  padj 2.47e-11  posizione 16 su 422 (3.8% dall'alto)  NES positivo in 6 su 6  bersagli 2150
+   PTBP1   z unito  -2.83  padj 0.017  posizione 375 su 422 (88.9% dall'alto)  NES positivo in 0 su 6  bersagli 464
+   primi 12: HEXIM1, RBM38, ELAVL1, PSIP1, CSTF2, NRDE2, USP22, PRPF38A, RBM8A, AKAP17A, DDX18, GEMIN5 
+   ultimi 12: AHNAK, FASTK, TSSC4, DDX60, SRSF7, PRPF18, ZBTB7A, CWC25, DDX59, PABPC1, MBNL2, MBNL1 

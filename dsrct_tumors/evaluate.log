@@ -1,0 +1,34 @@
+campioni 62 | tumori 57 | normali 5 | pazienti 34 | eventi nell insieme fisso: 24 su 32
+campioni con espressione 62 | conteggi per campione: mediana 19.7 milioni (min 7.0)
+tumori valutabili (>= 8 eventi) con espressione: 57 | pazienti 34 | eventi per tumore: mediana 24 min 16
+
+== CRITERIO: tra i tumori, punteggio contro MBNL1 (atteso Spearman <= -0,30, p a una coda < 0,01) ==
+Spearman -0.738, p di permutazione a una coda 0.00005 -> PASSA
+Un valore per paziente (34): Spearman -0.734, p a una coda 0.00005 -> SOLIDO
+
+== Descrittivi ==
+punteggio contro MBNL1 : tumori -0.74 (p neg. 0.0000) | centrato per evento -0.72 (p 0.0000) | per paziente -0.73
+punteggio contro MBNL2 : tumori -0.67 (p neg. 0.0000) | centrato per evento -0.67 (p 0.0000) | per paziente -0.61
+punteggio contro WT1   : tumori +0.27 (p neg. 0.9807) | centrato per evento +0.24 (p 0.9662) | per paziente +0.30
+punteggio contro MKI67 : tumori +0.32 (p neg. 0.9923) | centrato per evento +0.33 (p 0.9939) | per paziente +0.24
+punteggio contro MYBL2 : tumori +0.37 (p neg. 0.9976) | centrato per evento +0.37 (p 0.9978) | per paziente +0.27
+punteggio contro PTPRC : tumori -0.36 (p neg. 0.0033) | centrato per evento -0.34 (p 0.0046) | per paziente -0.49
+punteggio contro COL1A1: tumori -0.37 (p neg. 0.0027) | centrato per evento -0.36 (p 0.0029) | per paziente -0.43
+parziale punteggio-MBNL1 con PTPRC e COL1A1 fermi: -0.69 | con anche MKI67: -0.66 | punteggio-MBNL2 con PTPRC, COL1A1: -0.55
+MBNL1 contro MBNL2 +0.66 | MBNL1 contro PTPRC +0.50 | MBNL1 contro COL1A1 +0.20 | MBNL1 contro MKI67 -0.19 | MBNL1 contro WT1 -0.22
+dentro lo stesso paziente (13 pazienti con >= 2 tumori, 36 tumori): scarto del punteggio contro scarto di MBNL1 Spearman -0.56, p a una coda (permutazioni dentro il paziente) 0.0043
+fusione identificata sì (47) contro no (10): punteggio mediana 0.459 contro 0.400, Mann-Whitney p 0.013
+fusione identificata sì (47) contro no (10): MBNL1 mediana 8.053 contro 8.383, Mann-Whitney p 0.070
+fusione identificata sì (47) contro no (10): MBNL2 mediana 6.720 contro 7.184, Mann-Whitney p 0.340
+fusione identificata sì (47) contro no (10): WT1 mediana 4.931 contro 4.614, Mann-Whitney p 0.384
+
+== Tumori contro i tessuti normali ==
+punteggio: tumori 0.445 | normali 0.378 (5; valori 0.34, 0.36, 0.38, 0.41, 0.43) | quota di tumori sopra tutti i normali 56% | sotto tutti 7%
+MBNL1: tumori 8.092 | normali 8.421 (5; valori 7.79, 7.97, 8.42, 8.66, 8.80) | quota di tumori sopra tutti i normali 5% | sotto tutti 28%
+MBNL2: tumori 6.762 | normali 7.016 (5; valori 6.32, 6.41, 7.02, 7.15, 7.51) | quota di tumori sopra tutti i normali 12% | sotto tutti 19%
+WT1: tumori 4.929 | normali 2.538 (5; valori 0.15, 2.42, 2.54, 4.26, 5.31) | quota di tumori sopra tutti i normali 19% | sotto tutti 2%
+MKI67: tumori 4.304 | normali 4.016 (5; valori 2.09, 3.32, 4.02, 4.90, 6.59) | quota di tumori sopra tutti i normali 12% | sotto tutti 14%
+a gruppi (come nel pilota 22b), tumori sommati contro normali sommati: eventi 30, T +2.86, S +0.33 (positivo = tumori più "da perdita di MBNL")
+
+== Anni di sopravvivenza (descrittivo, manca lo stato in vita) ==
+pazienti con gli anni: 25 | punteggio +0.09 (p 0.67) | MBNL1 -0.10 (p 0.63) | MBNL2 -0.11 (p 0.59) | MKI67 -0.08 (p 0.71) | MYBL2 -0.12 (p 0.56)

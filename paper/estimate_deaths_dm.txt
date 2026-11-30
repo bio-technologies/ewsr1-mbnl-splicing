@@ -1,0 +1,4 @@
+mortalita annua nella coorte: 0.0204 (75 morti su 367 pazienti in 10 anni)
+frequenza  5 ogni 100.000 ->  16570 pazienti ->   339 morti ogni anno
+frequenza 20 ogni 100.000 ->  66280 pazienti ->  1354 morti ogni anno
+nel testo: fra 300 e 1.400 morti ogni anno negli Stati Uniti (stima, non un conteggio)

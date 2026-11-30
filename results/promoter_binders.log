@@ -1,0 +1,16 @@
+promotore di MBNL2 (hg38 chr13:97222332 +/- 1000): 1489 picchi, 381 proteine; con il gene misurato nella firma di Ewing 162
+promotori di controllo: 311 (da 40 regioni a caso)
+  proteine per promotore: mediana 514, 95 percentile 666; promotori "affollati" (almeno 100 proteine): 258
+
+CONTROLLO DEL CASO: proteine accese dalla fusione al promotore di MBNL2 4 (quota 0.010)
+  promotori di controllo, tutti: mediana 2, 95 percentile 5; MBNL2 oltre il 72% dei promotori
+  solo affollati: mediana 3, 95 percentile 5; quota mediana 0.005; MBNL2 oltre il 66%
+
+CANDIDATI (al promotore di MBNL2 e accesi dalla fusione): 4
+proteina  ewing_med  dsrct_kd  dsrct_ac  tipi_cellula  in_ewing  quota_ctrl  quota_ctrl_affollati  lincs_media  lincs_linee  lincs_quota  archivio_n  archivio_max                        verdetto
+    PAX7     -1.445       NaN       NaN             1     False       0.048                 0.050          NaN          NaN          NaN           0           NaN     specifico, non verificabile
+   FEZF1     -1.962       NaN       NaN             1     False       0.370                 0.442          NaN          NaN          NaN           0           NaN non specifico, non verificabile
+   IKZF2     -1.021    -0.760     1.969             1     False       0.370                 0.446          NaN          NaN          NaN           0           NaN non specifico, non verificabile
+    SOX2     -1.467     0.517     0.158             3     False       0.637                 0.725        0.166          8.0        0.625           3         0.016                   non specifico
+
+  PAX7: tipi di cellula al promotore di MBNL2: ['H9']

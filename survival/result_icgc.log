@@ -1,0 +1,43 @@
+D: pazienti 54 morti 26 | metastatici alla diagnosi 16 
+
+== Raccolta D (ICGC, Institut Curie), sopravvivenza globale ==
+MBNL2, per ogni DS in MENO                   rischio x1.07 [0.71; 1.61]  p a una coda 0.3799  (n 54, eventi 26)
+p di permutazione a una coda: 0.3745
+ESITO 23b: NON CONFERMATA 
+
+proliferazione, per DS in più               rischio x0.96 [0.64; 1.42]  p a una coda 0.5888  (n 54, eventi 26)
+MYBL2, per DS in più                        rischio x1.16 [0.78; 1.75]  p a una coda 0.2315  (n 54, eventi 26)
+MKI67, per DS in più                        rischio x0.81 [0.56; 1.19]  p a una coda 0.8581  (n 54, eventi 26)
+MBNL1, per DS in meno                        rischio x1.09 [0.79; 1.50]  p a una coda 0.3047  (n 54, eventi 26)
+cellule normali, per DS in meno              rischio x0.78 [0.52; 1.16]  p a una coda 0.8897  (n 54, eventi 26)
+metastatico alla diagnosi                    rischio x1.57  p 0.2836
+MBNL2 | proliferazione, cellule normali      rischio x1.13 [0.72; 1.77]  p a una coda 0.3019  (n 54, eventi 26)
+MBNL2 | MYBL2                                rischio x1.00 [0.63; 1.58]  p a una coda 0.5050  (n 54, eventi 26)
+MBNL2 | stadio                               rischio x1.01 [0.66; 1.56]  p a una coda 0.4738  (n 53, eventi 25)
+MBNL2 | stadio, età, sesso                  rischio x0.97 [0.62; 1.52]  p a una coda 0.5446  (n 53, eventi 25)
+MBNL2 | stadio, MYBL2                        rischio x0.94 [0.58; 1.53]  p a una coda 0.5961  (n 53, eventi 25)
+MYBL2 | MBNL2 (per DS in più)               rischio x1.17 [0.74; 1.85]  p a una coda 0.2559  (n 54, eventi 26)
+MBNL2, senza eventi (EFS)                    rischio x0.97 [0.66; 1.45]  p a una coda 0.5510  (n 54, eventi 31)
+correlazioni di MBNL2 in D (Spearman): proliferazione -0.30 | MYBL2 -0.37 | cellule normali -0.08 | MBNL1 +0.33 | stadio -0.19
+      gruppo  n vivi_5_anni
+1 terz=basso 18          48
+2 terz=medio 18          67
+3  terz=alto 18          55
+vivi a 5 anni: 59% (MBNL2 sopra la mediana) contro 55% (sotto)
+
+== Le quattro raccolte insieme (A solo primari) ==
+pazienti 171 morti 67 
+MBNL2 (per DS in meno)                   A x1.63 | B x0.95 | C x1.82 | D x1.07 || insieme x1.33 [1.07; 1.66] p a una coda 0.00555 | eterogeneità p 0.16
+MBNL2 | proliferazione, cellule normali  A x1.54 | B x1.00 | C x2.27 | D x1.13 || insieme x1.39 [1.08; 1.79] p a una coda 0.00524 | eterogeneità p 0.23
+MBNL2 | MYBL2                            A x1.28 | B x0.76 | C x1.99 | D x1.00 || insieme x1.17 [0.90; 1.52] p a una coda 0.11901 | eterogeneità p 0.15
+MBNL2 | MYBL2, proliferazione, normali   A x1.34 | B x0.83 | C x2.09 | D x1.06 || insieme x1.24 [0.94; 1.63] p a una coda 0.06625 | eterogeneità p 0.26
+MBNL1 (per DS in meno)                   A x1.03 | B x0.78 | C x1.12 | D x1.09 || insieme x1.03 [0.82; 1.29] p a una coda 0.40238 | eterogeneità p 0.80
+MYBL2 (per DS in più)                   A x2.20 | B x1.87 | C x2.06 | D x1.16 || insieme x1.61 [1.24; 2.09] p a una coda 0.00019 | eterogeneità p 0.23
+proliferazione (per DS in più)          A x1.73 | B x1.41 | C x1.62 | D x0.96 || insieme x1.29 [1.00; 1.66] p a una coda 0.02658 | eterogeneità p 0.28
+MBNL2, senza eventi (EFS)                A x1.75 | B x0.86 | C x1.69 | D x0.97 || insieme x1.23 [0.98; 1.54] p a una coda 0.03544 | eterogeneità p 0.05
+      gruppo  n vivi_5_anni
+1 terz=basso 56          47
+2 terz=medio 57          73
+3  terz=alto 58          72
+morti per terzile: basso 30 | medio 16 | alto 21 
+quattro raccolte, vivi a 5 anni: 73% (sopra la mediana, n 86) contro 55% (sotto, n 85); log-rank stratificato p 0.0204

@@ -1,0 +1,43 @@
+studio	geo	esperimento	linea	tipo	lato	regex
+SRP505949	GSE266517	ASPSCR1::TFE3 | s-TFE, fusione tolta (CRISPR)	s-TFE	verdetto	spento	^sTFE_TFE3KD
+SRP505949	GSE266517	ASPSCR1::TFE3 | s-TFE, fusione tolta (CRISPR)	s-TFE	verdetto	acceso	^sTFE_Ctrl_sgRNA
+SRP505949	GSE266517	ASPSCR1::TFE3 | FU-UR-1, shRNA inducibile	FU-UR-1	verdetto	spento	^FU-UR-1_TFE3KD_dox
+SRP505949	GSE266517	ASPSCR1::TFE3 | FU-UR-1, shRNA inducibile	FU-UR-1	verdetto	acceso	^FU-UR-1_TFE3KD_nodox
+SRP505949	GSE266517	ASPSCR1::TFE3 | 786-O (linea senza fusione), TFE3 ridotto	786-O	a parte: linea senza fusione	spento	^786-O_TFE3KD_dox
+SRP505949	GSE266517	ASPSCR1::TFE3 | 786-O (linea senza fusione), TFE3 ridotto	786-O	a parte: linea senza fusione	acceso	^786-O_TFE3KD_nodox
+SRP140586	GSE113227	SS18::SSX | HS-SY-II, shRNA	HS-SY-II	verdetto	spento	^HSSYII_shSS18-SSX1
+SRP140586	GSE113227	SS18::SSX | HS-SY-II, shRNA	HS-SY-II	verdetto	acceso	^HSSYII_shRenilla
+SRP293781	GSE162052	PAX3::FOXO1 | RH4, CRISPR, 7 giorni	RH4	verdetto	spento	^RH4_sgPAX3FOXO1_7D
+SRP293781	GSE162052	PAX3::FOXO1 | RH4, CRISPR, 7 giorni	RH4	verdetto	acceso	^RH4_sgscr_7D
+SRP335527	GSE183297	PAX3::FOXO1 | Rh30, degradazione della proteina (dTAG 72 ore)	Rh30	verdetto	spento	^Rh30_PAX3-FOXO1-FKBP_cells RNA-seq_dTAG72hr
+SRP335527	GSE183297	PAX3::FOXO1 | Rh30, degradazione della proteina (dTAG 72 ore)	Rh30	verdetto	acceso	^Rh30_PAX3-FOXO1-FKBP_cells RNA-seq_DMSO
+SRP572995	GSE292872	PAX3::FOXO1 | Rh4, shRNA inducibile, 7 giorni	Rh4	verdetto	spento	^Rh4 Clone Cells, ishP3F1, Day 7
+SRP572995	GSE292872	PAX3::FOXO1 | Rh4, shRNA inducibile, 7 giorni	Rh4	verdetto	acceso	^Rh4 Clone Cells, ishNTC, Day 7
+SRP679789	GSE321679	PAX3::FOXO1 | Rh30, CRISPR-Cas13b sul punto di fusione (due guide)	Rh30	verdetto	spento	^Rh30 cells, guide 25[57]
+SRP679789	GSE321679	PAX3::FOXO1 | Rh30, CRISPR-Cas13b sul punto di fusione (due guide)	Rh30	verdetto	acceso	^Rh30 cells, NT
+SRP477829	GSE250125	PAX3::FOXO1 | RH4, shRNA inducibile (sh4) contro shSCR	RH4	verdetto	spento	^RH4, sh4, Turbo-NLS
+SRP477829	GSE250125	PAX3::FOXO1 | RH4, shRNA inducibile (sh4) contro shSCR	RH4	verdetto	acceso	^RH4, shSCR, Turbo-NLS
+ERP132098	-	PAX3::FOXO1 | Rh4, shRNA con vettore vuoto contro fusione rimessa, 48 ore	Rh4	verdetto	spento	^48h P3F-ev
+ERP132098	-	PAX3::FOXO1 | Rh4, shRNA con vettore vuoto contro fusione rimessa, 48 ore	Rh4	verdetto	acceso	^48h P3F-P3F wt
+SRP657955	GSE314949	PAX3::FOXO1 | RH4, guida su FOXO1 (colpisce anche FOXO1 normale)	RH4	a parte: guida su FOXO1	spento	^sgFOXO1
+SRP657955	GSE314949	PAX3::FOXO1 | RH4, guida su FOXO1 (colpisce anche FOXO1 normale)	RH4	a parte: guida su FOXO1	acceso	^sg Non-targeting control
+ERP121468	-	RUNX1::RUNX1T1 | Kasumi-1, shRNA, 9 giorni	Kasumi-1	verdetto	spento	^AE1\.Day9
+ERP121468	-	RUNX1::RUNX1T1 | Kasumi-1, shRNA, 9 giorni	Kasumi-1	verdetto	acceso	^Control\.Day9
+SRP115595	-	RUNX1::RUNX1T1 | Kasumi-1, siRNA (2017)	Kasumi-1	verdetto	spento	siAE
+SRP115595	-	RUNX1::RUNX1T1 | Kasumi-1, siRNA (2017)	Kasumi-1	verdetto	acceso	control
+SRP494467	GSE261293	PML::RARA | NB4, shRNA con vettore vuoto contro fusione rimessa	NB4	verdetto	spento	^NB4_overexpression_empty vector
+SRP494467	GSE261293	PML::RARA | NB4, shRNA con vettore vuoto contro fusione rimessa	NB4	verdetto	acceso	^NB4_overexpression_HA-PML/RAR._replication
+SRP082679	GSE85988	KMT2A::AFF1 | SEM, siRNA (2016)	SEM	verdetto	spento	^SEM_siMLLAF4
+SRP082679	GSE85988	KMT2A::AFF1 | SEM, siRNA (2016)	SEM	verdetto	acceso	^SEM_siControl
+SRP035930	GSE54478	RUNX1::RUNX1T1 | Kasumi-1, siRNA (2014)	Kasumi-1	verdetto	spento	^Kasumi1_siRE
+SRP035930	GSE54478	RUNX1::RUNX1T1 | Kasumi-1, siRNA (2014)	Kasumi-1	verdetto	acceso	^Kasumi1_siMM
+SRP041840	-	TMPRSS2::ERG | VCaP, siRNA contro ERG (2015)	VCaP	verdetto	spento	^VCaP_siERG
+SRP041840	-	TMPRSS2::ERG | VCaP, siRNA contro ERG (2015)	VCaP	verdetto	acceso	^VCaP_siCtrl
+SRP396075	GSE212840	TMPRSS2::ERG | VCaP, siRNA contro ERG, due oligo (2023)	VCaP	verdetto	spento	^VCaP siERG oligo
+SRP396075	GSE212840	TMPRSS2::ERG | VCaP, siRNA contro ERG, due oligo (2023)	VCaP	verdetto	acceso	^VCaP siControl
+SRP700758	GSE331048	TMPRSS2::ERG | VCaP, shRNA inducibile contro ERG (2026)	VCaP	verdetto	spento	^VCaP\.shERG\.Dox
+SRP700758	GSE331048	TMPRSS2::ERG | VCaP, shRNA inducibile contro ERG (2026)	VCaP	verdetto	acceso	^VCaP\.shERG\.DMSO
+SRP384263	GSE207233	RUNX1::RUNX1T1 | Kasumi-1, shRNA shAE (2022)	Kasumi-1	verdetto	spento	^Kasumi-1 cells, shAE
+SRP384263	GSE207233	RUNX1::RUNX1T1 | Kasumi-1, shRNA shAE (2022)	Kasumi-1	verdetto	acceso	^Kasumi-1 cells, shControl
+SRP610618	-	RUNX1::RUNX1T1 | Kasumi-1, shRNA shAE (2025)	Kasumi-1	verdetto	spento	^Kasumi-1 cells with shAE
+SRP610618	-	RUNX1::RUNX1T1 | Kasumi-1, shRNA shAE (2025)	Kasumi-1	verdetto	acceso	^Kasumi-1 cells with shNC

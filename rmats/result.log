@@ -1,0 +1,17 @@
+
+== Ewing, A673/ASP14 (SRP185614): esoni a cassetta nella tabella rMATS 65900 | esoni della firma ritrovati 27 su 32 | leggibili da noi 30
+   (1) le due misure: esoni in comune 27 | Pearson +0.979 (atteso >= 0,90) | stesso segno 21 su 22 (95%; atteso >= 90%) | scarto assoluto mediano 0.030 -> SI
+   (2) con rMATS: S -1.16, T -5.88, p 0.0000 su 27 esoni (atteso S <= -0,25, T < 0, p < 0,05) -> SI | con la nostra misura: S -1.05, T -6.17 su 30 esoni
+   descrittivo: esoni della firma con FDR < 0,05 nel verso atteso 14 su 27 (nel verso opposto 0) | percentile mediano di |differenza| fra tutti gli esoni a cassetta 85
+
+== DSRCT, BER (SRP221999): esoni a cassetta nella tabella rMATS 40664 | esoni della firma ritrovati 27 su 32 | leggibili da noi 28
+   (1) le due misure: esoni in comune 27 | Pearson +0.944 (atteso >= 0,90) | stesso segno 23 su 24 (96%; atteso >= 90%) | scarto assoluto mediano 0.046 -> SI
+   (2) con rMATS: S -0.85, T -5.32, p 0.0000 su 27 esoni (atteso S <= -0,25, T < 0, p < 0,05) -> SI | con la nostra misura: S -0.67, T -5.02 su 28 esoni
+   descrittivo: esoni della firma con FDR < 0,05 nel verso atteso 10 su 27 (nel verso opposto 0) | percentile mediano di |differenza| fra tutti gli esoni a cassetta 85
+
+== DSRCT, JN-DSRCT-1 (SRP221999): esoni a cassetta nella tabella rMATS 44260 | esoni della firma ritrovati 29 su 32 | leggibili da noi 30
+   (1) le due misure: esoni in comune 28 | Pearson +0.908 (atteso >= 0,90) | stesso segno 20 su 21 (95%; atteso >= 90%) | scarto assoluto mediano 0.048 -> SI
+   (2) con rMATS: S -0.95, T -6.01, p 0.0000 su 29 esoni (atteso S <= -0,25, T < 0, p < 0,05) -> SI | con la nostra misura: S -0.78, T -5.42 su 30 esoni
+   descrittivo: esoni della firma con FDR < 0,05 nel verso atteso 8 su 29 (nel verso opposto 0) | percentile mediano di |differenza| fra tutti gli esoni a cassetta 86
+
+ESITO: CONFERMATO con lo strumento standard [('ewing', np.True_, True), ('ber', np.True_, True), ('jn', np.True_, True)]

@@ -1,0 +1,104 @@
+corse senza misura: []
+    parte verdetto            valido    studio                                     confronto  nt  nc  eventi      T      S  p_neg  rapporto    S_B  dMBNL1_giunz  dMBNL2_giunz     fus_ctrl  cov_fus_ctrl  cov_fus_tratt
+       A1       si                si SRP033785                                     NB4, ATRA   2   2      15 -1.943 -0.522  0.036     2.118 -0.112         0.463        -0.097 PMLe6-RARAe3         3.190          5.800
+       A1       si                si SRP033784                               NB4 shScr, ATRA   2   2      18 -0.006 -0.172  0.498     1.823 -0.299         0.602        -0.581 PMLe6-RARAe3         3.940          5.940
+       A1       si                NO SRP221048                                NB4 shNC, ATRA   2   2      23  1.176  0.005  0.874     1.544 -0.015        -0.015         0.053 PMLe6-RARAe3        44.800         44.800
+       A1       si non controllabile ERP127841                               NB4 e sh0, ATRA   6   6      25 -1.724 -0.229  0.049     1.566 -0.052         0.054        -0.078 PMLe6-RARAe3        32.900         72.600
+       A1       si                si SRP398265                   NB4 shControl, ATRA 24-48 h   8   4      27 -0.407  0.013  0.344     2.585 -0.075        -0.158         0.354 PMLe6-RARAe3        30.600         63.245
+       A1       si                si SRP498130                                     NB4, ATRA   2   2      26  1.236  0.075  0.886     1.736 -0.181         0.044         0.238 PMLe6-RARAe3        24.470         24.600
+       A1       si                si SRP321275                                     NB4, ATRA   3   3      26 -1.413 -0.252  0.085     1.713 -0.382         0.265        -0.835 PMLe6-RARAe3        65.800         88.200
+       A1       si non controllabile SRP590523                                     NB4, ATRA   3   3      27 -1.276 -0.242  0.107     1.535 -0.158         0.113        -0.266 PMLe6-RARAe3       105.040         96.190
+       A1       si non controllabile SRP608941                                     NB4, ATRA   3   3      21 -2.118 -0.202  0.023     1.154 -0.226         0.312        -0.000 PMLe6-RARAe3         6.670          9.085
+       A1  a_parte                si SRP097226               NB4, ATRA (1 campione per lato)   1   1      22 -1.504 -0.317  0.074     0.936  0.011         0.118        -1.509 PMLe6-RARAe3         2.300         26.720
+       A1  a_parte                si SRP237934               NB4, ATRA 24-48 h (1 controllo)   2   1      20 -1.231 -0.146  0.117     0.498 -0.228        -0.311         0.490                      0.000          0.000
+       A1  a_parte non controllabile SRP029992               NB4, ATRA 24-48 h (1 controllo)   2   1       3    NaN    NaN    NaN       NaN    NaN         0.934        -0.877                      0.000          0.000
+       A1  a_parte                si SRP398265                       NB4 shControl, ATRA 8 h   4   4      27 -0.856 -0.026  0.200     1.768  0.071        -0.186         0.813 PMLe6-RARAe3        30.600         20.445
+       A2       si non controllabile SRP186001                             NB4, arsenico 6 h   3   3      26  0.145  0.083  0.557     1.646 -0.044        -0.465         1.924 PMLe6-RARAe3        12.275         10.600
+       A2       si                si SRP186203                    NB4, shRNA contro PML-RARA   2   2      27 -2.756 -0.791  0.005     2.560 -0.377         1.062         1.428 PMLe6-RARAe3        72.200         24.000
+  A3-HL60       si                si SRP097671                                   HL-60, ATRA   2   2      24 -2.799 -0.517  0.005     2.020 -0.375         0.285        -0.702                      0.000          0.000
+  A3-HL60       si non controllabile SRP570241                                   HL-60, ATRA   3   3      12 -2.022 -0.200  0.034     1.159 -0.035        -0.235         0.837                      0.000          0.000
+  A3-HL60       si non controllabile SRP530736                                   HL-60, ATRA   3   3      26 -1.618 -0.147  0.059     2.542 -0.098         0.101         0.022                      0.000          0.000
+  A3-HL60       si                si SRP321275                                   HL-60, ATRA   3   3      25 -0.784 -0.138  0.220     1.917 -0.044         0.430        -1.259                      0.000          0.000
+  A3-HL60       si non controllabile ERP185889                                   HL-60, ATRA   2   2      23  0.619  0.025  0.729     1.392 -0.125         0.163        -2.409                      0.000          0.000
+  A3-HL60       si                si SRP162760                       HL-60/S4, ATRA 4 giorni   3   3      25 -0.569 -0.145  0.287     1.500 -0.163         0.288         0.056                      0.000          0.000
+  A3-HL60  a_parte non controllabile SRP066625 HL-60/S4, ATRA 4 giorni (1 campione per lato)   1   1      25 -0.244 -0.075  0.404     2.013 -0.145         0.340         0.401                      0.000          0.000
+     A3-T       si                si SRP498130                          HH (linfoma T), ATRA   2   2      25 -0.025 -0.051  0.490     1.531 -0.027         0.276        -0.117                      0.000          0.000
+     A3-T       si                si SRP498130                       Hut78 (linfoma T), ATRA   2   2      27 -0.669 -0.172  0.255     1.810  0.061         0.239         0.261                      0.000          0.000
+A3-AP1060       si                si SRP321275                AP-1060 (APL resistente), ATRA   3   3      28 -0.917 -0.172  0.184     2.469 -0.081         0.064         0.214 PMLe6-RARAe3        75.900         91.800
+       A4       si                si SRP318229           U937-PR9, PML-RARA acceso con zinco   2   2      24 -0.508 -0.123  0.308     1.381  0.064         0.601         0.797                      0.000         57.600
+       A4       si                si SRP461461                               CD34+, PML-RARA   2   2      16 -1.293 -0.415  0.108     1.532 -0.005         5.156         4.812                      0.000        169.810
+       A4  a_parte                si SRP237934         U937-PR9, zinco 12-24 h (1 controllo)   2   1       5    NaN    NaN    NaN       NaN    NaN         0.068         0.518 PMLe6-RARAe3         0.300          0.100
+       A4  a_parte                si SRP461461                               CD34+, PML-RARG   2   2      16 -1.442 -0.420  0.085     1.199 -0.034         5.516         5.982                      0.000        105.580
+       A4  a_parte                si SRP461461                             CD34+, CPSF6-RARG   2   2      16 -1.590 -0.384  0.066     1.014  0.012         4.376         5.252                      0.000          0.000
+       A4  a_parte                si SRP461461                            CD34+, HNRNPC-RARG   2   2      16 -1.096 -0.279  0.145     1.957  0.065         4.935         4.122                      0.000          0.000
+       A4  a_parte                si SRP461461                              CD34+, NPM1-RARG   2   2      16 -1.118 -0.270  0.141     1.404  0.025         3.194         4.806                      0.000          0.000
+       A4  a_parte                si SRP461461                             CD34+, NUP98-RARG   2   2      16 -0.864 -0.246  0.201     1.912  0.082         5.332         5.943                      0.000          0.000
+
+confronti non validi (fuori dai verdetti): [['SRP221048', 'NB4 shNC, ATRA']]
+
+== A1, ATRA in NB4: confronti 8 da 7 studi | T<0 in 7 (88%; atteso >= 70%) | S mediano -0.215 (atteso <= -0,25) | z per studio -2.40, p 0.0081 (atteso < 0,01) -> NON VALE
+== A2, NB4, arsenico 6 h: T +0.15 (p 0.557), S +0.083 -> NON CONCORDA (attesi T<0, p<0,05, S<=-0,25)
+== A2, NB4, shRNA contro PML-RARA: T -2.76 (p 0.00528), S -0.791 (gia' visto)
+== A3, ATRA in HL-60 (senza fusione): confronti 6 da 5 studi | T<0 in 5 | S mediano -0.146 (NB4 -0.215) | z per studio -2.23 | Mann-Whitney HL-60 meno spostato di NB4, una coda: p 0.207 -> NON SEPARABILE
+   HH (linfoma T), ATRA: T -0.03, S -0.051 (atteso |S| < 0,15: si)
+   Hut78 (linfoma T), ATRA: T -0.67, S -0.172 (atteso |S| < 0,15: no)
+   AP-1060 (APL resistente), ATRA: T -0.92, S -0.172 (atteso |S| < 0,15: no)
+== A4, accensione di PML-RARA: confronti 2 | T>0 in 0 | T [-0.51, -1.29] | S [-0.12, -0.42] | Stouffer p (una coda, verso T>0) 0.891 -> NON SOSTENUTA
+== A6, esoni del pannello contro esoni di controllo (|differenza| mediana): rapporto >= 2 in 2 confronti su 8 (atteso >= 70%) | rapporto mediano 1.72 | pannello 0.038, controlli 0.024 -> NON SPECIFICI
+   secondo pannello (55 esoni) nei confronti A1: S mediano -0.169, negativo in 8 su 8; in HL-60: -0.112
+
+== a parte (un solo campione per lato o descrittivi)
+  parte    studio                                     confronto  nt  nc  eventi      T      S    S_B  dMBNL1_giunz  dMBNL2_giunz
+     A1 SRP097226               NB4, ATRA (1 campione per lato)   1   1      22 -1.504 -0.317  0.011         0.118        -1.509
+     A1 SRP237934               NB4, ATRA 24-48 h (1 controllo)   2   1      20 -1.231 -0.146 -0.228        -0.311         0.490
+     A1 SRP029992               NB4, ATRA 24-48 h (1 controllo)   2   1       3    NaN    NaN    NaN         0.934        -0.877
+     A1 SRP398265                       NB4 shControl, ATRA 8 h   4   4      27 -0.856 -0.026  0.071        -0.186         0.813
+A3-HL60 SRP066625 HL-60/S4, ATRA 4 giorni (1 campione per lato)   1   1      25 -0.244 -0.075 -0.145         0.340         0.401
+     A4 SRP237934         U937-PR9, zinco 12-24 h (1 controllo)   2   1       5    NaN    NaN    NaN         0.068         0.518
+     A4 SRP461461                               CD34+, PML-RARG   2   2      16 -1.442 -0.420 -0.034         5.516         5.982
+     A4 SRP461461                             CD34+, CPSF6-RARG   2   2      16 -1.590 -0.384  0.012         4.376         5.252
+     A4 SRP461461                            CD34+, HNRNPC-RARG   2   2      16 -1.096 -0.279  0.065         4.935         4.122
+     A4 SRP461461                              CD34+, NPM1-RARG   2   2      16 -1.118 -0.270  0.025         3.194         4.806
+     A4 SRP461461                             CD34+, NUP98-RARG   2   2      16 -0.864 -0.246  0.082         5.332         5.943
+
+== A5, MBNL negli stessi confronti (log2FC di DESeq2 dove i campioni sono in ARCHS4; altrimenti stima dalle giunzioni)
+    parte verdetto    studio                                     confronto     S  MBNL1_usato MBNL1_fonte  MBNL2_usato  quota  MBNL3  MKI67  ITGAM  CEBPE  RARB  CD44
+       A1       si SRP033785                                     NB4, ATRA -0.52         0.47      DESeq2         0.03   0.53  -0.35  -0.02   3.56   2.87  6.00  0.53
+       A1       si SRP033784                               NB4 shScr, ATRA -0.17         0.37      DESeq2         0.20   1.25  -0.91  -0.20   5.19   3.12  6.91  1.17
+       A1       si SRP221048                                NB4 shNC, ATRA  0.01        -0.01      DESeq2        -0.00   1.10  -0.01   0.00  -0.00   0.00 -0.02  0.03
+       A1       si ERP127841                               NB4 e sh0, ATRA -0.23         0.05   giunzioni        -0.08   0.14    NaN    NaN    NaN    NaN   NaN   NaN
+       A1       si SRP398265                   NB4 shControl, ATRA 24-48 h  0.01        -0.08      DESeq2         0.43   3.40  -0.09   0.45   3.32   2.37  4.05 -0.04
+       A1       si SRP498130                                     NB4, ATRA  0.08         0.17      DESeq2         0.39  -1.36  -0.18   0.21   2.87   2.22  4.80 -1.02
+       A1       si SRP321275                                     NB4, ATRA -0.25         0.19      DESeq2        -0.71   0.45  -0.68  -0.17   3.50   3.20  6.27  0.62
+       A1       si SRP590523                                     NB4, ATRA -0.24         0.11   giunzioni        -0.27   0.28    NaN    NaN    NaN    NaN   NaN   NaN
+       A1       si SRP608941                                     NB4, ATRA -0.20         0.31   giunzioni        -0.00   0.92    NaN    NaN    NaN    NaN   NaN   NaN
+       A1  a_parte SRP097226               NB4, ATRA (1 campione per lato) -0.32         0.34      DESeq2        -0.28   0.63  -0.57  -0.00   3.87   3.28  3.64  0.60
+       A1  a_parte SRP237934               NB4, ATRA 24-48 h (1 controllo) -0.15        -0.03      DESeq2         0.47  -0.14  -0.48  -0.03   3.75   2.04  0.65 -0.31
+       A1  a_parte SRP029992               NB4, ATRA 24-48 h (1 controllo)   NaN         0.93   giunzioni        -0.88    NaN    NaN    NaN    NaN    NaN   NaN   NaN
+       A1  a_parte SRP398265                       NB4 shControl, ATRA 8 h -0.03        -0.26      DESeq2         0.89  -5.92   0.06   0.47   1.15   2.22  2.02 -0.62
+       A2       si SRP186001                             NB4, arsenico 6 h  0.08        -0.47   giunzioni         1.92   3.32    NaN    NaN    NaN    NaN   NaN   NaN
+       A2       si SRP186203                    NB4, shRNA contro PML-RARA -0.79         0.71      DESeq2         0.90   0.53   0.15   0.21   1.37   0.93  0.33 -1.13
+  A3-HL60       si SRP097671                                   HL-60, ATRA -0.52         0.34      DESeq2        -0.90   0.39  -0.23   0.00   5.44   0.42  0.08  1.47
+  A3-HL60       si SRP570241                                   HL-60, ATRA -0.20        -0.24   giunzioni         0.84  -0.70    NaN    NaN    NaN    NaN   NaN   NaN
+  A3-HL60       si SRP530736                                   HL-60, ATRA -0.15         0.10   giunzioni         0.02   0.41    NaN    NaN    NaN    NaN   NaN   NaN
+  A3-HL60       si SRP321275                                   HL-60, ATRA -0.14         0.23      DESeq2        -1.46   1.00  -0.07   0.63   2.00   0.16  0.57 -2.26
+  A3-HL60       si ERP185889                                   HL-60, ATRA  0.02         0.16   giunzioni        -2.41  -3.91    NaN    NaN    NaN    NaN   NaN   NaN
+  A3-HL60       si SRP162760                       HL-60/S4, ATRA 4 giorni -0.15         0.14      DESeq2         0.06   0.58  -0.47  -0.26   5.32   0.49  2.39 -2.68
+  A3-HL60  a_parte SRP066625 HL-60/S4, ATRA 4 giorni (1 campione per lato) -0.08         0.34   giunzioni         0.40   2.66    NaN    NaN    NaN    NaN   NaN   NaN
+     A3-T       si SRP498130                          HH (linfoma T), ATRA -0.05        -0.08      DESeq2        -0.44  -0.90  -0.30  -0.62   2.23    NaN  1.20  0.49
+     A3-T       si SRP498130                       Hut78 (linfoma T), ATRA -0.17         0.29      DESeq2         0.01   0.99  -0.33   0.09   3.59    NaN  1.77 -0.27
+A3-AP1060       si SRP321275                AP-1060 (APL resistente), ATRA -0.17         0.16      DESeq2         0.32   0.55  -0.21  -0.18   4.91   3.92  5.66 -0.20
+       A4       si SRP318229           U937-PR9, PML-RARA acceso con zinco -0.12         0.32      DESeq2         0.68   1.54   0.22   0.25  -0.06  -2.56  0.17  0.10
+       A4       si SRP461461                               CD34+, PML-RARA -0.42         0.55      DESeq2         0.52   0.78   0.80   0.77   0.12  -1.28 -0.52 -0.65
+       A4  a_parte SRP237934         U937-PR9, zinco 12-24 h (1 controllo)   NaN         0.48      DESeq2         1.42    NaN   1.02   0.94   1.16  -2.44 -0.08 -0.16
+       A4  a_parte SRP461461                               CD34+, PML-RARG -0.42         0.52      DESeq2         1.41   0.74   1.14   0.67  -0.53  -1.53  0.19 -0.52
+       A4  a_parte SRP461461                             CD34+, CPSF6-RARG -0.38         0.22      DESeq2         1.28   0.34   0.36   0.15  -0.09  -1.24  0.57 -0.59
+       A4  a_parte SRP461461                            CD34+, HNRNPC-RARG -0.28         0.88      DESeq2         0.46   1.87   1.08   0.59  -0.06  -1.25 -0.18 -0.43
+       A4  a_parte SRP461461                              CD34+, NPM1-RARG -0.27        -0.07      DESeq2         1.40  -0.16  -0.00  -0.18  -0.55  -0.97  0.10 -1.02
+       A4  a_parte SRP461461                             CD34+, NUP98-RARG -0.25         0.50      DESeq2         1.25   1.19   0.89   0.45   0.13  -0.95 -0.02  0.20
+   MBNL1 in A1: su in 7 confronti su 9 (atteso >= 80%) | mediana +0.17 (atteso >= +0,5) | solo DESeq2: [0.47, 0.37, -0.01, -0.08, 0.17, 0.19] -> NON SOSTENUTA
+   MBNL1 in HL-60: su in 5 su 6 | mediana +0.15
+   MBNL2 in A1: su in 4 confronti su 9 (atteso >= 80%) | mediana -0.00 (atteso >= +0,5) | solo DESeq2: [0.03, 0.2, -0.0, 0.43, 0.39, -0.71] -> NON SOSTENUTA
+   MBNL2 in HL-60: su in 3 su 6 | mediana -0.44
+   quota di S spiegata dalla quantita' di MBNL1 (pendenza -0.591): A1 mediana 0.53; HL-60 0.40
+   fra tutti i 22 confronti con verdetto: Spearman S contro variazione di MBNL1 -0.59, di MBNL2 +0.06

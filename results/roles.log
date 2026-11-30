@@ -1,0 +1,29 @@
+A DSRCT: 57 tumori, 15090 geni
+B topo: 36 pazienti, 15193 geni
+C TCGA sarcomi: 224 tumori, 12094 geni
+D linee: 992 linee, 11480 geni
+insiemi: adulti 170 | immaturi 115
+
+== correlazioni parziali (ciascuna tenendo ferma l altra forma)
+raccolta  campioni  MBNL1_MBNL2  mont_MBNL1  mont_MBNL2  prog_MBNL1  prog_MBNL2
+ A_DSRCT        57        0.656      -0.535      -0.357       0.437       0.489
+  B_topo        36        0.363      -0.732      -0.212       0.665      -0.200
+  C_TCGA       224        0.357      -0.578      -0.155       0.451       0.030
+ D_linee       992        0.107      -0.564      -0.113       0.255       0.262
+
+== semplici (senza tenere ferma l altra)
+raccolta  mont_MBNL1_s  mont_MBNL2_s  prog_MBNL1_s  prog_MBNL2_s
+ A_DSRCT        -0.738        -0.666         0.702         0.724
+  B_topo        -0.771        -0.406         0.651         0.095
+  C_TCGA        -0.629        -0.337         0.483         0.197
+ D_linee        -0.571        -0.153         0.274         0.280
+
+== posizione nella classifica del programma (su tutti i geni)
+raccolta  geni  prog_pos_MBNL1  prog_pos_MBNL2                              prog_primi
+ A_DSRCT 15090             241             170  TGFBR2, PECAM1, CPQ, CAV2, CAV1, CPNE8
+  B_topo 15193             167            5727 FNDC3B, PLSCR1, RHOC, DAB2, IFI6, IFIT2
+  C_TCGA 12094             146            1928      RRAS, C1R, C1S, GBP2, BIRC3, ODF3B
+ D_linee 11480             838             807   ITGA3, MVP, NABP1, GBP3, SP100, TGFBI
+
+== criterio: montaggio piu MBNL1 (verso giusto) in 4 raccolte su 4; programma piu MBNL2 (verso giusto) in 2 su 4 (ne servono 3 e 3)
+  -> NON VALE con questi dati

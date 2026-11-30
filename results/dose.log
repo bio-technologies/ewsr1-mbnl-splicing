@@ -1,0 +1,37 @@
+   studio                         confronto      giunzione  cop_ctrl  cop_perd  EWSR1_ctrl  F_ctrl  F_perd      K letti      S      T  MBNL1  MBNL2  NR0B1  cpm_MBNL1  cpm_MBNL2    div
+SRP185614    A673 (ASP14), shRNA inducibile EWSR1e7-FLI1e6     797.4      81.5      4000.5   0.199   0.041 -2.138   3+3 -1.050 -6.167  1.158  2.488 -2.262      109.3       11.1 -2.212
+SRP278407                     CHLA10, siRNA EWSR1e7-FLI1e6     154.8     139.7      1832.8   0.084   0.082 -0.037   2+2 -0.118 -0.945 -0.140  0.934 -1.709       87.2        8.7 -1.427
+SRP278407                        EW1, siRNA EWSR1e7-FLI1e5     303.6     156.4      1588.6   0.191   0.270  0.489   2+2 -0.184 -2.596  0.048  1.135 -1.375      108.0       11.5 -0.706
+SRP201842                       A673, siRNA EWSR1e7-FLI1e6      44.0       9.6       350.4   0.126   0.055 -1.133   2+2 -1.522 -4.288  0.469  1.332 -1.402       71.7       13.1 -1.813
+SRP201842                       TC71, siRNA EWSR1e7-FLI1e6      26.3      10.7       420.4   0.063   0.036 -0.713   2+2 -0.963 -3.745  0.234  2.161 -0.192       95.6       17.1 -1.332
+SRP291297     A673, shRNA (iEF contro iLuc) EWSR1e7-FLI1e6     803.1     154.5      4917.9   0.163   0.036 -2.028   4+4 -0.420 -4.016  0.709  1.351 -3.795      181.0       27.2 -0.225
+SRP316026 A673, shRNA contro ri-espressione EWSR1e7-FLI1e7    1112.5      11.2      2531.2   0.440   0.008 -5.116   4+4 -1.069 -5.304  0.614  1.019 -2.367      159.6       21.0 -0.209
+SRP300739            A673 (ASP14), 7 giorni EWSR1e7-FLI1e6     797.4      81.5      4000.8   0.199   0.041 -2.138   3+3    NaN    NaN    NaN    NaN    NaN        NaN        NaN    NaN
+SRP300739                    MHH-ES1, siRNA EWSR1e7-FLI1e5     256.9      38.1      1677.9   0.153   0.403  1.366   2+2 -0.973 -4.076  0.430  1.753 -0.077      112.5       13.6 -3.317
+SRP300739                      SKNMC, siRNA EWSR1e7-FLI1e6     251.3      75.2      1850.8   0.136   0.077 -0.782   2+2 -0.643 -4.946  0.318  1.498 -1.749      124.7       15.6 -1.287
+SRP300739                 TC71, siRNA (96h) EWSR1e7-FLI1e6     171.6      89.2      1303.3   0.132   0.073 -0.805   2+2 -1.128 -2.803  0.117  1.310 -0.078       90.8       34.8 -0.283
+SRP339581                 TC71, spegnimento EWSR1e7-FLI1e6     168.1      86.7      2139.2   0.079   0.058 -0.407   2+2 -0.168 -1.711  0.111  0.498 -2.132      131.7       25.8 -1.007
+SRP347456                      A673, CRISPR EWSR1e7-FLI1e6      14.7      25.7        69.9   0.210   0.224  0.091   2+2 -0.714 -2.951  1.382  1.499 -1.408       56.2        8.5 -0.403
+SRP438234        A673, EF basso contro alto EWSR1e7-FLI1e6     116.7      19.2       304.3   0.384   0.076 -2.258 12+12 -1.009 -5.186  0.598  1.631 -2.581      191.0       18.9 -1.076
+SRP419970                      SKNMC, shRNA EWSR1e7-FLI1e6    1679.8     332.1     10994.6   0.153   0.047 -1.611  10+6 -0.416 -2.741  0.171  0.403 -2.950      174.9       32.1 -0.326
+
+confronti con S e fusione leggibile nei controlli: 14 | K < 0 in 11 (attesi almeno 10) | K mediano -0.79 (cioe' RNA di fusione ridotto a 58%)
+CRITERIO: K contro S +0.473 (attesa >= +0,46; p a due code 0.088) | K contro variazione di MBNL2 -0.015 (attesa <= -0,46; p 0.958) | MBNL1 -0.464 (p 0.095)
+-> SOSTENUTA
+descrittivi: K contro NR0B1 +0.71 | K contro divisione -0.34 | S contro NR0B1 -0.21
+livello di fusione nei controlli (F) contro MBNL di partenza: MBNL1 +0.35, MBNL2 -0.13 (14 confronti, laboratori diversi)
+
+== linee di Ewing del CCLE (stesso laboratorio)
+   linea      giunzione   cop     F  punteggio  MBNL1  MBNL2
+   A-673 EWSR1e7-FLI1e6 323.0 0.174      0.509 -2.051 -5.185
+  EWS502 EWSR1e7-FLI1e6 214.5 0.111      0.533 -1.759 -5.177
+     EW8 EWSR1e7-FLI1e6 134.7 0.136      0.580 -2.083 -6.101
+CADO-ES1  EWSR1e7-ERGe7 203.4 0.138      0.612 -2.949 -6.077
+Hs 822.T                  0.0 0.000      0.352 -0.726 -1.778
+ SK-N-MC EWSR1e7-FLI1e6 270.7 0.128      0.484 -1.252 -5.242
+MHH-ES-1 EWSR1e7-FLI1e5 259.5 0.196      0.501 -2.178 -3.616
+   RD-ES EWSR1e7-FLI1e5 320.7 0.163      0.634 -2.841 -4.928
+ SK-ES-1 EWSR1e7-FLI1e5 345.5 0.167      0.572 -1.878 -5.510
+   TC-71 EWSR1e7-FLI1e6 299.7 0.136      0.567 -2.285 -5.531
+Hs 863.T                  0.0 0.000      0.416  0.022 -2.359
+linee con fusione (9): F contro MBNL1 -0.37, MBNL2 +0.37, punteggio di montaggio +0.00

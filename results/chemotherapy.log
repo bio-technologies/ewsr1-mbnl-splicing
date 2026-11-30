@@ -1,0 +1,17 @@
+non trattati 5 | trattati 22
+attivita' del gene di fusione piu' alta nei non trattati: AUROC 0.53, p a una coda 0.440 (atteso < 0,05) | con cellule normali ferme AUROC 0.45, p 0.653 (atteso < 0,05) -> non sostenuta
+   MBNL2: AUROC 0.12 (non trattati contro trattati), p 0.003 (less)
+   MBNL1: AUROC 0.03 (non trattati contro trattati), p 0.000 (less)
+   pro: AUROC 0.96 (non trattati contro trattati), p 0.000 (greater)
+   norm: AUROC 0.22 (non trattati contro trattati), p 0.055 (two-sided)
+   pur: AUROC 0.59 (non trattati contro trattati), p 0.564 (two-sided)
+   MBNL2 con l'attivita' ferma: AUROC 0.15, p 0.008
+   MBNL2 con la proliferazione ferma: AUROC 0.40, p 0.262
+   valori dei 5 non trattati (att, MBNL1, MBNL2, pro):
+  P   att  MBNL1  MBNL2  pro  norm
+ P8 -1.96  -2.93  -2.83 1.48 -2.18
+P10 -0.92  -0.82  -1.22 1.78  0.03
+P11  1.32  -1.92   0.27 0.94 -0.02
+P21  1.14  -0.62  -1.07 0.93 -0.81
+P22  0.44  -0.81  -1.44 1.16 -0.67
+   mediane dei trattati: {'att': 0.28, 'MBNL1': 0.21, 'MBNL2': 0.25, 'pro': -0.39, 'norm': 0.15}

@@ -1,0 +1,35 @@
+giunzioni lette 96 | file mancanti 0
+esoni nell'insieme fisso (copertura >= 15 in almeno l'80% dei tumori primari): 12 su 32
+tumori primari con punteggio: 8520 su 9962 | con espressione: 7582 | tipi: 26
+
+tutti i tumori, tipo di tumore fermo (7582): MBNL1 -0.338, posizione 40 su 18171 (0.220%) | MBNL2 -0.234, posizione 710
+   i 15 più negativi: EHD2 -0.41, C1S -0.40, C1R -0.40, TAGLN -0.39, COPZ2 -0.38, CAV1 -0.38, MSN -0.37, MYLK -0.37, ACTA2 -0.37, FLNA -0.36, CALD1 -0.36, MYL9 -0.36, CLEC2B -0.36, CCDC80 -0.36, KCNMB1 -0.36
+
+per tipo di tumore (almeno 50 tumori valutabili):
+tipo  tumori  MBNL1  posizione  geni  quota  MBNL2  quota_MBNL2                           primi
+BRCA    1029 -0.342        675 18151   3.72 -0.319         5.07        VIM, ANXA1, MFGE8, CPNE8
+KIRC     500 -0.191       2550 18155  14.05 -0.135        21.34         FHL3, FBLIM1, MGP, DLX5
+LUSC     481 -0.244       1197 18156   6.59 -0.355         0.46      FCER1A, ZCCHC24, VDR, NBL1
+LUAD     472 -0.455          5 18145   0.03 -0.228         9.04    HPGDS, C1QTNF7, MMP28, ADIRF
+ LGG     469 -0.284       1908 18145  10.52 -0.177        18.77       VAMP5, COPZ2, HLA-E, RRAS
+THCA     469 -0.170       2001 18070  11.07  0.035        39.52        DCLK1, VCAN, LOX, ARNTL2
+HNSC     465 -0.151       2547 18158  14.03 -0.296         2.11   PINK1, JPH2, MAP3K7CL, ZNF474
+PRAD     427 -0.420        869 18133   4.79 -0.419         4.83 RBPMS, EFEMP2, LGALS1, SERPINF1
+STAD     409 -0.384       1161 18168   6.39 -0.287        12.01   PDLIM3, COX7A1, CRYAB, CCDC80
+  OV     401 -0.279       1087 18130   6.00 -0.105        19.26  EVI2A, NNMT, HLA-DPB1, ALOX5AP
+BLCA     340 -0.289        238 18125   1.31 -0.296         1.14      CSRP1, NBL1, ARHGAP1, RRAS
+COAD     280 -0.319       2252 18147  12.41 -0.245        20.01   UNC5B, DPYSL3, PHLDA3, PBXIP1
+CESC     266 -0.392        179 18056   0.99 -0.248         5.38        GPR87, CLCA2, DSG3, PKP1
+LIHC     225 -0.172       1829 18048  10.13 -0.257         3.55        RAMP3, TMEM100, ENG, TEK
+SARC     224 -0.732          1 18125   0.01 -0.375         5.17     MBNL1, DBNDD2, LMOD1, MYH11
+ESCA     181 -0.500        557 18159   3.07 -0.035        42.90        FRMD6, COPZ2, CD109, MCC
+PAAD     168 -0.444        686 17985   3.81 -0.124        35.88     EFS, NAALADL1, EFEMP2, GAS1
+ GBM     149 -0.322       1171 17966   6.52 -0.116        21.28           NPC2, CPQ, EMB, COPZ2
+UCEC     137 -0.386          4 18134   0.02 -0.235         2.98    NOSTRIN, ZBTB4, RAB43, MBNL1
+TGCT     112 -0.720         29 18042   0.16 -0.786         0.01       MBNL2, SYNE1, ACSS1, BTG1
+READ      89 -0.368        858 17841   4.81 -0.313         9.27   CYB5R1, ARMCX2, CNIH3, ATP2B4
+SKCM      86  0.011      10094 18028  55.99 -0.125        28.47     DACT2, DHRS1, IFITM3, CRIP2
+MESO      75 -0.162       2495 17906  13.93 -0.240         5.27         BGN, PPM1L, HECW2, SSPN
+ UVM      54  0.184       6924 17525  39.51  0.168        36.90   UBXN1, RPL13, CSNK2A2, ZNF358
+
+tipi con MBNL1 nel 2% più estremo: 6 su 24 | nello 0,1%: 3 | primo assoluto: 1 | mediana della quota 6.20% | MBNL2 nel 2%: 3

@@ -1,0 +1,16 @@
+controllo dell'abbinamento con i geni del sesso: concordi 29 su 29
+piccoli RNA tolti: 2308 | quota del totale: min 60%, max 95%
+geni per la mediana dei rapporti: 11902 | fattori: min 0.52, max 1.15
+pazienti 27 | geni: accesi 45/50, cellule normali 96/100, proliferazione 39/39, fermi 97/100
+
+(1) attività contro MBNL1, parziale (cellule normali e proliferazione ferme): -0.164, p a una coda 0.20694 (attesi <= -0,30 e < 0,05) | semplice -0.196
+(2) insiemi a caso appaiati (2.000): media +0.051, 2,5° percentile -0.363; quota <= osservato 0.1620 (attesa < 0,025)
+porte di validità: cellule normali contro misuratore di cellule tumorali -0.84 (attesa <= -0,20) | media degli insiemi a caso +0.051 (attesa tra -0,20 e +0,20) -> superate
+V3b: NON REPLICATA
+
+descrittivo: con anche il misuratore di cellule tumorali fermo: -0.188 (p 0.17299) | misuratore contro attività +0.48, contro cellule normali -0.84, contro MBNL1 parziale -0.01
+descrittivo: attività contro MBNL2 parziale -0.087 (semplice -0.17) | attività contro cellule normali -0.24, contro proliferazione +0.05 | MBNL1 contro cellule normali +0.50
+descrittivo: gene per gene, parziale con MBNL1 negativa in 28 su 45 (mediana -0.07)
+descrittivo: sui 29 campioni: parziale -0.192
+
+tabella per la sopravvivenza: 27 pazienti, deceduti 21

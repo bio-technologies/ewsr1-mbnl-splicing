@@ -1,0 +1,8 @@
+pazienti 36 {'RMS': 25, 'EWS': 7, 'OST': 4} | esoni 13
+geni espressi 15193
+tutti i pazienti, semplice (36 pazienti): MBNL1 -0.843, posizione 2 su 15193 (0.01%) | MBNL2 -0.169, posizione 5571 su 15193 (36.67%) |
+     i 15 più negativi: NFKBIA -0.86, MBNL1 -0.84, SLC35D1 -0.83, CTBS -0.81, SELENOF -0.80, BCL10 -0.79, C1GALT1C1 -0.79, IFIT3 -0.78, CIB1 -0.78, CHIC1 -0.78, HEXB -0.78, ATG3 -0.77, ELOVL1 -0.77, MFSD1 -0.77, ZFP36 -0.77
+(a) tutti i pazienti, tipo di tumore fermo (36 pazienti): MBNL1 -0.771, posizione 1 su 15193 (0.01%) | MBNL2 -0.406, posizione 810 su 15193 (5.33%) |
+     i 15 più negativi: MBNL1 -0.77, NFKBIA -0.76, NXPH2 -0.73, SCFD1 -0.73, SLC35D1 -0.71, TIPARP -0.69, TMEM43 -0.69, SELENOF -0.69, DNAJC3 -0.68, CD164 -0.68, PPP1R2 -0.68, MAP3K2 -0.68, STOM -0.68, HLTF -0.67, MIER1 -0.66
+(b) solo rabdomiosarcomi (25 pazienti): MBNL1 -0.799, posizione 1 su 15193 (0.01%) | MBNL2 -0.535, posizione 484 su 15193 (3.19%) |
+     i 15 più negativi: MBNL1 -0.80, SCFD1 -0.79, NXPH2 -0.78, TMEM43 -0.77, MIER1 -0.77, ATG3 -0.77, NFKBIA -0.77, TIPARP -0.75, CD164 -0.75, SELENOF -0.75, GFM1 -0.75, PPP1R2 -0.75, BCAP29 -0.75, HLTF -0.75, ARL8B -0.75

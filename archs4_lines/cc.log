@@ -1,0 +1,34 @@
+linee 1001 | esoni 5652 | esoni leggibili in almeno meta delle linee 2951
+colonne dello spegnimento di MBNL: ['dKD_293T', 'dKD_HeLa', 'dKD']
+esoni di MBNL (rispondono nelle due linee): 98 | valutabili nelle due linee 2661
+
+== criterio: linee di Ewing con fusione contro tutte le altre
+Ewing                              linee  11 | esoni valutabili 2563 | distinguono 45 | di MBNL fra questi 14 su 91 (fra gli altri 31 su 2472) OR 14.3 p 0.0000 | verso "perdita di MBNL" 11 su 14 (p 0.029) | Spearman differenza-impronta MBNL +0.059
+   criterio: PASSA
+
+== specificita: gli altri tipi di tumore con almeno 9 linee
+Non-Small Cell Lung Cancer         linee 130 | esoni valutabili 2590 | distinguono 13 | di MBNL fra questi 4 su 93 (fra gli altri 9 su 2497) OR 12.4 p 0.0009 | verso "perdita di MBNL" 3 su 4 (p 0.312) | Spearman differenza-impronta MBNL -0.041
+Mature B-Cell Neoplasms            linee  69 | esoni valutabili 2409 | distinguono 90 | di MBNL fra questi 16 su 65 (fra gli altri 74 su 2344) OR 10.0 p 0.0000 | verso "perdita di MBNL" 11 su 16 (p 0.105) | Spearman differenza-impronta MBNL +0.009
+Diffuse Glioma                     linee  57 | esoni valutabili 2599 | distinguono 67 | di MBNL fra questi 18 su 95 (fra gli altri 49 su 2504) OR 11.7 p 0.0000 | verso "perdita di MBNL" 5 su 18 (p 0.985) | Spearman differenza-impronta MBNL +0.011
+Colorectal Adenocarcinoma          linee  56 | esoni valutabili 2531 | distinguono 58 | di MBNL fra questi 18 su 88 (fra gli altri 40 su 2443) OR 15.4 p 0.0000 | verso "perdita di MBNL" 14 su 18 (p 0.015) | Spearman differenza-impronta MBNL -0.017
+Melanoma                           linee  49 | esoni valutabili 2580 | distinguono 54 | di MBNL fra questi 16 su 92 (fra gli altri 38 su 2488) OR 13.6 p 0.0000 | verso "perdita di MBNL" 4 su 16 (p 0.989) | Spearman differenza-impronta MBNL +0.002
+Ovarian Epithelial Tumor           linee  46 | esoni valutabili 2575 | distinguono 1 | di MBNL fra questi 1 su 92 (fra gli altri 0 su 2483) OR inf p 0.0357 | verso "perdita di MBNL" 1 su 1 (p 0.500) | Spearman differenza-impronta MBNL +0.051
+Lung Neuroendocrine Tumor          linee  45 | esoni valutabili 2575 | distinguono 144 | di MBNL fra questi 41 su 93 (fra gli altri 103 su 2482) OR 18.2 p 0.0000 | verso "perdita di MBNL" 34 su 41 (p 0.000) | Spearman differenza-impronta MBNL +0.087
+Non-Cancerous                      linee  45 | esoni valutabili 2570 | distinguono 152 | di MBNL fra questi 34 su 96 (fra gli altri 118 su 2474) OR 10.9 p 0.0000 | verso "perdita di MBNL" 10 su 34 (p 0.995) | Spearman differenza-impronta MBNL -0.031
+Invasive Breast Carcinoma          linee  44 | esoni valutabili 2571 | distinguono 31 | di MBNL fra questi 12 su 91 (fra gli altri 19 su 2480) OR 19.7 p 0.0000 | verso "perdita di MBNL" 10 su 12 (p 0.019) | Spearman differenza-impronta MBNL +0.029
+Pancreatic Adenocarcinoma          linee  38 | esoni valutabili 2558 | distinguono 24 | di MBNL fra questi 10 su 92 (fra gli altri 14 su 2466) OR 21.4 p 0.0000 | verso "perdita di MBNL" 2 su 10 (p 0.989) | Spearman differenza-impronta MBNL -0.081
+Acute Myeloid Leukemia             linee  37 | esoni valutabili 2427 | distinguono 95 | di MBNL fra questi 23 su 71 (fra gli altri 72 su 2356) OR 15.2 p 0.0000 | verso "perdita di MBNL" 12 su 23 (p 0.500) | Spearman differenza-impronta MBNL -0.018
+Esophagogastric Adenocarcinoma     linee  37 | esoni valutabili 2573 | distinguono 35 | di MBNL fra questi 12 su 93 (fra gli altri 23 su 2480) OR 15.8 p 0.0000 | verso "perdita di MBNL" 8 su 12 (p 0.194) | Spearman differenza-impronta MBNL -0.019
+Head and Neck Squamous Cell Carcin linee  34 | esoni valutabili 2557 | distinguono 55 | di MBNL fra questi 14 su 90 (fra gli altri 41 su 2467) OR 10.9 p 0.0000 | verso "perdita di MBNL" 2 su 14 (p 0.999) | Spearman differenza-impronta MBNL -0.071
+Renal Cell Carcinoma               linee  30 | esoni valutabili 2550 | distinguono 59 | di MBNL fra questi 14 su 87 (fra gli altri 45 su 2463) OR 10.3 p 0.0000 | verso "perdita di MBNL" 7 su 14 (p 0.605) | Spearman differenza-impronta MBNL +0.041
+Endometrial Carcinoma              linee  27 | esoni valutabili 2584 | distinguono 11 | di MBNL fra questi 2 su 92 (fra gli altri 9 su 2492) OR 6.1 p 0.0560 | verso "perdita di MBNL" 2 su 2 (p 0.250) | Spearman differenza-impronta MBNL +0.069
+Esophageal Squamous Cell Carcinoma linee  25 | esoni valutabili 2565 | distinguono 26 | di MBNL fra questi 6 su 90 (fra gli altri 20 su 2475) OR 8.8 p 0.0002 | verso "perdita di MBNL" 2 su 6 (p 0.891) | Spearman differenza-impronta MBNL -0.026
+Bladder Urothelial Carcinoma       linee  24 | esoni valutabili 2587 | distinguono 6 | di MBNL fra questi 1 su 90 (fra gli altri 5 su 2497) OR 5.6 p 0.1916 | verso "perdita di MBNL" 0 su 1 (p 1.000) | Spearman differenza-impronta MBNL -0.047
+Hepatocellular Carcinoma           linee  22 | esoni valutabili 2593 | distinguono 25 | di MBNL fra questi 7 su 96 (fra gli altri 18 su 2497) OR 10.8 p 0.0000 | verso "perdita di MBNL" 5 su 7 (p 0.227) | Spearman differenza-impronta MBNL -0.021
+Neuroblastoma                      linee  16 | esoni valutabili 2574 | distinguono 180 | di MBNL fra questi 42 su 89 (fra gli altri 138 su 2485) OR 15.2 p 0.0000 | verso "perdita di MBNL" 36 su 42 (p 0.000) | Spearman differenza-impronta MBNL +0.129
+B-Lymphoblastic Leukemia/Lymphoma  linee  15 | esoni valutabili 2457 | distinguono 141 | di MBNL fra questi 25 su 75 (fra gli altri 116 su 2382) OR 9.8 p 0.0000 | verso "perdita di MBNL" 14 su 25 (p 0.345) | Spearman differenza-impronta MBNL -0.028
+Myeloproliferative Neoplasms       linee  15 | esoni valutabili 2485 | distinguono 95 | di MBNL fra questi 16 su 76 (fra gli altri 79 su 2409) OR 7.9 p 0.0000 | verso "perdita di MBNL" 6 su 16 (p 0.895) | Spearman differenza-impronta MBNL -0.033
+Mature T and NK Neoplasms          linee  13 | esoni valutabili 2500 | distinguono 75 | di MBNL fra questi 15 su 85 (fra gli altri 60 su 2415) OR 8.4 p 0.0000 | verso "perdita di MBNL" 9 su 15 (p 0.304) | Spearman differenza-impronta MBNL -0.018
+T-Lymphoblastic Leukemia/Lymphoma  linee  12 | esoni valutabili 2445 | distinguono 104 | di MBNL fra questi 18 su 75 (fra gli altri 86 su 2370) OR 8.4 p 0.0000 | verso "perdita di MBNL" 12 su 18 (p 0.119) | Spearman differenza-impronta MBNL -0.030
+Rhabdoid Cancer                    linee  11 | esoni valutabili 2523 | distinguono 39 | di MBNL fra questi 12 su 87 (fra gli altri 27 su 2436) OR 14.3 p 0.0000 | verso "perdita di MBNL" 10 su 12 (p 0.019) | Spearman differenza-impronta MBNL +0.072
+Pleural Mesothelioma               linee  10 | esoni valutabili 2572 | distinguono 0 | di MBNL fra questi 0 su 93 (fra gli altri 0 su 2479) OR nan p 1.0000 | verso "perdita di MBNL" 0 su 0 (p nan) | Spearman differenza-impronta MBNL -0.067

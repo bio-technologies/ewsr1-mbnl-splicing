@@ -1,0 +1,24 @@
+tibiale: DM1 44 sani 11
+giunzioni con almeno 50 letture 151700
+esoni a cassetta candidati 9812
+valutabili 5652
+spegnimento: ['293T nt_control', '293T siMBNL1+2', 'HeLa nt_control', 'HeLa siMBNL1+2']
+cambiano nel DM1: 246 | valutabili nello spegnimento: 174
+stesso verso e |dPSI| >= 0,05 nello spegnimento: 34 | verso opposto con |dPSI| >= 0,05: 4
+PANNELLO: 32 eventi | controllo: 32
+        chr          b          c   dDM  dKD_293T  dKD_HeLa  auroc
+4961   chr6   17789871   17789911 -0.25     -0.31     -0.47   0.09
+5317   chr8   93917910   93917946  0.18      0.29      0.26   0.93
+4268   chr3  152446703  152446758  0.53      0.16      0.29   0.98
+1131  chr11   72012400   72012443 -0.39     -0.10     -0.32   0.00
+1179  chr12   42384939   42384997 -0.25     -0.07     -0.34   0.02
+1647  chr15   85662387   85662454 -0.24       NaN     -0.17   0.07
+5596   chrX   31126641   31126674 -0.20       NaN     -0.17   0.03
+1938  chr17   45971858   45971946 -0.67     -0.15       NaN   0.02
+2047  chr17   50975862   50975902 -0.34     -0.09     -0.14   0.03
+5067   chr7     849922     850034 -0.35     -0.11     -0.12   0.03
+670    chr1  227219262  227219421  0.14      0.05      0.17   0.93
+1460  chr13  110900529  110900695  0.18      0.09      0.13   0.92
+1294  chr12   10709907   10710115  0.20      0.05      0.17   0.98
+4147  chr22   29531077   29531111 -0.36     -0.04     -0.18   0.05
+2579   chr2  110562611  110562758  0.20      0.11      0.11   0.92

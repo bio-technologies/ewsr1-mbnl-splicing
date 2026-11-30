@@ -1,0 +1,14 @@
+Data license
+
+The programs of this repository (files .py, .R and .sh) are licensed under the MIT License: see the file LICENSE.
+
+The data that we derived from the public sequencing data and that are stored in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0). They are the experiments with their groups of samples,
+the junction measurements of each sequencing run, the tables and the result files of each analysis.
+
+A copy of the license is at https://creativecommons.org/licenses/by/4.0/
+
+When you use these data, please cite the manuscript that this repository accompanies.
+
+The few files of others that are stored here are listed in reproduce/SOURCES.md, section 7. They keep the conditions of
+their sources.

@@ -1,0 +1,47 @@
+tumore,studio,tipo,confronto,lato,run,titolo,alias
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",perdita,SRR12978651,"Kasumi-1, siRR treated replicate 1",GSM4879349
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",perdita,SRR12978652,"Kasumi-1, siRR treated replicate 2",GSM4879350
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",perdita,SRR12978653,"Kasumi-1, siRR treated replicate 3",GSM4879351
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",controllo,SRR12978648,"Kasumi-1, siMM treated replicate 1",GSM4879346
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",controllo,SRR12978649,"Kasumi-1, siMM treated replicate 2",GSM4879347
+RUNX1-RUNX1T1,SRP291095,perdita,"Kasumi-1, siRNA",controllo,SRR12978650,"Kasumi-1, siMM treated replicate 3",GSM4879348
+RUNX1-RUNX1T1,SRP268835,perdita,"Kasumi-1, degradazione 24 h",perdita,SRR12091813,Kasumi-1_AE-FKBP_dTAG_24hr-1 [RNA-seq],GSM4637195
+RUNX1-RUNX1T1,SRP268835,perdita,"Kasumi-1, degradazione 24 h",perdita,SRR12091814,Kasumi-1_AE-FKBP_dTAG_24hr-2 [RNA-seq],GSM4637196
+RUNX1-RUNX1T1,SRP268835,perdita,"Kasumi-1, degradazione 24 h",controllo,SRR12091805,Kasumi-1_AE-FKBP_dTAG_0hr-1 [RNA-seq],GSM4637187
+RUNX1-RUNX1T1,SRP268835,perdita,"Kasumi-1, degradazione 24 h",controllo,SRR12091806,Kasumi-1_AE-FKBP_dTAG_0hr-2 [RNA-seq],GSM4637188
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",perdita,SRR34560794,"Kasumi-1 cells, LNP/siRE-mod, Day3, rep1",GSM6705239
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",perdita,SRR34560795,"Kasumi-1 cells, LNP/siRE-mod, Day3, rep2",GSM6705240
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",perdita,SRR34560796,"Kasumi-1 cells, LNP/siRE-mod, Day3, rep3",GSM6705241
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",controllo,SRR34560791,"Kasumi-1 cells, LNP/siMM-mod, Day3, rep1",GSM6705236
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",controllo,SRR34560792,"Kasumi-1 cells, LNP/siMM-mod, Day3, rep2",GSM6705237
+RUNX1-RUNX1T1,SRP601296,perdita,"Kasumi-1, siRNA (LNP), giorno 3",controllo,SRR34560793,"Kasumi-1 cells, LNP/siMM-mod, Day3, rep3",GSM6705238
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",perdita,SRR34560800,"SKNO-1 cells, LNP/siRE-mod, Day3, rep1",GSM6705245
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",perdita,SRR34560802,"SKNO-1 cells, LNP/siRE-mod, Day3, rep3",GSM6705247
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",perdita,SRR34560801,"SKNO-1 cells, LNP/siRE-mod, Day3, rep2",GSM6705246
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",controllo,SRR34560797,"SKNO-1 cells, LNP/siMM-mod, Day3, rep1",GSM6705242
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",controllo,SRR34560799,"SKNO-1 cells, LNP/siMM-mod, Day3, rep3",GSM6705244
+RUNX1-RUNX1T1,SRP601296,perdita,"SKNO-1, siRNA (LNP), giorno 3",controllo,SRR34560798,"SKNO-1 cells, LNP/siMM-mod, Day3, rep2",GSM6705243
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",perdita,SRR13115092,crisprMLL-AF4_rep3,GSM4930064
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",perdita,SRR13115090,crisprMLL-AF4_rep1,GSM4930062
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",perdita,SRR13115091,crisprMLL-AF4_rep2,GSM4930063
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",controllo,SRR13115094,control_rep2,GSM4930066
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",controllo,SRR13115093,control_rep1,GSM4930065
+MLL-AF4,SRP293797,perdita,"modello fetale, CRISPR",controllo,SRR13115095,control_rep3,GSM4930067
+PML-RARA,SRP186203,perdita,"NB4, shRNA",perdita,SRR12218956,NB4.shPR.Rep1,GSM4671053
+PML-RARA,SRP186203,perdita,"NB4, shRNA",perdita,SRR12218957,NB4.shPR.Rep2,GSM4671054
+PML-RARA,SRP186203,perdita,"NB4, shRNA",controllo,SRR12218954,NB4.Vec.Rep1,GSM4671051
+PML-RARA,SRP186203,perdita,"NB4, shRNA",controllo,SRR12218955,NB4.Vec.Rep2,GSM4671052
+TMPRSS2-ERG,SRP132915,perdita,"VCaP, shRNA",perdita,SRR6729115,VCaP shERG 2 [RNA-seq],GSM3005045
+TMPRSS2-ERG,SRP132915,perdita,"VCaP, shRNA",perdita,SRR6729114,VCaP shERG 1 [RNA-seq],GSM3005044
+TMPRSS2-ERG,SRP132915,perdita,"VCaP, shRNA",controllo,SRR6729113,VCaP shCt 2 [RNA-seq],GSM3005043
+TMPRSS2-ERG,SRP132915,perdita,"VCaP, shRNA",controllo,SRR6729112,VCaP shCt 1 [RNA-seq],GSM3005042
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",perdita,SRR32282140,"VCaP, siERG_3",GSM8783708
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",perdita,SRR32282141,"VCaP, siERG_2",GSM8783707
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",perdita,SRR32282142,"VCaP, siERG_1",GSM8783706
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",controllo,SRR32282144,"VCaP, siCntrl_2",GSM8783704
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",controllo,SRR32282145,"VCaP, siCntrl_1",GSM8783703
+TMPRSS2-ERG,SRP562704,perdita,"VCaP, siRNA",controllo,SRR32282143,"VCaP, siCntrl_3",GSM8783705
+TMPRSS2-ERG,SRP132915,inversa,LNCaP + ERG,perdita,SRR6729120,LNCaP ERG 1 [RNA-seq],GSM3005050
+TMPRSS2-ERG,SRP132915,inversa,LNCaP + ERG,perdita,SRR6729121,LNCaP ERG 2 [RNA-seq],GSM3005051
+TMPRSS2-ERG,SRP132915,inversa,LNCaP + ERG,controllo,SRR6729118,LNCaP Empty 1 [RNA-seq],GSM3005048
+TMPRSS2-ERG,SRP132915,inversa,LNCaP + ERG,controllo,SRR6729119,LNCaP Empty 2 [RNA-seq],GSM3005049

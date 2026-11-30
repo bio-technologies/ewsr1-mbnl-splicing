@@ -1,0 +1,38 @@
+gruppo,studio,esperimento,T,S,p_neg,K,valido,z
+i 14 fissati prima,SRP185614,"A673 (ASP14), shRNA inducibile",-6.167335,-1.04993,1e-06,-2.138308,True,-4.890176
+i 14 fissati prima,SRP278407,"CHLA10, siRNA",-0.945409,-0.118202,0.176417,-0.036876,True,-0.929105
+i 14 fissati prima,SRP278407,"EW1, siRNA",-2.595516,-0.183828,0.007545,0.489113,False,-2.430221
+i 14 fissati prima,SRP201842,"A673, siRNA",-4.287865,-1.522097,0.000199,-1.132702,True,-3.541931
+i 14 fissati prima,SRP201842,"TC71, siRNA",-3.745125,-0.963169,0.000597,-0.712685,True,-3.240539
+i 14 fissati prima,SRP291297,"A673, shRNA (iEF contro iLuc)",-4.016393,-0.420047,0.000224,-2.028351,True,-3.510101
+i 14 fissati prima,SRP316026,"A673, shRNA contro ri-espressione",-5.303538,-1.068612,7e-06,-5.116209,True,-4.352066
+i 14 fissati prima,SRP300739,"MHH-ES1, siRNA",-4.07599,-0.972968,0.000192,1.365923,False,-3.551278
+i 14 fissati prima,SRP300739,"SKNMC, siRNA",-4.9455,-0.643445,1.8e-05,-0.781506,True,-4.13653
+i 14 fissati prima,SRP300739,"TC71, siRNA (96h)",-2.803166,-1.128129,0.004627,-0.804994,True,-2.602505
+i 14 fissati prima,SRP339581,"TC71, spegnimento",-1.711245,-0.168269,0.049251,-0.407095,True,-1.652156
+i 14 fissati prima,SRP347456,"A673, CRISPR",-2.951198,-0.713818,0.006591,0.090512,False,-2.478838
+i 14 fissati prima,SRP438234,"A673, EF basso contro alto",-5.185652,-1.008657,1.5e-05,-2.257854,True,-4.177544
+i 14 fissati prima,SRP419970,"SKNMC, shRNA",-2.740937,-0.415971,0.005274,-1.610703,True,-2.557307
+i 4 dei due studi,GSE263504,TC71,-2.457057,-0.489358,0.010233,-0.758261,True,-2.317693
+i 4 dei due studi,GSE263504,EW8,-2.945215,-0.700288,0.003215,-1.45643,True,-2.725008
+i 4 dei due studi,GSE293629,RD-ES,-1.5129,-0.3018,0.0708,-1.0163,True,-1.469859
+i 4 dei due studi,GSE293629,CHLA-10,-0.4026,-0.0403,0.3452,-0.4704,True,-0.398312
+prova EST,SRP273158,"A673, siRNA, 72 h",-1.1618,-0.190421,0.128371,-0.866926,True,-1.134125
+prova EST,SRP316442,"A673, shRNA con vettore vuoto contro shRNA con EWS/FLI rimessa",-4.879188,-0.428338,2.1e-05,-5.65237,True,-4.096193
+prova EST,SRP340258,"A673, esiRNA",-2.377679,-0.281346,0.012867,-0.608719,True,-2.230203
+prova EST,SRP433058,"A673, shRNA inducibile (sh908), doxiciclina",-0.213072,0.049799,0.416436,-0.099401,True,-0.21102
+prova EST,SRP505795,"A673, CRISPR (sgFLI1), 7 giorni",-2.784372,-0.70625,0.008258,0.19426,False,-2.397309
+prova EST,SRP505795,"EWS502, degradazione (dTAG), 24 h",-1.068462,-0.08675,0.151103,-0.192636,True,-1.031714
+prova EST,SRP650013,"CHP-100, shRNA con vettore vuoto contro shRNA di controllo e EWS/FLI rimessa",-2.623435,-0.344491,0.006867,-5.318193,True,-2.464146
+prova EST,SRP665172,"A673 (Asp14), shRNA inducibile, 7 giorni, RNA totale",-2.939673,-1.856492,0.005749,-6.620861,True,-2.527188
+ricerca a tappeto,SRP460509,"TC-32, siRNA",-3.052386,-0.833577,0.002466,-2.285715,True,-2.811406
+ricerca a tappeto,SRP460509,"TC-71, siRNA",-2.827876,-0.345493,0.004204,-2.240029,True,-2.635216
+ricerca a tappeto,SRP460509,"A673, siRNA",0.812193,0.107821,0.788351,2.963456,False,0.800712
+ricerca a tappeto,SRP475939,"A673, shRNA con vettore vuoto contro fusione rimessa",-2.619551,-0.527866,0.006931,-6.288223,True,-2.460842
+ricerca a tappeto,SRP510168,"TTC-466, shRNA con vettore vuoto contro fusione rimessa",-0.935912,-0.024616,0.178807,-6.452478,True,-0.91992
+ricerca a tappeto,SRP447213,"A673, dCas9-KRAB con guide sul promotore della fusione",-4.351798,-1.271211,0.00014,-0.749402,True,-3.63299
+ricerca a tappeto,SRP656037,"A673, siRNA 72 ore",-0.120456,-0.090417,0.452507,-3.005949,True,-0.11933
+ricerca a tappeto,SRP664762,"TC32, siRNA 30 ore",-1.68732,-0.526073,0.051991,-1.985732,True,-1.62585
+ricerca a tappeto,SRP672093,"A673, fusione tolta (knockout)",-3.853496,-0.834499,0.000297,-0.182312,True,-3.43405
+ricerca a tappeto,SRP605704,"A673, degradazione della proteina (SMASh, danoprevir 24 ore)",-1.615735,-0.258444,0.060201,0.517488,True,-1.553085
+ricerca a tappeto,SRP507986,"TTC-466, shRNA con vettore vuoto contro fusione rimessa (serie del farmaco seclidemstat)",-0.904348,-0.064509,0.186763,-1.631928,True,-0.889887

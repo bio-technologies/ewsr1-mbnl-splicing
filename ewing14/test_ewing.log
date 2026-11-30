@@ -1,0 +1,20 @@
+Treehouse: tumori 96 | geni 47578 | bersagli presenti 50/50 | cellule normali 96, proliferazione 39 | attività contro cellule normali -0.30, contro proliferazione +0.28
+St. Jude: tumori 63 | geni 25013 | bersagli presenti 48/50 | cellule normali 100, proliferazione 39 | attività contro cellule normali -0.28, contro proliferazione +0.06
+ICGC: tumori 57 | geni 15001 | bersagli presenti 47/50 | cellule normali 99, proliferazione 39 | attività contro cellule normali -0.30, contro proliferazione +0.17
+GSE17679: tumori 44 | geni 20848 | bersagli presenti 44/50 | cellule normali 96, proliferazione 39 | attività contro cellule normali -0.45, contro proliferazione +0.08
+GSE63155: tumori 46 | geni 17324 | bersagli presenti 40/50 | cellule normali 94, proliferazione 39 | attività contro cellule normali -0.28, contro proliferazione +0.38
+GSE63156: tumori 39 | geni 17324 | bersagli presenti 40/50 | cellule normali 94, proliferazione 39 | attività contro cellule normali -0.10, contro proliferazione +0.25
+GSE68776: tumori 74 | geni 17324 | bersagli presenti 40/50 | cellule normali 94, proliferazione 39 | attività contro cellule normali -0.57, contro proliferazione +0.22
+geni comuni alle sette raccolte: 10627 | bersagli con cella: 50
+
+MBNL1: per raccolta Treehouse +0.48 | St. Jude -0.14 | ICGC +0.04 | GSE17679 +0.16 | GSE63155 +0.18 | GSE63156 -0.06 | GSE68776 +0.08
+   (1) unito r +0.151, Z +2.99, p a una coda 0.99859 (atteso < 0,025); negative 2 raccolte su 7 (attese >= 5) -> no
+   (2) insiemi a caso (1.000): media r +0.264, 2,5° percentile +0.091; quota <= osservato 0.1050 (attesa < 0,025) -> no
+   (3) altri sarcomi: osteosarcoma +0.30 | leiomyosarcoma +0.05 | undifferentiated pleomorphic sarcoma +0.19 | liposarcoma +0.10 | embryonal rhabdomyosarcoma +0.25 | alveolar rhabdomyosarcoma +0.21 | synovial sarcoma +0.17 | myxofibrosarcoma +0.08 ; più basso +0.051, Ewing +0.151 (attesa: differenza >= 0,15) -> no
+
+MBNL2: per raccolta Treehouse +0.43 | St. Jude -0.06 | ICGC +0.18 | GSE17679 +0.03 | GSE63155 -0.02 | GSE63156 -0.24 | GSE68776 -0.21
+   (1) unito r +0.065, Z +1.27, p a una coda 0.89823 (atteso < 0,025); negative 4 raccolte su 7 (attese >= 5) -> no
+   (2) insiemi a caso (1.000): media r +0.285, 2,5° percentile +0.123; quota <= osservato 0.0050 (attesa < 0,025) -> sì
+   (3) altri sarcomi: osteosarcoma +0.21 | leiomyosarcoma +0.03 | undifferentiated pleomorphic sarcoma +0.19 | liposarcoma +0.34 | embryonal rhabdomyosarcoma -0.12 | alveolar rhabdomyosarcoma +0.11 | synovial sarcoma +0.22 | myxofibrosarcoma +0.08 ; più basso -0.116, Ewing +0.065 (attesa: differenza >= 0,15) -> no
+
+PROVA VE: NON VALE

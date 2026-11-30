@@ -1,0 +1,53 @@
+RBFOX2 ridotta: esoni valutabili K562 2723, HepG2 2843, impronta (media) 3139
+   esoni con |dPSI| >= 0,05: K562 593, HepG2 691
+siti eCLIP di RBFOX2 (K562 + HepG2): esoni con un sito nei 250 nt a monte 46, a valle 56, entrambi 10
+
+== R1, validita' dell'impronta di RBFOX2 ridotta
+  (a) i due esperimenti concordano nel segno in 152 su 249 (61%), p 0.000297 (attesi >= 65% e p < 0,05)
+  (b) esoni con sito a valle: scendono 14 e salgono 2; senza siti: scendono 301 e salgono 323; OR 7.51, p 0.00154 (atteso p < 0,05)
+      (descrittivo) con sito a monte: salgono 2 e scendono 6; Fisher p 0.971
+  -> VALIDA
+
+== R2, impronta di RBFOX2 ridotta contro il resto (atteso negativo: a gene di fusione spento RBFOX2 lavora di piu')
+  N, fuori da A673: Spearman -0.051 su 2112 esoni | quota delle 125 impronte con valore uguale o piu' negativo: 0.296
+      solo esoni che rispondono a MBNL1: -0.151 su 303
+  A, archivio: Spearman -0.015 su 2065 esoni | quota delle 125 impronte con valore uguale o piu' negativo: 0.392
+      solo esoni che rispondono a MBNL1: -0.177 su 289
+  -> NON PASSA (attesi: <= -0,10 in entrambi; sotto il 5% in uno e sotto il 20% nell'altro)
+
+== R3, siti di RBFOX2 contro il resto: a valle -> resto positivo, a monte -> resto negativo
+  N, fuori da A673: a valle 7 su 9 positivi; a monte 4 su 4 negativi; concordi 11 su 13 (85%), p 0.0112 | fra tutti gli esoni con |resto| >= 0,05 i positivi sono il 60%
+  -> NON PASSA (attesi: almeno 15 esoni, concordi >= 65%, p < 0,05)
+  A, archivio: a valle 3 su 12 positivi; a monte 2 su 2 negativi; concordi 5 su 14 (36%), p 0.91 | fra tutti gli esoni con |resto| >= 0,05 i positivi sono il 67%
+
+== R4, la quota: spostamento osservato fuori da A673 = atteso da MBNL1 + impronte
+
+  --- N, fuori da A673 (variazione media di MBNL1 +0.16)
+    tutti gli esoni con righello: 2236 esoni; R2 del solo atteso da MBNL1 0.0594
+      aggiunta di una impronta qualsiasi (le 125 della prova IMP): mediana 0.0050, 95 percentile 0.0331, massimo 0.1638
+      + RBFOX2 ridotta (ENCODE)    aggiunta 0.0146 su 2112 esoni | coefficiente -0.081 | quota delle impronte qualsiasi che aggiungono altrettanto 0.200 -> no
+      + CELF2 spenta (JSL1)        aggiunta 0.1266 su 2092 esoni | coefficiente +0.157 | quota delle impronte qualsiasi che aggiungono altrettanto 0.008 -> SPIEGA UNA QUOTA
+      + CELF1 ridotta (ENCODE)     aggiunta 0.0114 su 2180 esoni | coefficiente +0.100 | quota delle impronte qualsiasi che aggiungono altrettanto 0.272 -> no
+      insieme (MBNL1 + RBFOX2 + CELF2) su 2017 esoni: R2 da 0.0622 a 0.1914; resta non spiegato 80.9% della varianza fra esoni
+    solo esoni che rispondono a MBNL1: 343 esoni; R2 del solo atteso da MBNL1 0.1340
+      aggiunta di una impronta qualsiasi (le 80 della prova IMP): mediana 0.0116, 95 percentile 0.0641, massimo 0.1840
+      + RBFOX2 ridotta (ENCODE)    aggiunta 0.0495 su 303 esoni | coefficiente -0.161 | quota delle impronte qualsiasi che aggiungono altrettanto 0.113 -> no
+      + CELF2 spenta (JSL1)        aggiunta 0.1738 su 300 esoni | coefficiente +0.190 | quota delle impronte qualsiasi che aggiungono altrettanto 0.013 -> SPIEGA UNA QUOTA
+      + CELF1 ridotta (ENCODE)     aggiunta 0.0190 su 325 esoni | coefficiente +0.133 | quota delle impronte qualsiasi che aggiungono altrettanto 0.362 -> no
+      insieme (MBNL1 + RBFOX2 + CELF2) su 275 esoni: R2 da 0.1494 a 0.3372; resta non spiegato 66.3% della varianza fra esoni
+
+  --- A, archivio (variazione media di MBNL1 +0.76)
+    tutti gli esoni con righello: 2160 esoni; R2 del solo atteso da MBNL1 0.1910
+      aggiunta di una impronta qualsiasi (le 125 della prova IMP): mediana 0.0028, 95 percentile 0.0233, massimo 0.0864
+      + RBFOX2 ridotta (ENCODE)    aggiunta 0.0043 su 2065 esoni | coefficiente -0.042 | quota delle impronte qualsiasi che aggiungono altrettanto 0.408 -> no
+      + CELF2 spenta (JSL1)        aggiunta 0.0534 su 2044 esoni | coefficiente +0.093 | quota delle impronte qualsiasi che aggiungono altrettanto 0.008 -> SPIEGA UNA QUOTA
+      + CELF1 ridotta (ENCODE)     aggiunta 0.0485 su 2112 esoni | coefficiente +0.196 | quota delle impronte qualsiasi che aggiungono altrettanto 0.008 -> SPIEGA UNA QUOTA
+      insieme (MBNL1 + RBFOX2 + CELF2) su 1988 esoni: R2 da 0.1896 a 0.2412; resta non spiegato 75.9% della varianza fra esoni
+    solo esoni che rispondono a MBNL1: 315 esoni; R2 del solo atteso da MBNL1 0.3556
+      aggiunta di una impronta qualsiasi (le 80 della prova IMP): mediana 0.0054, 95 percentile 0.0307, massimo 0.0620
+      + RBFOX2 ridotta (ENCODE)    aggiunta 0.0240 su 289 esoni | coefficiente -0.119 | quota delle impronte qualsiasi che aggiungono altrettanto 0.087 -> no
+      + CELF2 spenta (JSL1)        aggiunta 0.0650 su 285 esoni | coefficiente +0.118 | quota delle impronte qualsiasi che aggiungono altrettanto 0.000 -> SPIEGA UNA QUOTA
+      + CELF1 ridotta (ENCODE)     aggiunta 0.0442 su 303 esoni | coefficiente +0.225 | quota delle impronte qualsiasi che aggiungono altrettanto 0.025 -> SPIEGA UNA QUOTA
+      insieme (MBNL1 + RBFOX2 + CELF2) su 268 esoni: R2 da 0.3652 a 0.4427; resta non spiegato 55.7% della varianza fra esoni
+
+esito R4 (insieme N, tutti gli esoni con righello): {'RBFOX2 ridotta (ENCODE)': 'no', 'CELF2 spenta (JSL1)': 'spiega una quota', 'CELF1 ridotta (ENCODE)': 'no'}

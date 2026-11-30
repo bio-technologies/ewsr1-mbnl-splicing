@@ -1,0 +1,50 @@
+versione dei dati di Open Targets: {'meta': {'name': 'Open Targets GraphQL & REST API Beta', 'apiVersion': {'x': '26', 'y': '9', 'z': '0'}, 'dataVersion': {'year': '26', 'month': '09', 'iteration': None}}}
+malattie trovate: [('MONDO_0012817', 'Ewing sarcoma'), ('MONDO_0021038', 'Ewing sarcoma/peripheral primitive neuroectodermal tumor'), ('MONDO_0021123', 'Ewing sarcoma/peripheral primitive neuroectodermal tumor of bone'), ('MONDO_0021039', 'extraskeletal Ewing sarcoma/peripheral primitive neuroectodermal tumor'), ('MONDO_0016713', 'central nervous system Ewing sarcoma/peripheral primitive neuroectodermal tumor'), ('MONDO_0002625', 'Ewing sarcoma of bone'), ('MONDO_0010434', 'synovial sarcoma'), ('MONDO_0002142', 'undifferentiated pleomorphic sarcoma')]
+
+ MONDO_0012817 Ewing sarcoma | bersagli associati 1952 (letti 1952 )
+  con evidenza genetica ereditaria: 31 | FLI1, NF1, EWSR1, ERG, ETV1, NR4A3, EGR2, KIZ, RREB1, CIROZ, NKX2-2, BAP1, SRP14, FANCC, CDK4, NUF2, PTPN11, TSPAN31, RGS5, ADO, JMJD1C, LY86, SSR1, XRN2, CAGE1, BUB1B, ZNF365, TARDBP, EIF2AK4, RGS4, PAX1
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 score 0.33 {'literature': 0.12, 'genetic_association': 0.538}
+   NKX2-2 score 0.289 {'literature': 0.617, 'genetic_association': 0.444}
+
+ MONDO_0021038 Ewing sarcoma/peripheral primitive neuroectodermal tumor | bersagli associati 2226 (letti 2226 )
+  con evidenza genetica ereditaria: 31 | FLI1, EWSR1, ERG, ETV1, NF1, NR4A3, BAP1, EGR2, KIZ, RREB1, CIROZ, NKX2-2, BUB1B, SRP14, FANCC, CDK4, NUF2, PTPN11, TSPAN31, RGS5, ADO, JMJD1C, LY86, SSR1, XRN2, CAGE1, ZNF365, TARDBP, EIF2AK4, RGS4, PAX1
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 score 0.33 {'literature': 0.12, 'genetic_association': 0.538}
+   NKX2-2 score 0.289 {'literature': 0.617, 'genetic_association': 0.444}
+
+ MONDO_0021123 Ewing sarcoma/peripheral primitive neuroectodermal tumor of bone | bersagli associati 390 (letti 390 )
+  con evidenza genetica ereditaria: 0 | 
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 non associato
+   NKX2-2 non associato
+
+ MONDO_0021039 extraskeletal Ewing sarcoma/peripheral primitive neuroectodermal tumor | bersagli associati 68 (letti 68 )
+  con evidenza genetica ereditaria: 0 | 
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 non associato
+   NKX2-2 non associato
+
+ MONDO_0016713 central nervous system Ewing sarcoma/peripheral primitive neuroectodermal tumor | bersagli associati 99 (letti 99 )
+  con evidenza genetica ereditaria: 0 | 
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 non associato
+   NKX2-2 non associato
+
+ MONDO_0002625 Ewing sarcoma of bone | bersagli associati 3 (letti 3 )
+  con evidenza genetica ereditaria: 0 | 
+   MBNL1 non associato
+   MBNL2 non associato
+   MBNL3 non associato
+   EGR2 non associato
+   NKX2-2 non associato

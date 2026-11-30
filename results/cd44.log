@@ -1,0 +1,16 @@
+colonne del pannello: ['chr', 'strand', 'a', 'b', 'c', 'd', 'dDM', 'dKD', 'segno', 'auroc', 'psi_sani', 'locus']
+run_accession               sample_title  pop clone
+  SRR40275451 CD99High_clone2_biol rep 2 CD99     2
+  SRR40275453 CD99High_clone1_biol rep 2 CD99     1
+  SRR40275452 CD99High_clone2_biol rep 1 CD99     2
+  SRR40275454 CD99High_clone1_biol rep 1 CD99     1
+  SRR40275455 CD44High_clone2_biol rep 2 CD44     2
+  SRR40275457 CD44High_clone1_biol rep 2 CD44     1
+  SRR40275456 CD44High_clone2_biol rep 1 CD44     2
+  SRR40275458 CD44High_clone1_biol rep 1 CD44     1
+CD44 alte contro CD99 alte, tutte: letture 50 e 49 milioni | esoni leggibili 23 su 32 | T -4.22 (p a una coda 0.0002) | S -0.96 | esoni verso l'adulto 18 su 23
+  clone 1: letture 25 e 25 milioni | esoni leggibili 20 su 32 | T -4.06 (p a una coda 0.0003) | S -1.36 | esoni verso l'adulto 18 su 20
+  clone 2: letture 25 e 24 milioni | esoni leggibili 19 su 32 | T -2.96 (p a una coda 0.0042) | S -1.01 | esoni verso l'adulto 14 su 19
+-> CRITERIO SODDISFATTO (attesi: S <= -0,25, T < 0 con p < 0,05, S negativo in entrambi i cloni)
+   S atteso dalla sola MBNL1 (espressione normalizzata degli autori, +0.66 log2): -0.39 -> quota spiegata 0.40
+   S atteso dalla sola MBNL1 (conteggi grezzi, +0.30 log2): -0.18 -> quota spiegata 0.18

@@ -1,0 +1,7 @@
+GSE200529 (tumori nel topo, MD Anderson): campioni validi 6, pazienti 3 | z per campione +3.117 | z per paziente +2.187 | z dei pazienti {'ES-1': 0.583, 'ES-4': 2.681, 'ES-6': 0.524}
+GSE130024 (tumori nel topo, Institut Curie): campioni validi 5, pazienti 5 | z per campione +1.781 | z per paziente +1.781 | z dei pazienti {'PDX-1058': 1.317, 'PDX-184': 1.402, 'PDX-352': 0.602, 'PDX-856': -0.124, 'PDX-861': 0.784}
+GSE319124 (tumori nel topo e colture, St. Jude): campioni validi 5, pazienti 2 | z per campione +2.784 | z per paziente +0.597 | z dei pazienti {'056156': -0.949, '063826': 1.794}
+
+TRE RACCOLTE, PER PAZIENTE (10 pazienti): z +2.636 | p a una coda 0.0042
+tre raccolte, per campione: z +4.435 | p 0.000005
+conto misto della versione 8 (per campione in GSE200529, per paziente in GSE319124): z +3.173 | p 0.00076

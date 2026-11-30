@@ -1,0 +1,8 @@
+archivio: 13993 confronti in 2610 studi con pannello e quantita' di MBNL
+
+== i due righelli, misurati isolando una forma per volta
+   MBNL1: 729 confronti (MBNL1 mossa, MBNL2 ferma) -> -0.183 di S per raddoppio [IC95 -0.230; -0.137]
+   MBNL2: 898 confronti (MBNL2 mossa, MBNL1 ferma) -> -0.005 [IC95 -0.013; +0.001]
+   per confronto, la curva a sei dosi in HEK293 da' -0.591
+   validita' (>= 100 confronti ciascuno, mA negativo ed entro un fattore 2 dalla curva): NON PASSA (rapporto archivio/curva 0.31)
+   -> la stima non si fa

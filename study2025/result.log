@@ -1,0 +1,12 @@
+doppioni (stesso numero di letture e di basi di una corsa di SRP300739): 12 corse su 24
+corse con errore: []
+controllo sulle corse doppie: 768 valori del pannello confrontati con le misure di SRP300739, differenza massima 0.8350
+  linea  doppio          n  esoni      T  p_neg      S  verso_adulto      giunzione  cop_acceso  F_acceso  F_spento      K  NR0B1  NKX2_2  MBNL1  MBNL2  divisione  valido  quota_MBNL1
+  TC-71    True 2 contro 2     28 -2.803  0.005 -1.128            17 EWSR1e7-FLI1e6      171.60     0.132     0.073 -0.805 -0.081   0.573  0.101  1.332     -0.293   False        0.053
+  RD-ES   False 3 contro 3     29 -1.513  0.071 -0.302            19 EWSR1e7-FLI1e5      269.98     0.193     0.093 -1.016 -0.373  -1.784  0.522  2.661     -1.994    True        1.021
+    MHH    True 2 contro 2     27 -4.076  0.000 -0.973            20 EWSR1e7-FLI1e5      256.93     0.153     0.403  1.366 -0.084  -1.164  0.405  1.767     -3.328   False        0.246
+CHLA-10   False 3 contro 3     28 -0.403  0.345 -0.040            13 EWSR1e7-FLI1e6      109.60     0.068     0.048 -0.470 -2.363  -0.076 -0.068  0.724     -0.443    True       -1.004
+SK-N-MC    True 2 contro 2     28 -4.943  0.000 -0.643            23 EWSR1e7-FLI1e6      251.30     0.136     0.077 -0.782 -1.761  -1.257  0.310  1.482     -1.304    True        0.284
+
+linee nuove valide: 2 su 2 (RD-ES, CHLA-10)
+CRITERIO: NON RIPETUTO (attesi in tutte: T < 0 con p < 0,05, S <= -0,25, MBNL2 >= +0,5)

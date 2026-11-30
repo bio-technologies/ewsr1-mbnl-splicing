@@ -1,0 +1,20 @@
+chiave	studio	esito	righe	esempi
+GSE162486	SRP295482	da leggere	5	Aseq in ASPS cell lines after application of siRNA against control, ASPSCR#-TFE#, or VCP, or application of VCP inhibitor CB- || an cell line ; cell line: ASPS# ; treatment: TFE# siRNA ; #X#
+GSE162488	SRP295485	da leggere	13	Aseq in ASPS cell lines after application of siRNA against control, ASPSCR#-TFE#, or VCP, or application of VCP inhibitor CB- ||  cell line ; cell line: FU-UR-# ; treatment: TFE# siRNA ; #X# || cell line: FU-UR-# ; treatment: Combined(VCP+TFE#) siRNA ; #X#
+GSE162490	SRP295486	da leggere	1	Aseq in ASPS cell lines after application of siRNA against control, ASPSCR#-TFE#, or VCP, or application of VCP inhibitor CB-
+GSE162575	SRP295576	da leggere	7	Aseq in ASPS cell lines after application of siRNA against control, ASPSCR#-TFE#, or VCP, or application of VCP inhibitor CB- || ; treatment: Control ; genotype: Full-Length TFE# overexpression ; #X# ||  ; treatment: Cdelta ; genotype: Full-Length TFE# overexpression ; #X#
+GSE162576	SRP295578	da leggere	1	Aseq in ASPS cell lines after application of siRNA against control, ASPSCR#-TFE#, or VCP, or application of VCP inhibitor CB-
+GSE162609		da leggere	22	 cell line ; cell line: FU-UR-# ; treatment: TFE# siRNA ; #X# || cell line: FU-UR-# ; treatment: Combined(VCP+TFE#) siRNA ; #X# || ; treatment: Control ; genotype: Full-Length TFE# overexpression ; #X# ||  ; treatment: Cdelta ; genotype: Full-Length TFE# overexpression ; #X# || an cell line ; cell line: ASPS# ; treatment: TFE# siRNA ; #X#
+GSE215265		da leggere	4	hASPS_siTFE#_# ; human ASPS cell line with ASPSCR#-TFE# knockdown ; cell type: Alveolar soft part sarcoma 
+GSE215316	SRP402135	nessuna manipolazione della fusione nel testo	0	
+GSE235738	SRP445817	nessuna manipolazione della fusione nel testo	0	
+GSE235739		nessuna manipolazione della fusione nel testo	0	
+GSE266517	SRP505949	da leggere	16	E# fusion in tRCC, we performed RNA-Seq upon TFE# fusion knockout/knockdown in tRCC. || : s-TFE ; cell type: Cancer cell ; genotype: ASPSCR#-TFE# knockout ; treatment: N/A || #-O_TFE#KD_nodox_rep# ; cell line ; tissue: cell line ; cell  || #-O_TFE#KD_dox_rep# ; cell line ; tissue: cell line ; cell  || FU-UR-#_TFE#KD_nodox_rep# ; cell line ; tissue: cell line ; cell  || FU-UR-#_TFE#KD_dox_rep# ; cell line ; tissue: cell line ; cell 
+GSE268092	SRP509168	da leggere	13	s (UOK#, TF#, UOK# and UOK#) following siCtrl or siTFE# and in HEK#T following overexpression of G || TFE#_# ; Human cell line UOK# treated with TFE# siRNA ; tissue: Adult Kidney ; cell line: UOK# || _siTFE#_# ; Human cell line TF# treated with TFE# siRNA ; tissue: Adult Kidney ; cell line: TF# ; 
+GSE268093		da leggere	12	TFE#_# ; Human cell line UOK# treated with TFE# siRNA ; tissue: Adult Kidney ; cell line: UOK# || _siTFE#_# ; Human cell line TF# treated with TFE# siRNA ; tissue: Adult Kidney ; cell line: TF# ; 
+GSE269083		da leggere	6	 renal cell carcinoma UOK# cell line after knocking down PRCC-TFE# fusion gene ||  >#.#, p<#.#) revealed that compared to the shNC group, the shTFE# group of UOK# cells enriched # upregulat || renal cell carcinoma  cell lines ; genotype: shTFE# ; treatment: shRNA(PRCC-TFE#) ; UOK#_KD#
+GSE279136		nessuna manipolazione della fusione nel testo	0	
+GSE281477	SRP544146	da leggere	4	, TFE#), we rescued these proteins in UOK# KO cells (knocking out NONO::TFE#). We then performed gene expression profilin || UOK# cells, NONO::TFE#-KO, Rep# ; UOK# cells ; cell line: UOK# cel
+GSE54729	SRP036769	nessuna manipolazione della fusione nel testo	0	
+SRP758926	SRP758926	nessuna manipolazione della fusione nel testo	0	
+GSE325772		nessuna manipolazione della fusione nel testo	0	

@@ -1,0 +1,84 @@
+colonne dei gruppi Ewing: ['studio', 'lab', 'confronto', 'lato', 'run', 'titolo', 'mb']
+colonne cal3: ['gruppo', 'confronto', 'S', 'MBNL1', 'MBNL2', 'S_previsto', 'quota_spiegata']
+
+Ewing: 14 confronti, A673 6, altre linee 8
+       studio                          confronto   a673  MBNL1_93_0  MBNL1_204_1  MBNL1_36_2  MBNL1_36_3  MBNL1_95_4  MBNL1_95_5  MBNL2_54_6  MBNL2_95_7
+0   SRP185614     A673 (ASP14), shRNA inducibile   True      -0.001        0.022      -0.015       0.012      -0.070      -0.130      -0.451      -0.344
+1   SRP278407                      CHLA10, siRNA  False       0.009        0.040      -0.059      -0.017      -0.024      -0.023         NaN      -0.196
+2   SRP278407                         EW1, siRNA  False       0.001       -0.061      -0.018      -0.013      -0.024      -0.032       0.004       0.191
+3   SRP201842                        A673, siRNA   True      -0.030        0.000      -0.328         NaN         NaN      -0.126         NaN         NaN
+4   SRP201842                        TC71, siRNA  False      -0.010        0.022      -0.054      -0.046       0.000       0.000         NaN         NaN
+5   SRP291297      A673, shRNA (iEF contro iLuc)   True       0.005        0.005       0.076       0.027      -0.011      -0.083      -0.077      -0.205
+6   SRP316026  A673, shRNA contro ri-espressione   True      -0.007       -0.012      -0.072      -0.013      -0.061      -0.116      -0.112      -0.050
+7   SRP300739                     MHH-ES1, siRNA  False       0.018        0.008      -0.058       0.040      -0.045      -0.104      -0.461      -0.327
+8   SRP300739                       SKNMC, siRNA  False      -0.001        0.019      -0.163      -0.014      -0.017      -0.123      -0.343      -0.392
+9   SRP300739                  TC71, siRNA (96h)  False       0.017       -0.014       0.126       0.070      -0.021      -0.071      -0.602      -0.004
+10  SRP339581                  TC71, spegnimento  False      -0.009       -0.001      -0.039       0.092      -0.003      -0.016      -0.046       0.139
+11  SRP347456                       A673, CRISPR   True         NaN          NaN         NaN         NaN         NaN         NaN         NaN         NaN
+12  SRP438234         A673, EF basso contro alto   True      -0.003        0.046      -0.013       0.078      -0.058      -0.176         NaN       0.018
+13  SRP419970                       SKNMC, shRNA  False       0.004        0.006      -0.033       0.015      -0.004       0.007      -0.171      -0.243
+
+inclusione nei controlli (gene di fusione acceso), mediana:
+ctrl_MBNL1_93_0     0.010
+ctrl_MBNL1_204_1    0.967
+ctrl_MBNL1_36_2     0.876
+ctrl_MBNL1_36_3     0.727
+ctrl_MBNL1_95_4     0.987
+ctrl_MBNL1_95_5     0.953
+ctrl_MBNL2_54_6     0.363
+ctrl_MBNL2_95_7     0.801
+
+== criterio: "cambia fuori da A673" = almeno 5 valutabili, stesso segno in >= 80%, |mediana| >= 0,05
+  MBNL1_93_0     fuori da A673: valutabili 8 | mediana +0.003 | stesso segno 5 su 8 -> no
+                 A673:          valutabili 5 | mediana -0.003 | stesso segno 4 su 5
+  MBNL1_204_1    fuori da A673: valutabili 8 | mediana +0.007 | stesso segno 5 su 8 -> no
+                 A673:          valutabili 5 | mediana +0.005 | stesso segno 3 su 5
+  MBNL1_36_2     fuori da A673: valutabili 8 | mediana -0.046 | stesso segno 7 su 8 -> no
+                 A673:          valutabili 5 | mediana -0.015 | stesso segno 4 su 5
+  MBNL1_36_3     fuori da A673: valutabili 8 | mediana +0.001 | stesso segno 4 su 8 -> no
+                 A673:          valutabili 4 | mediana +0.019 | stesso segno 3 su 4
+  MBNL1_95_4     fuori da A673: valutabili 8 | mediana -0.019 | stesso segno 7 su 8 -> no
+                 A673:          valutabili 4 | mediana -0.060 | stesso segno 4 su 4
+  MBNL1_95_5     fuori da A673: valutabili 8 | mediana -0.028 | stesso segno 6 su 8 -> no
+                 A673:          valutabili 5 | mediana -0.126 | stesso segno 5 su 5
+  MBNL2_54_6     fuori da A673: valutabili 6 | mediana -0.257 | stesso segno 5 su 6 -> CAMBIA
+                 A673:          valutabili 3 | mediana -0.112 | stesso segno 3 su 3
+  MBNL2_95_7     fuori da A673: valutabili 7 | mediana -0.196 | stesso segno 5 su 7 -> no
+                 A673:          valutabili 4 | mediana -0.127 | stesso segno 3 su 4
+
+DSRCT:
+       studio               confronto     tipo  MBNL1_93_0  MBNL1_204_1  MBNL1_36_2  MBNL1_36_3  MBNL1_95_4  MBNL1_95_5  MBNL2_54_6  MBNL2_95_7
+0   SRP221999              BER, siRNA  perdita       0.002        0.012      -0.100      -0.058      -0.071      -0.056      -0.273      -0.154
+1   SRP221999               JN, siRNA  perdita       0.005        0.007      -0.035      -0.139      -0.084      -0.050      -0.181      -0.166
+2   SRP396315               JN, shRNA  perdita       0.001        0.001      -0.077       0.063       0.010      -0.047      -0.179      -0.177
+3   SRP396315  MeT-5A, EWSWT1+KTS-KTS  inversa      -0.011       -0.085      -0.039      -0.062       0.005       0.052       0.241       0.327
+4   SRP396315      MeT-5A, EWSWT1+KTS  inversa      -0.001       -0.025      -0.118      -0.008       0.061       0.060       0.130       0.198
+5   SRP396315      MeT-5A, EWSWT1-KTS  inversa       0.006       -0.020      -0.025       0.000       0.027       0.045       0.292      -0.012
+6   SRP480141    BER-DSRCT, shRNA dox  perdita      -0.001        0.023      -0.057      -0.078      -0.097      -0.055      -0.362      -0.209
+7   SRP480141    BOD-DSRCT, shRNA dox  perdita       0.001        0.025      -0.025       0.066       0.050      -0.041      -0.124      -0.207
+8   SRP480141   JN-DSRCT-1, shRNA dox  perdita       0.033       -0.009       0.093       0.049      -0.010      -0.052      -0.480      -0.261
+9   SRP480141    SK-DSRCT2, shRNA dox  perdita       0.011        0.006       0.033      -0.077      -0.018       0.025      -0.057      -0.129
+10  SRP480141            LP9, E+/-KTS  inversa      -0.003        0.002      -0.133      -0.051       0.003       0.029       0.013       0.293
+11  SRP480141              LP9, E+KTS  inversa       0.012        0.010      -0.012       0.012      -0.012       0.017       0.208       0.065
+12  SRP480141              LP9, E-KTS  inversa       0.003       -0.012      -0.086      -0.048      -0.003       0.016      -0.085       0.035
+13  SRP509744               JN, siRNA  perdita      -0.007       -0.013       0.081       0.008      -0.025      -0.031      -0.101      -0.143
+ inversa:
+   MBNL1_93_0     valutabili 6 | mediana +0.001 | stesso segno 3 su 6
+   MBNL1_204_1    valutabili 6 | mediana -0.016 | stesso segno 4 su 6
+   MBNL1_36_2     valutabili 6 | mediana -0.062 | stesso segno 6 su 6
+   MBNL1_36_3     valutabili 6 | mediana -0.028 | stesso segno 4 su 6
+   MBNL1_95_4     valutabili 6 | mediana +0.004 | stesso segno 4 su 6
+   MBNL1_95_5     valutabili 6 | mediana +0.037 | stesso segno 6 su 6
+   MBNL2_54_6     valutabili 6 | mediana +0.169 | stesso segno 5 su 6
+   MBNL2_95_7     valutabili 6 | mediana +0.131 | stesso segno 5 su 6
+ perdita:
+   MBNL1_93_0     valutabili 8 | mediana +0.001 | stesso segno 6 su 8
+   MBNL1_204_1    valutabili 8 | mediana +0.006 | stesso segno 6 su 8
+   MBNL1_36_2     valutabili 8 | mediana -0.030 | stesso segno 5 su 8
+   MBNL1_36_3     valutabili 8 | mediana -0.025 | stesso segno 4 su 8
+   MBNL1_95_4     valutabili 8 | mediana -0.022 | stesso segno 6 su 8
+   MBNL1_95_5     valutabili 8 | mediana -0.049 | stesso segno 7 su 8
+   MBNL2_54_6     valutabili 8 | mediana -0.180 | stesso segno 8 su 8
+   MBNL2_95_7     valutabili 8 | mediana -0.172 | stesso segno 8 su 8
+
+esito: {'MBNL1_93_0': 'no', 'MBNL1_204_1': 'no', 'MBNL1_36_2': 'no', 'MBNL1_36_3': 'no', 'MBNL1_95_4': 'no', 'MBNL1_95_5': 'no', 'MBNL2_54_6': 'cambia', 'MBNL2_95_7': 'no'}

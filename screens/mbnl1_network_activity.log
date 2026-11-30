@@ -1,0 +1,24 @@
+rete Ewing: bersagli di MBNL1 1922 , di MBNL2 1055 | rete DSRCT: MBNL1 2988 , MBNL2 2676 
+
+=== (a) SPLICING: punteggio della firma contro attivita' della rete (rete costruita su un'altra raccolta) ===
+DSRCT dei pazienti (57 tumori)     rete di MBNL1 (1505 bersagli) | punteggio-attivita' -0.460 (p perm. 0.0004) | punteggio-espressione MBNL1 -0.742 | attivita' a MBNL1 ferma +0.195 | attivita'-espressione MBNL1 +0.739
+DSRCT dei pazienti (57 tumori)     rete di MBNL2 ( 751 bersagli) | punteggio-attivita' -0.273 (p perm. 0.0186) | punteggio-espressione MBNL1 -0.742 | attivita' a MBNL1 ferma +0.249 | attivita'-espressione MBNL1 +0.555
+   un valore per paziente (34): punteggio-attivita' -0.513
+sarcomi nel topo (37 pazienti)     rete di MBNL1 (1392 bersagli) | punteggio-attivita' -0.636 (p perm. 0.0002) | punteggio-espressione MBNL1 -0.810 | attivita' a MBNL1 ferma -0.305 | attivita'-espressione MBNL1 +0.610
+sarcomi nel topo (37 pazienti)     rete di MBNL2 ( 717 bersagli) | punteggio-attivita' -0.495 (p perm. 0.0012) | punteggio-espressione MBNL1 -0.810 | attivita' a MBNL1 ferma -0.319 | attivita'-espressione MBNL1 +0.399
+sarcomi di adulti TCGA (224)       rete di MBNL1 (1537 bersagli) | punteggio-attivita' -0.169 (p perm. 0.0060) | punteggio-espressione MBNL1 -0.629 | attivita' a MBNL1 ferma +0.235 | attivita'-espressione MBNL1 +0.517
+sarcomi di adulti TCGA (224)       rete di MBNL2 ( 833 bersagli) | punteggio-attivita' -0.093 (p perm. 0.0782) | punteggio-espressione MBNL1 -0.629 | attivita' a MBNL1 ferma +0.158 | attivita'-espressione MBNL1 +0.332
+
+=== (b) SOPRAVVIVENZA: 4 raccolte di Ewing, attivita' della rete di MBNL costruita sui DSRCT ===
+A: 32 malati, 16 decessi, bersagli MBNL1 2531, MBNL2 2292 | B: 46 malati, 14 decessi, bersagli MBNL1 2144, MBNL2 1978 | C: 39 malati, 11 decessi, bersagli MBNL1 2144, MBNL2 1978 | D: 54 malati, 26 decessi, bersagli MBNL1 2234, MBNL2 2069 
+attivita' rete MBNL1                               A x0.70 | B x1.25 | C x0.93 | D x1.10 || insieme x0.96 [0.75; 1.23] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.3813, sotto 1 in 2 su 4
+attivita' rete MBNL1 + normali + proliferazione    A x0.50 | B x0.65 | C x0.82 | D x0.82 || insieme x0.69 [0.50; 0.95] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.0110, sotto 1 in 4 su 4
+attivita' rete MBNL2                               A x0.81 | B x1.40 | C x0.88 | D x1.06 || insieme x1.02 [0.80; 1.31] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.5676, sotto 1 in 2 su 4
+attivita' rete MBNL2 + normali + proliferazione    A x0.62 | B x0.53 | C x0.65 | D x0.71 || insieme x0.64 [0.43; 0.95] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.0136, sotto 1 in 4 su 4
+espressione MBNL1 (riferimento)                    A x0.97 | B x1.29 | C x0.89 | D x0.92 || insieme x0.97 [0.77; 1.22] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.4024, sotto 1 in 3 su 4
+espressione MBNL2 (riferimento)                    A x0.61 | B x1.06 | C x0.55 | D x0.94 || insieme x0.75 [0.60; 0.94] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.0055, sotto 1 in 3 su 4
+proliferazione (riferimento)                       A x1.73 | B x1.41 | C x1.62 | D x0.96 || insieme x1.29 [1.00; 1.66] per ogni DS in piu', p a una coda (meno = piu' rischio) 0.9734, sotto 1 in 1 su 4
+   A: attivita' MBNL1 contro espressione MBNL1 +0.58, contro proliferazione -0.23, contro cellule normali +0.74
+   B: attivita' MBNL1 contro espressione MBNL1 +0.88, contro proliferazione +0.31, contro cellule normali +0.45
+   C: attivita' MBNL1 contro espressione MBNL1 +0.87, contro proliferazione +0.23, contro cellule normali +0.25
+   D: attivita' MBNL1 contro espressione MBNL1 +0.72, contro proliferazione -0.14, contro cellule normali +0.55

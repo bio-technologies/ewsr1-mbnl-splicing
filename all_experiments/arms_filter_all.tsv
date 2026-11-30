@@ -1,0 +1,82 @@
+chiave	studio	esito	righe	esempi
+DRP012093	DRP012093	nessuna manipolazione della fusione nel testo	0	
+ERP117094	ERP117094	da leggere	24	s in alveolar rhabdomyosarcoma upon CHD# and PAX#-FOXO# silencing  || #   RH#_shP#F_#h_#   #  Homo sapiens   PAX#-FOXO# knockdown at #h    ENA-FIRST-PUBLIC  #-#-#T#
+ERP132098	ERP132098	da leggere	42	bdomyosarcoma cells containing Dox-inducible shRNA construct directed against PAX#-FOXO# and expression construct with C#S mu || bdomyosarcoma cells containing Dox-inducible shRNA construct directed against PAX#-FOXO# and expression construct with wildtype || bdomyosarcoma cells containing Dox-inducible shRNA construct directed against PAX#-FOXO# and empty expression vector. Dox-treat || bdomyosarcoma cells containing Dox-inducible shRNA construct directed against PAX#-FOXO# and empty expression vector. Untreated
+GSE120771		da leggere	20	RH# SGC# high ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# SGC# low ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# SGCCBP# low ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# DMSO #h Single Cell ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# Entinostat #h Single Cell ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || ype: FP-RMS cell line ; genotype: PAX#-FOXO# fusion-positive ; treatment: empty sgRNA vector control; # h ; batch: HL#HKBGX# ; Li
+GSE121106	SRP164953	da leggere	17	RH# SGC# high ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# SGC# low ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || RH# SGCCBP# low ; FP-RMS cell line, PAX#-FOXO# ; cell line: RH# ; cell type: FP-RMS c || ype: FP-RMS cell line ; genotype: PAX#-FOXO# fusion-positive ; treatment: empty sgRNA vector control; # h ; batch: HL#HKBGX# ; Li || s# ; cell type: FP-RMS cell line ; genotype: PAX#-FOXO# fusion-positive ; treatment: sgRNAs targeting HDAC#, HDAC# and HDAC#; # h ;  || s# ; cell type: FP-RMS cell line ; genotype: PAX#-FOXO# fusion-positive ; treatment: sgRNA targeting HDAC#; # h ; batch: HL#HKBGX# ;
+GSE151514	SRP265391	nessuna manipolazione della fusione nel testo	0	
+GSE152358	SRP267072	da leggere	6	r cell line ; cell line: Rh# ; gene fusion: pax#-foxo# fusion positive cell line ; knockdown: control || r cell line ; cell line: Rh# ; gene fusion: pax#-foxo# fusion positive cell line ; knockdown: siDDX#
+GSE152359	SRP267073	da leggere	8	r cell line ; cell line: Rh# ; gene fusion: pax#-foxo# fusion positive cell line ; knockdown: control || r cell line ; cell line: Rh# ; gene fusion: pax#-foxo# fusion positive cell line ; knockdown: siG#a
+GSE153852	SRP270313	nessuna manipolazione della fusione nel testo	0	
+GSE157095		da leggere	2	; cell line ; cell line: LHCN-M# ; genotype: PAX#-FOXO# overexpression
+GSE162052	SRP293781	da leggere	3	abdomyosarcoma ; treatment: none ; genotype: CRISPR targeting; sgRNA against PAX#-FOXO#; CACGAATGAACTTGCTGTGT, RNA collection 
+GSE180837	SRP329910	nessuna manipolazione della fusione nel testo	0	
+GSE180919	SRP330273	nessuna manipolazione della fusione nel testo	0	
+GSE183281		da leggere	16	Rh#_FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM  || Rh#_FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM || Rh#_PAX#-FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM  || Rh#_PAX#-FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM
+GSE183297	SRP335527	da leggere	16	Rh#_FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM  || Rh#_FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM || Rh#_PAX#-FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM  || Rh#_PAX#-FOXO#-FKBP_cells RNA-seq_dTAG#hr_rep# ; Rh# cell line ; treatment: #nM
+GSE198755	SRP364291	nessuna manipolazione della fusione nel testo	0	
+GSE201224	SRP371512	da leggere	3	 by comparing LHCN-M# cells with and without PAX#-FOXO# overexpression  by using RNA-seq method || ; cell line ; cell line: LHCN-M# ; genotype: PAX#-FOXO# overexpression
+GSE208146	SRP386300	da leggere	2	PAX#-FOXO# directs CBP/P# via its activation domain to build RNA Pol# clusters || Pol# HiChIP in RMS cells with P#F-FKBP# treated with DMSO or dTAG.
+GSE218274		da leggere	10	ell type: BJFF.# iPSC ; genotype: Trp# null iPSCs transduced with P#F while undergoing directed differentiation to || P#F+ iPSC EC Diff Day # RNA-seq ; BJFF.# ; cell line:
+GSE218357	SRP408661	da leggere	9	ell type: BJFF.# iPSC ; genotype: Trp# null iPSCs transduced with P#F while undergoing directed differentiation to
+GSE218974	SRP412346	da leggere	1	RH#/KFR shSCR/shP#F# ; Rhabdomyosarcoma ; tissue: Rhabdomyosarco
+GSE219199	SRP410910	da leggere	1	ma ; genotype: wt ; time: # hr ; treatment: PAX#-FOXO# shRNA
+GSE227594	SRP427877	da leggere	43	 rhabdomyosarcoma cell lines transduced with sgRNAs: sgRosa (reference), sgPAX#-FOXO#, or sgNFYC. Analyzed at day # post-tra || H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgRosa ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgPAX#-F || H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgPAX#-FOXO# ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sg || H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgNFYC ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgNFYC_r || # ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgRosa ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgPAX#- || # ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgPAX#-FOXO# ; RH#_d#_sgRosa_rep#_sgRosa_rep#_s
+GSE227597	SRP427956	da leggere	4	human rhabdomyosarcoma cells transduced with sgRNAs targeting NFYC, PAX#-FOXO# or ROSA# control. Control/reference sample: || type: rhabdomyosarcoma cell line ; genotype: PAX#-FOXO#+ ; treatment: sgNFYC ; #x Genomics || type: rhabdomyosarcoma cell line ; genotype: PAX#-FOXO#+ ; treatment: sgPAX#-FOXO# ; #x Genomics || type: rhabdomyosarcoma cell line ; genotype: PAX#-FOXO#+ ; treatment: sgROSA ; #x Genomics
+GSE227603		da leggere	45	H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgRosa ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgPAX#-F || H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgPAX#-FOXO# ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sg || H# ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgNFYC ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgNFYC_r || # ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgRosa ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgPAX#- || # ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgPAX#-FOXO# ; RH#_d#_sgRosa_rep#_sgRosa_rep#_s || # ; cell type: rhabdomyosarcoma ; genotype: PAX#-FOXO#+ ; treatment: sgNFYC ; RH#_d#_sgRosa_rep#_sgRosa_rep#_sgNFYC_
+GSE241645	SRP456933	da leggere	1	P#F+ iPSC EC Diff Day # RNA-seq ; BJFF.# ; cell line:
+GSE242690	SRP459173	da leggere	1	Piperacetazine directly binds to the PAX#::FOXO# fusion protein and inhibits its transcriptional activity
+GSE249431	SRP476075	nessuna manipolazione della fusione nel testo	0	
+GSE250125	SRP477829	da leggere	7	 cells transduced with a doxycycline induced shRNA targeting PAX#-FOXO# (sh#) and either a vector encoding a control || RH#, sh#, P#F#-Turbo, Rep# ; Cell Line ; tissue: Cell Line
+GSE253892		da leggere	7	erentiated to muscle progenitors through the inducible expression of Pax# with doxycycline. Next, we introduce the exp || P#F#_RNAseq_mDOX_Rep# ; induced pluripotent stem cell muscle  || P#F#_RNAseq_pDOX_Rep# ; induced pluripotent stem cell muscle 
+GSE253895		da leggere	7	erentiated to muscle progenitors through the inducible expression of Pax# with doxycycline. Next, we introduce the exp || P#F#_RNAseq_mDOX_Rep# ; induced pluripotent stem cell muscle  || P#F#_RNAseq_pDOX_Rep# ; induced pluripotent stem cell muscle 
+GSE260915	SRP493465	nessuna manipolazione della fusione nel testo	0	
+GSE267611	SRP507986	nessuna manipolazione della fusione nel testo	0	
+GSE270783	SRP516090	nessuna manipolazione della fusione nel testo	0	
+GSE279335	SRP538024	nessuna manipolazione della fusione nel testo	0	
+GSE279337		nessuna manipolazione della fusione nel testo	0	
+GSE286950	SRP557274	nessuna manipolazione della fusione nel testo	0	
+GSE292872	SRP572995	da leggere	4	:FOXO#-positive RMS cell line Rh# Clone upon inducible knock-down of PAX#::FOXO# via breapoint-targeting hairpin (ishP#F#) co || ne ; cell type: Rhabdomyosarcoma ; genotype: PAX#::FOXO# knockdown ; treatment: # ng/mL Doxycycline ; tim
+GSE296108	SRP582579	nessuna manipolazione della fusione nel testo	0	
+GSE297127	SRP585174	da leggere	10	blasts with constitutive MYCN expression and doxycycline-inducible PAX#::FOXO# expression were grown either in bulk culture || q, # ng/ml doxycycline, two weeks ; Dbt/MYCN/iP#F ; cell line: Dbt/MYCN/iP#F ; cell type: myob || , # ng/ml doxycycline, two weeks ; Dbt/MYCN/iP#F ; cell line: Dbt/MYCN/iP#F ; cell type: myob ||  # ng/ml doxycycline, two weeks ; Dbt/MYCN/iP#F ; cell line: Dbt/MYCN/iP#F ; cell type: myob || scRNA-seq, # ng/ml doxycycline, # hours ; Dbt/MYCN/iP#F ; cell line: Dbt/MYCN/iP#F ; cell type: myob || , # ng/ml doxycycline, # hours ; Dbt/MYCN/iP#F ; cell line: Dbt/MYCN/iP#F ; cell type: myob
+GSE300974	SRP594941	nessuna manipolazione della fusione nel testo	0	
+GSE303028		nessuna manipolazione della fusione nel testo	0	
+GSE311666	SRP649370	nessuna manipolazione della fusione nel testo	0	
+GSE314949	SRP657955	da leggere	1	RNA Seq of rhabdomyosarcoma cells with sgRNA targeting oncofusion interacting proteins
+GSE321679	SRP679789	da leggere	1	Programmable and selective silencing of oncogenic fusion transcripts by CRISPR-Cas#b via breakpoint 
+GSE331041	SRP700714	da leggere	17	ve rhabdomyosarcoma cells with and without a doxycycline inducible PAX#::FOXO# were grown in a two week colony assay and co || RNA-seq, RD-iP#F, # ng/mL doxycycline # weeks, replicate # ;  || RNA-seq, RD-iP#F, # ng/mL doxycycline # weeks, replicate # ; || RNA-seq, RD-iP#F, # ng/mL doxycycline # weeks, replicate #  || RNA-seq, SMS-CTR-iP#F, # ng/mL doxycycline # weeks, replicate # ;  || RNA-seq, SMS-CTR-iP#F, # ng/mL doxycycline # weeks, replicate # ;
+GSE332748	SRP702611	nessuna manipolazione della fusione nel testo	0	
+GSE64032	SRP051023	nessuna manipolazione della fusione nel testo	0	
+GSE83724	SRP077230	da leggere	1	RH# shPAX#FOXO# #hr RNA-seq ; RMS cell line, PAX#-FOXO# ; c
+GSE83728		da leggere	1	RH# shPAX#FOXO# #hr RNA-seq ; RMS cell line, PAX#-FOXO# ; c
+SRP040454	SRP040454	nessuna manipolazione della fusione nel testo	0	
+SRP600274	SRP600274	nessuna manipolazione della fusione nel testo	0	
+ERP013870	ERP013870	nessuna manipolazione della fusione nel testo	0	
+GSE100114	SRP109539	nessuna manipolazione della fusione nel testo	0	
+GSE104559	SRP119331	nessuna manipolazione della fusione nel testo	0	
+GSE117609	SRP155026	nessuna manipolazione della fusione nel testo	0	
+GSE137168	SRP221199	nessuna manipolazione della fusione nel testo	0	
+GSE143681	SRP241956	nessuna manipolazione della fusione nel testo	0	
+GSE144102	SRP244102	nessuna manipolazione della fusione nel testo	0	
+GSE145062	SRP248023	nessuna manipolazione della fusione nel testo	0	
+GSE174397	SRP319701	nessuna manipolazione della fusione nel testo	0	
+GSE179049	SRP325868	nessuna manipolazione della fusione nel testo	0	
+GSE202614	SRP374515	nessuna manipolazione della fusione nel testo	0	
+GSE204855	SRP377173	nessuna manipolazione della fusione nel testo	0	
+GSE205064		nessuna manipolazione della fusione nel testo	0	
+GSE207453	SRP384889	nessuna manipolazione della fusione nel testo	0	
+GSE210475	SRP389726	nessuna manipolazione della fusione nel testo	0	
+GSE214354	SRP400020	nessuna manipolazione della fusione nel testo	0	
+GSE235379	SRP444912	nessuna manipolazione della fusione nel testo	0	
+GSE240351	SRP454008	nessuna manipolazione della fusione nel testo	0	
+GSE240355		nessuna manipolazione della fusione nel testo	0	
+GSE241282	SRP456265	nessuna manipolazione della fusione nel testo	0	
+GSE241283		nessuna manipolazione della fusione nel testo	0	
+GSE242517		nessuna manipolazione della fusione nel testo	0	
+GSE246224	SRP468409	nessuna manipolazione della fusione nel testo	0	
+GSE263153	SRP499635	nessuna manipolazione della fusione nel testo	0	
+GSE317136		nessuna manipolazione della fusione nel testo	0	
+GSE331021	SRP700679	nessuna manipolazione della fusione nel testo	0	
+GSE344432	SRP728762	nessuna manipolazione della fusione nel testo	0	
+SRP338308	SRP338308	nessuna manipolazione della fusione nel testo	0	
+SRP553214	SRP553214	nessuna manipolazione della fusione nel testo	0	

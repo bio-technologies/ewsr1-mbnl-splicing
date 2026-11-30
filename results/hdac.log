@@ -1,0 +1,30 @@
+MBNL1 NM_021038.5 hg38 chr3 152268928 | hg19 chr3 151986717.0
+MBNL2 NM_001382683.1 hg38 chr13 97222332 | hg19 chr13 97874586.0
+promotori (A): 6688 | geni spenti dalla fusione 245 | che non cambiano 2782
+letto LSD1 accesa | correlazione fra repliche 0.96
+letto LSD1 spenta | correlazione fra repliche 0.96
+letto LSD1 rimessa | correlazione fra repliche 0.96
+letto K27ac accesa | correlazione fra repliche 0.94
+letto K27ac spenta | correlazione fra repliche 0.93
+letto K27ac rimessa | correlazione fra repliche 0.94
+
+VALIDITA (A): H3K27ac a fusione spenta (log2 spenta/accesa) ai promotori dei geni spenti dalla fusione contro quelli che non cambiano
+  mediane +0.569 contro -0.029 (n 245 e 2782) | p 4.4e-80 -> VALIDA
+MECCANISMO GENERALE (A): LSD1 a fusione spenta, geni spenti dalla fusione contro quelli che non cambiano
+  mediane +0.361 contro -0.091 | p 1 -> NON SI VEDE
+  (descrittivo) geni accesi dalla fusione (mediana <= -1): LSD1 -0.671, H3K27ac -0.888
+
+LETTURA (A) per i promotori di MBNL (percentili fra i promotori dei geni della firma)
+  MBNL2          LSD1 accesa 0.57 spenta 0.71 rimessa 0.56 | calo +0.28 (nel 81% piu' basso), ritorno -0.29
+                 H3K27ac accesa 0.46 spenta 0.70 rimessa 0.48 | aumento +0.50 (nel 9% piu' alto), ritorno -0.46 -> nessun indizio
+  MBNL1          LSD1 accesa 1.01 spenta 1.62 rimessa 1.12 | calo +0.63 (nel 94% piu' basso), ritorno -0.50
+                 H3K27ac accesa 1.76 spenta 2.18 rimessa 1.99 | aumento +0.30 (nel 18% piu' alto), ritorno -0.13 -> nessun indizio
+  MBNL1_a_monte  LSD1 accesa 0.04 spenta 0.02 rimessa 0.02 | calo -0.19 (nel 37% piu' basso), ritorno -0.03
+                 H3K27ac accesa 0.03 spenta 0.04 rimessa 0.04 | aumento +0.07 (nel 39% piu' alto), ritorno +0.06 -> nessun indizio
+
+(B) SK-N-MC: promotori con FLI1 e almeno 2 sottounita' del NuRD
+  geni spenti dalla fusione 2 su 246 (0.8%) | che non cambiano 22 su 2820 (0.8%) | OR 1.04, p 0.59
+  con il solo FLI1: spenti 0.8%, che non cambiano 1.7%, accesi 10.2%
+  con almeno 2 sottounita' NuRD: spenti 49.2%, che non cambiano 43.0%
+  MBNL2: hg38 chr13:97222332 | FLI1 False | NuRD HDAC2 | H3K27ac True -> nessun indizio
+  MBNL1: hg38 chr3:152268928 | FLI1 False | NuRD CHD4, HDAC2, RBBP4 | H3K27ac True -> nessun indizio

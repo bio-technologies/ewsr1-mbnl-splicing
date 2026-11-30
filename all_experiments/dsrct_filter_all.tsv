@@ -1,0 +1,30 @@
+chiave	studio	esito	righe	esempi
+GSE137561	SRP221999	da leggere	6	und Cell Tumor ; cell line: BER ; treatment: siEWS-WT# ; replicate: # ; processed data files: ; raw || l Tumor ; cell line: JN-DSCRT-# ; treatment: siEWS-WT# ; replicate: # ; processed data files: ; raw
+GSE168441	SRP309706	da leggere	1	 and transient lurbinectedin exposure on the EWS-WT# gene signature in DSRCT
+GSE200529	SRP368645	nessuna manipolazione della fusione nel testo	0	
+GSE212976	SRP396315	da leggere	8	cell line JN-DSRCT# was analyzed by RNA-seq. EWS-WT# was depleted by infection with lentiviral shRNAs (shWT# || JN-DSRCT#.shEWSWT#.RNAseq.# ; JN-DSRCT#.shEWSWT# ; cell line: JN-DSRCT# ; treatment: untre || ell line: JN-DSRCT# ; treatment: untreated ; shRNA: shGFP ; JN-DSRCT#.EWSWT#.KD.RNAseq.txt.gz
+GSE212979		da leggere	7	JN-DSRCT#.shEWSWT#.RNAseq.# ; JN-DSRCT#.shEWSWT# ; cell line: JN-DSRCT# ; treatment: untre || ell line: JN-DSRCT# ; treatment: untreated ; shRNA: shGFP ; JN-DSRCT#.EWSWT#.KD.RNAseq.txt.gz
+GSE220172	SRP411584	nessuna manipolazione della fusione nel testo	0	
+GSE227897	SRP428513	nessuna manipolazione della fusione nel testo	0	
+GSE230603	SRP434477	nessuna manipolazione della fusione nel testo	0	
+GSE245914	SRP467564	nessuna manipolazione della fusione nel testo	0	
+GSE248761	SRP474488	nessuna manipolazione della fusione nel testo	0	
+GSE248856	SRP474727	nessuna manipolazione della fusione nel testo	0	
+GSE252051	SRP480141	da leggere	17	DSRCT cell lines with doxycycline-indicuble shRNA against the EWSR#::WT# fusion gene were cultured for #-days  with or witho || JN-DSRCT-# shWT# -dox # ; JN-DSRCT-# ; cell line: JN-DSRCT-#  || JN-DSRCT-# shWT# +dox # ; JN-DSRCT-# ; cell line: JN-DSRCT-#  || BER-DSRCT shWT# -dox # ; BER-DSRCT ; cell line: BER-DSRCT ;  || BER-DSRCT shWT# +dox # ; BER-DSRCT ; cell line: BER-DSRCT ;  || BOD-DSRCT shWT# -dox # ; BOD-DSRCT ; cell line: BOD-DSRCT ; 
+GSE263521		nessuna manipolazione della fusione nel testo	0	
+GSE263523		da leggere	5	JN-DSRCT-#, siEWSR#::WT#, R#, RNA-seq ; JN-DSRCT-# ; cell line: JN-DS || JN-DSRCT-#, siEWSR#::WT#, R#, ATAC ; JN-DSRCT-# ; cell line: JN-DSRCT
+GSE264741	SRP503731	nessuna manipolazione della fusione nel testo	0	
+GSE267611	SRP507986	da leggere	4	C-# ; cell type: Ewing sarcoma ; genotype: knockdown/rescue with EWSR#::ERG (#) construct ; treatment: iERG# 
+GSE267804	SRP509744	da leggere	4	ated silencing using a control non-targeting siRNA or a EWSR#::WT# siRNA. || JN-DSRCT-#, siEWSR#::WT#, R#, RNA-seq ; JN-DSRCT-# ; cell line: JN-DS
+GSE267805		nessuna manipolazione della fusione nel testo	0	
+GSE267807	SRP508496	da leggere	3	ated silencing using a control non-targeting siRNA, a CCND#-targeting siRNA, a EWSR#::WT# siRNA, or in a control condition with || JN-DSRCT-#, siEWSR#::WT#, R#, ATAC ; JN-DSRCT-# ; cell line: JN-DSRCT
+GSE273438	SRP523094	da leggere	10	Super-enhancer-driven CACNA#D# is an EWSR#::WT# signature gene encoding a diagnostic marker for  || xpressing casettes targeting either the CDS (shWT#-CDS) or #'-UTR (shWT#-UTR) of the EWSR#::WT# fusion transcript. On || SK-DSRCT-#_shWT#-UTR_dox_primary ; xenografted tumor ; tissue: xenogr || SK-DSRCT-#_shWT#-UTR_nodox_primary ; xenografted tumor ; tissue: xenogr || JN-DSRCT-#_shWT#-CDS_dox_primary ; xenografted tumor ; tissue: xenogr || JN-DSRCT-#_shWT#-CDS_nodox_primary ; xenografted tumor ; tissue: xenogr
+GSE310924	SRP647517	nessuna manipolazione della fusione nel testo	0	
+GSE168578		nessuna manipolazione della fusione nel testo	0	
+GSE195568	SRP357057	nessuna manipolazione della fusione nel testo	0	
+GSE197254	SRP361058	nessuna manipolazione della fusione nel testo	0	
+GSE202661		nessuna manipolazione della fusione nel testo	0	
+GSE236657	SRP447646	nessuna manipolazione della fusione nel testo	0	
+GSE339072	SRP718973	nessuna manipolazione della fusione nel testo	0	
+SRP309439	SRP309439	nessuna manipolazione della fusione nel testo	0	
+SRP691035	SRP691035	nessuna manipolazione della fusione nel testo	0	

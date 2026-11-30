@@ -1,0 +1,13 @@
+corse con errore: {}
+   studio          tipo                confronto  esoni      T      S  p_neg
+SRP336037       perdita             IMR32, siRNA     28  2.112  0.104  0.978
+SRP398213       perdita SHEP Tet21N, doxiciclina     29 -0.777 -0.129  0.222
+ERP125499 perdita_wilms       Wilms Wit49, siRNA     28 -2.106 -0.154  0.022
+ERP125499 perdita_wilms       Wilms 17.94, siRNA     27 -1.540 -0.212  0.068
+SRP331350    accensione           SK-N-AS, 120 h     30 -2.303 -0.254  0.014
+SRP331351    accensione           SK-N-AS, 240 h     30 -2.832 -0.332  0.004
+SRP386932    accensione               SHEP, 48 h     27  2.565  0.169  0.992
+SRP464260    accensione                       C8     21 -0.658 -0.134  0.259
+
+MYCN spento nel neuroblastoma, archivio + nuovi: confronti 4 | T<0 in 1 | S mediano +0.06 | z per studio +1.41 (p 0.920) -> NON VALE
+accensioni: T > 0 in 1 su 4 | S mediano -0.19

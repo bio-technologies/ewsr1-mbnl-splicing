@@ -1,0 +1,57 @@
+popolazione primaria:  A 32 pazienti, 16 morti | B 46 pazienti, 14 morti | C 39 pazienti, 11 morti 
+
+== Sopravvivenza globale, una variabile alla volta (rischio di morte per ogni deviazione standard) ==
+(proliferazione, MYBL2, MKI67: per ogni DS in PIU'; MBNL e cellule normali: per ogni DS in MENO)
+pro                          A: rischio x1.73 (p 0.023) | B: rischio x1.41 (p 0.108) | C: rischio x1.62 (p 0.076) || insieme: x1.58 [1.13; 2.20], z +2.70, p a una coda 0.0035
+MYBL2                        A: rischio x2.20 (p 0.003) | B: rischio x1.87 (p 0.012) | C: rischio x2.06 (p 0.023) || insieme: x2.03 [1.44; 2.86], z +4.03, p a una coda 0.0000
+MKI67                        A: rischio x1.38 (p 0.098) | B: rischio x1.27 (p 0.200) | C: rischio x1.30 (p 0.217) || insieme: x1.32 [0.96; 1.83], z +1.71, p a una coda 0.0434
+norm                         A: rischio x0.96 (p 0.567) | B: rischio x0.45 (p 0.995) | C: rischio x0.94 (p 0.588) || insieme: x0.77 [0.56; 1.07], z -1.57, p a una coda 0.9421
+MBNL2                        A: rischio x1.63 (p 0.004) | B: rischio x0.95 (p 0.582) | C: rischio x1.82 (p 0.016) || insieme: x1.46 [1.12; 1.89], z +2.82, p a una coda 0.0024
+MBNL1                        A: rischio x1.03 (p 0.456) | B: rischio x0.78 (p 0.793) | C: rischio x1.12 (p 0.355) || insieme: x0.97 [0.71; 1.34], z -0.16, p a una coda 0.5649
+MBNL3                        A: rischio x0.58 (p 0.995) | B: rischio x0.75 (p 0.868) | C: rischio x0.92 (p 0.613) || insieme: x0.70 [0.53; 0.93], z -2.48, p a una coda 0.9935
+
+== Permutazioni degli esiti dentro ogni raccolta ( 5000 ) ==
+pro    z osservato NA  p di permutazione a una coda 0.0026
+MBNL2  z osservato NA  p di permutazione a una coda 0.0038
+MBNL1  z osservato NA  p di permutazione a una coda 0.5743
+
+== Verdetto secondo la regola ==
+Validità (proliferazione predice esito peggiore, p < 0,05): PASSA 
+MBNL2: p di permutazione 0.0038 (soglia 0,025) | raccolte nel verso atteso 2 su 3 | raccolta contraria significativa: no -> VALE
+MBNL1: p di permutazione 0.5743 (soglia 0,025) | raccolte nel verso atteso 2 su 3 | raccolta contraria significativa: no -> NON VALE
+
+== Modello con proliferazione e cellule normali tenute ferme (rischio per ogni DS in meno del gene) ==
+MBNL2 | pro, norm            A: rischio x1.54 (p 0.019) | B: rischio x1.00 (p 0.501) | C: rischio x2.27 (p 0.006) || insieme: x1.53 [1.13; 2.08], z +2.74, p a una coda 0.0031
+MBNL1 | pro, norm            A: rischio x1.16 (p 0.309) | B: rischio x1.03 (p 0.461) | C: rischio x1.46 (p 0.168) || insieme: x1.18 [0.81; 1.74], z +0.86, p a una coda 0.1947
+pro | norm                   A: rischio x1.77 (p 0.020) | B: rischio x1.35 (p 0.165) | C: rischio x1.60 (p 0.079) || insieme: x1.57 [1.12; 2.22], z +2.59, p a una coda 0.0048
+MBNL2 | pro                  A: rischio x1.50 (p 0.021) | B: rischio x0.87 (p 0.680) | C: rischio x2.27 (p 0.006) || insieme: x1.42 [1.06; 1.90], z +2.39, p a una coda 0.0085
+MBNL1 | pro                  A: rischio x1.03 (p 0.457) | B: rischio x0.86 (p 0.681) | C: rischio x1.43 (p 0.174) || insieme: x1.04 [0.74; 1.47], z +0.25, p a una coda 0.4001
+MBNL2 | norm                 A: rischio x1.66 (p 0.005) | B: rischio x1.11 (p 0.368) | C: rischio x1.82 (p 0.016) || insieme: x1.56 [1.18; 2.05], z +3.13, p a una coda 0.0009
+MBNL1 | norm                 A: rischio x1.09 (p 0.393) | B: rischio x0.99 (p 0.512) | C: rischio x1.14 (p 0.342) || insieme: x1.07 [0.74; 1.55], z +0.38, p a una coda 0.3503
+
+== Secondarie ==
+Sopravvivenza libera da eventi:
+pro                          A: rischio x1.36 (p 0.088) | B: rischio x1.15 (p 0.279) | C: rischio x1.37 (p 0.120) || insieme: x1.29 [0.98; 1.70], z +1.80, p a una coda 0.0358
+MBNL2                        A: rischio x1.75 (p 0.007) | B: rischio x0.86 (p 0.740) | C: rischio x1.69 (p 0.017) || insieme: x1.37 [1.04; 1.79], z +2.27, p a una coda 0.0115
+MBNL1                        A: rischio x1.28 (p 0.141) | B: rischio x0.90 (p 0.666) | C: rischio x0.91 (p 0.635) || insieme: x1.03 [0.78; 1.36], z +0.22, p a una coda 0.4143
+A con tutti i 44 pazienti (anche metastasi e ricadute):
+pro                          A: rischio x1.77 (p 0.004) | B: rischio x1.41 (p 0.108) | C: rischio x1.62 (p 0.076) || insieme: x1.63 [1.21; 2.19], z +3.22, p a una coda 0.0006
+MBNL2                        A: rischio x1.71 (p 0.000) | B: rischio x0.95 (p 0.582) | C: rischio x1.82 (p 0.016) || insieme: x1.53 [1.20; 1.94], z +3.48, p a una coda 0.0003
+MBNL1                        A: rischio x1.14 (p 0.246) | B: rischio x0.78 (p 0.793) | C: rischio x1.12 (p 0.355) || insieme: x1.05 [0.79; 1.38], z +0.32, p a una coda 0.3745
+B, contenuto tumorale >70%: 33 su 46 
+B, MBNL2 con il contenuto tumorale tenuto fermo: rischio x0.87 per DS in meno (p a una coda 0.686)
+B, MBNL1 con il contenuto tumorale tenuto fermo: rischio x0.90 per DS in meno (p a una coda 0.632)
+
+== Posizione tra tutti i geni comuni alle tre raccolte ==
+geni valutati: 14851 | quota con p a una coda < 0,025 nel verso 'meno gene = più rischio': 0.0643 | nel verso opposto: 0.1082 
+MBNL2: z combinato -2.82, percentile tra i geni (0 = il più protettivo) 1.9
+MBNL1: z combinato +0.16, percentile tra i geni (0 = il più protettivo) 45.3
+MYBL2: z combinato +4.03, percentile tra i geni (0 = il più protettivo) 99.7
+MKI67: z combinato +1.71, percentile tra i geni (0 = il più protettivo) 85.4
+i 15 geni più 'protettivi': P4HTM, TET1, FBXL20, EPC1, DDB2, CYB5D2, ZDHHC21, ATE1, RBM43, SPG11, NBR1, C5, TNRC6C, IRF2, FAM149B1 
+i 15 geni più 'di rischio': DPYSL5, PNPLA3, HMGB3, CAMKV, DNAJC6, SLC6A15, IGF2BP3, STRAP, NELL1, FGD4, E2F7, NETO2, KIF21B, STX1A, JAM3 
+
+== Descrittivo: vivi a 5 anni, sotto e sopra la mediana (dentro ogni raccolta, poi insieme) ==
+MBNL2: vivi a 5 anni 79% (valore alto, n 59) contro 55% (valore basso, n 58); log-rank stratificato p 0.012
+MBNL1: vivi a 5 anni 70% (valore alto, n 59) contro 65% (valore basso, n 58); log-rank stratificato p 0.893
+pro: vivi a 5 anni 61% (valore alto, n 59) contro 75% (valore basso, n 58); log-rank stratificato p 0.070

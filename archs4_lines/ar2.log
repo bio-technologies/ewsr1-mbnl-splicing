@@ -1,0 +1,11 @@
+campioni con almeno 5 milioni di conteggi: 1108 | studi 96 | studi dove la fusione e stata toccata (o nostri): 34 | bersagli 50 | proliferazione 39
+
+== tutti gli studi: campioni 1050, studi 73
+   MBNL2: parziale (proliferazione ferma) -0.244 | semplice -0.369 | insiemi a caso: mediana +0.081, 2,5 percentile -0.135, quota sotto l osservato 0.000 | per studio (>= 8 campioni): negativi 42 su 59 (71%), mediana -0.32
+   MBNL1: parziale (proliferazione ferma) -0.236 | semplice -0.230 | insiemi a caso: mediana +0.024, 2,5 percentile -0.155, quota sotto l osservato 0.005 | per studio (>= 8 campioni): negativi 35 su 59 (59%), mediana -0.29
+   attivita contro proliferazione +0.48 | NR0B1 contro attivita +0.57
+
+== solo studi in cui la fusione NON e stata toccata: campioni 492, studi 42
+   MBNL2: parziale (proliferazione ferma) -0.259 | semplice -0.290 | insiemi a caso: mediana +0.096, 2,5 percentile -0.109, quota sotto l osservato 0.000 | per studio (>= 8 campioni): negativi 24 su 33 (73%), mediana -0.22
+   MBNL1: parziale (proliferazione ferma) -0.176 | semplice -0.141 | insiemi a caso: mediana +0.052, 2,5 percentile -0.176, quota sotto l osservato 0.026 | per studio (>= 8 campioni): negativi 15 su 33 (45%), mediana +0.05
+   attivita contro proliferazione +0.28 | NR0B1 contro attivita +0.28

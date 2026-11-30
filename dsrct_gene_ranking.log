@@ -1,0 +1,44 @@
+tumori 57 | geni espressi (log2 CPM mediano >= 1) 15090
+MBNL1: correlazione con il punteggio "cellule normali" +0.60 (percentile tra i geni 94) | MBNL2 +0.67
+
+== primo pannello (32 esoni, prova Y)
+   semplice: MBNL1 -0.738 (tra tutti i geni: 0.1% fanno uguale o più negativo; tra i 483 geni paragonabili: 1.4%) | MBNL2 -0.666 (tra tutti i geni: 0.6% fanno uguale o più negativo; tra i 483 geni paragonabili: 8.5%) |
+   cellule normali ferme: MBNL1 -0.572 (tra tutti i geni: 0.1% fanno uguale o più negativo; tra i 483 geni paragonabili: 0.8%) | MBNL2 -0.409 (tra tutti i geni: 0.9% fanno uguale o più negativo; tra i 483 geni paragonabili: 7.0%) |
+   cellule normali e proliferazione ferme: MBNL1 -0.602 (tra tutti i geni: 0.0% fanno uguale o più negativo; tra i 483 geni paragonabili: 0.6%) | MBNL2 -0.332 (tra tutti i geni: 1.8% fanno uguale o più negativo; tra i 483 geni paragonabili: 10.4%) |
+   cellule normali, proliferazione e misuratore di cellule tumorali fermi: MBNL1 -0.661 (tra tutti i geni: 0.0% fanno uguale o più negativo; tra i 483 geni paragonabili: 0.4%) | MBNL2 -0.333 (tra tutti i geni: 4.8% fanno uguale o più negativo; tra i 483 geni paragonabili: 10.1%) |
+   anche l'attività del gene di fusione ferma: MBNL1 -0.475 (tra tutti i geni: 0.2% fanno uguale o più negativo; tra i 483 geni paragonabili: 1.0%) | MBNL2 -0.082 (tra tutti i geni: 25.6% fanno uguale o più negativo; tra i 483 geni paragonabili: 32.7%) |
+   i 25 geni più negativi a parità di cellule normali, proliferazione e contenuto tumorale: SYNPO2 -0.67, MBNL1 -0.66, PDE5A -0.66, MBNL1-AS1 -0.64, NEXN -0.63, PCNP -0.62, MSRB3 -0.61, CAV2 -0.60, B3GLCT -0.59, KANK2 -0.59, GNG12 -0.57, CTNNAL1 -0.57, CENPN -0.57, WWTR1 -0.57, SPARCL1 -0.57, HSPB8 -0.57, PARM1 -0.56, AC096745.2 -0.56, CHMP3 -0.56, FERMT2 -0.56, KITLG -0.55, FILIP1L -0.55, PPP1R12A -0.55, PIGK -0.55, TPM2 -0.55
+
+== secondo pannello (55 esoni)
+   semplice: MBNL1 -0.488 (tra tutti i geni: 3.3% fanno uguale o più negativo; tra i 483 geni paragonabili: 30.0%) | MBNL2 -0.499 (tra tutti i geni: 2.9% fanno uguale o più negativo; tra i 483 geni paragonabili: 27.5%) |
+   cellule normali ferme: MBNL1 -0.239 (tra tutti i geni: 4.4% fanno uguale o più negativo; tra i 483 geni paragonabili: 22.2%) | MBNL2 -0.214 (tra tutti i geni: 5.7% fanno uguale o più negativo; tra i 483 geni paragonabili: 26.9%) |
+   cellule normali e proliferazione ferme: MBNL1 -0.235 (tra tutti i geni: 4.7% fanno uguale o più negativo; tra i 483 geni paragonabili: 21.3%) | MBNL2 -0.131 (tra tutti i geni: 11.9% fanno uguale o più negativo; tra i 483 geni paragonabili: 43.5%) |
+   cellule normali, proliferazione e misuratore di cellule tumorali fermi: MBNL1 -0.271 (tra tutti i geni: 7.3% fanno uguale o più negativo; tra i 483 geni paragonabili: 11.8%) | MBNL2 -0.115 (tra tutti i geni: 29.3% fanno uguale o più negativo; tra i 483 geni paragonabili: 40.0%) |
+   anche l'attività del gene di fusione ferma: MBNL1 -0.174 (tra tutti i geni: 19.5% fanno uguale o più negativo; tra i 483 geni paragonabili: 23.8%) | MBNL2 -0.009 (tra tutti i geni: 52.3% fanno uguale o più negativo; tra i 483 geni paragonabili: 61.9%) |
+   i 25 geni più negativi a parità di cellule normali, proliferazione e contenuto tumorale: TK2 -0.65, ARHGAP28 -0.57, XAF1 -0.54, LAMA2 -0.54, PKDCC -0.53, ZNF404 -0.53, PLA2R1 -0.52, RAB40A -0.52, OSR2 -0.52, KRBOX4 -0.52, GSTM2 -0.51, RPS6KA2 -0.51, EFCAB11 -0.51, NR2F1-AS1 -0.51, TRIM4 -0.50, LINC00920 -0.50, KIAA1524 -0.50, PDCD7 -0.50, MED28 -0.50, AL513548.1 -0.49, HPS3 -0.49, RAD52 -0.49, U2SURP -0.49, ERMAP -0.49, HFE -0.49
+
+== stroma muscolare: marcatori presenti 10 | contro MBNL1 +0.61 | contro punteggio di montaggio -0.60 | contro cellule normali +0.42 | contro misuratore di cellule tumorali -0.25 | contro attività -0.35
+   stroma muscolare fermo: MBNL1 -0.587 | posizione tra tutti i geni: 86 su 15090 (0.57%) | tra i geni paragonabili 4.3% | primi 12: CAV2 -0.71, AC096921.2 -0.71, NEXN -0.70, SYNPO2 -0.70, NOSTRIN -0.70, TGFBR2 -0.69, AFAP1L1 -0.69, PALMD -0.69, CAV1 -0.69, ECSCR -0.68, UST -0.68, FILIP1L -0.68
+   cellule normali, proliferazione, contenuto tumorale e stroma muscolare fermi: MBNL1 -0.550 | posizione tra tutti i geni: 3 su 15090 (0.02%) | tra i geni paragonabili 0.4% | primi 12: SYNPO2 -0.56, PDE5A -0.56, MBNL1 -0.55, KITLG -0.54, AC007620.2 -0.53, B3GLCT -0.53, PIGK -0.52, CDK1 -0.51, CTNNAL1 -0.51, XPO1 -0.51, INMT-MINDY4 -0.51, PCNP -0.50
+   anche l'attività ferma: MBNL1 -0.339 | posizione tra tutti i geni: 105 su 15090 (0.70%) | tra i geni paragonabili 2.3% | primi 12: PLCD4 -0.55, SYNPO2 -0.51, AC007620.2 -0.47, LRP4 -0.47, THSD1 -0.47, BOC -0.47, PKDCC -0.46, B3GLCT -0.46, ZSCAN31 -0.45, PDE5A -0.44, PLCB4 -0.44, OLFML2A -0.43
+   per paziente (34), tutti e quattro i fattori fermi: MBNL1 contro punteggio -0.498 (p a una coda 0.00135)
+
+== cellule singole dei malati: MBNL1, log2(cellule normali / cellule tumorali)
+            camp         coorte     n  n_imm  n_sos  rap_imm_MBNL1_am  rap_sos_MBNL1_am
+SJDSRCT030722_D1       St. Jude  3000    3.0 2139.0               NaN              0.49
+SJDSRCT046151_D1       St. Jude  3233    2.0  220.0               NaN              0.62
+SJDSRCT049192_R1       St. Jude  9247   27.0   44.0               NaN              0.84
+         DSRCT-1      GSE310924 12085   22.0  284.0               NaN             -0.00
+         DSRCT-4      GSE310924 10290  812.0 3514.0              0.02             -0.10
+         DSRCT-2      GSE310924  6933   53.0 6366.0              1.17              0.13
+           GR2_1 Gustave Roussy  1392   88.0   69.0              1.51              0.16
+           GR2_2 Gustave Roussy  1111   84.0  211.0              2.29              0.72
+           GR2_3 Gustave Roussy   859  198.0  406.0              2.18              0.82
+           GR2_4 Gustave Roussy  1505  179.0  402.0              2.52              0.97
+             GR4 Gustave Roussy  3422   95.0  313.0              0.68              0.16
+          GR4_PC Gustave Roussy  7622  390.0  143.0              1.69              1.07
+            IC_2 Gustave Roussy  6816  313.0 1036.0              0.17              0.08
+            IC_3 Gustave Roussy  3265  155.0  517.0              0.26              0.22
+           GR7_1 Gustave Roussy  1448   58.0   39.0              0.40              0.28
+           GR7_2 Gustave Roussy  1851   82.0   27.0              0.62               NaN
+   mediana: immunitarie +0.92 | di sostegno (endotelio, fibroblasti) +0.28

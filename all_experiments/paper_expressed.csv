@@ -1,0 +1,12 @@
+studio,esperimento,linea,n,esoni,T,S,K,NR0B1,NKX2_2,MBNL1,MBNL2,leggibile,bersagli_accesi
+SRP316582,"HEK-293EBNA, EWS/FLI espressa (714) contro vettore vuoto (197)",HEK-293EBNA,3 contro 3,30,0.038931,0.007798,7.186971,3.045735,-0.041177,-0.0708,-0.233482,True,sì
+SRP273158,"HEK293T, EWS-FLI1 espressa da plasmide contro siRNA di controllo",HEK293T,3 contro 3,30,-1.171347,-0.128095,7.8394,0.089845,-0.56077,-0.340477,-0.537978,True,no
+SRP181669,"hMPro, EWS-FLI1 inducibile contro vettore, passaggio p8",hMPro,9 contro 8,0,,,,0.0,0.0,-0.150458,-0.570648,False,no
+SRP356665,U2OS con mCherry-EWS-FLI1 contro U2OS,U2OS,3 contro 3,28,-0.271808,-0.060722,7.200583,-0.253869,0.152868,-0.051072,-0.03678,True,no
+SRP436672,U2OS con mCherry-EWS-FLI1 contro U2OS con mCherry,U2OS,3 contro 3,29,-0.210898,0.010035,5.633963,-0.096692,0.222472,-0.28168,0.093699,True,no
+SRP521923,"hMSLC linea 1, EWS-FLI1 contro lentivirus di controllo",hMSLC 1,2 contro 2,27,-1.160147,-0.083169,6.272996,,,,,True,
+SRP521923,"hMSLC linea 2, EWS-FLI1 contro lentivirus di controllo",hMSLC 2,2 contro 2,26,0.948706,0.035596,6.274163,,,,,True,
+SRP521923,"hMSLC linea 3, EWS-FLI1 contro lentivirus di controllo",hMSLC 3,2 contro 2,26,1.317546,0.105824,4.311216,,,,,True,
+SRP499800,"293T (ARID1A tolto e rimesso), EWS-FLI1 contro vettore vuoto",293T,2 contro 2,27,0.726964,0.191017,8.056931,0.149339,-0.112617,-0.064733,-0.171214,True,no
+SRP183018,HT1080 con EWSR1-FLI1 contro EGFP,HT1080,4 contro 4,7,,,4.518732,0.0,0.0,-0.069167,0.472667,False,no
+SRP131119,"hMSC-hTERT con HOTAIR, EWS-FLI1 espressa contro non espressa",hMSC-hTERT,3 contro 4,29,0.425478,0.058929,6.442598,-0.013473,0.012671,-0.186299,-0.603982,True,no

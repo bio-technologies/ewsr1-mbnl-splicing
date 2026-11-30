@@ -1,0 +1,15 @@
+id,gene,tipo,linea
+68603,MYCN,perdita,neuroblastoma shMYCN
+151233,MYCN,perdita,neuroblastoma MYCN kd
+142691,MYCN,accensione,prostata NMYC+
+42377,MYC,perdita,RKO siRNA
+149120,MYC,perdita,MYC OFF (tet)
+171992,MYC,perdita,GBM MGG4 shRNA
+39938,MYC,accensione,MYC iperattivato
+40782,MYC,accensione,U2OS 36 h
+94054,MYC,accensione,myc contro vettore vuoto
+102018,MYC,accensione,organoidi cerebrali 45 d
+124393,MYC,accensione,organoidi cerebrali 130 d
+139181,MYC,accensione,epatociti riprogrammati
+144604,MYC,accensione,KMST6
+170913,MYC,accensione,mammella nel topo

@@ -1,0 +1,37 @@
+{
+ "GSM8890391": {
+  "tumore": "SJ030722",
+  "protocollo": "Nuclei",
+  "titolo": "SJDSRCT030722_X1",
+  "n": 704
+ },
+ "GSM8890392": {
+  "tumore": "SJ049192",
+  "protocollo": "Nuclei",
+  "titolo": "SJDSRCT049192_X1",
+  "n": 38
+ },
+ "GSM8890443": {
+  "tumore": "SJ049192",
+  "protocollo": "Nuclei",
+  "titolo": "SJDSRCT049192_X3",
+  "n": 10615,
+  "n_lo": 530,
+  "tenuti": -0.40711539981582084,
+  "MBNL1": 0.3152057535257293,
+  "MBNL2": 0.4847863064488561,
+  "bersagli": 49,
+  "caso_MBNL1": 0.06632648105314917,
+  "z_MBNL1": 1.4194461430191627,
+  "quota_MBNL1": 0.01,
+  "caso_MBNL2": 0.025330723734620298,
+  "z_MBNL2": 2.12336996345773,
+  "quota_MBNL2": 0.0
+ },
+ "GSM8890454": {
+  "tumore": "SJ046151",
+  "protocollo": "Nuclei",
+  "titolo": "SJDSRCT046151_X1",
+  "n": 0
+ }
+}

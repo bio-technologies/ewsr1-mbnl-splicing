@@ -1,0 +1,33 @@
+['id', 'studio', 'MBNL2', 'MBNL1', 'nt', 'nc', 'trattato', 'controllo']
+
+== MYC, accensione: 8 confronti, 8 studi
+    study                     linea  nt  nc  n_ev     T     S  MBNL1  MBNL2                                           trattato
+SRP055411          MYC iperattivato   3   2    28 -0.57 -0.04   0.16   0.25                                 Hyperactivated MYC
+SRP056084                 U2OS 36 h   2   2    22  0.38  0.19  -0.05  -1.07 U2OS, Myc activation (36 hr) / Myc activation (36 
+SRP104749  myc contro vettore vuoto   2   2    23 -2.29 -0.36   0.48  -5.62                                                myc
+SRP112726  organoidi cerebrali 45 d   6   6    17 -1.27 -0.19   0.24   0.60                                             MYC-OE
+SRP132872 organoidi cerebrali 130 d   8   6    17 -0.43 -0.10  -0.21  -0.53                                             MYC-OE
+SRP150620   epatociti riprogrammati   2   2    26  2.29  0.38   0.01  -0.13                                cMYC overexpression
+SRP156330                     KMST6   3   3    23 -1.19 -0.09   0.29   0.32                                AUG-initiated c-Myc
+SRP194282         mammella nel topo   6   6    23  2.42  0.25  -0.88  -0.81 PIK3CA^H1047R + MYC / xenograft tissue_PIK3CA^H104
+   T<0 in 5 su 8 | S mediano -0.06 | z per studio -0.25 (p a una coda verso il basso 0.4012) | MBNL1 mediana +0.08, MBNL2 -0.33
+
+== MYC, perdita: 3 confronti, 3 studi
+    study          linea  nt  nc  n_ev     T     S  MBNL1  MBNL2                                           trattato
+SRP057613      RKO siRNA   4   4    11 -2.31 -0.72   0.04  -0.00                          RKO_Myc siRNA / Myc siRNA
+SRP162245  MYC OFF (tet)   2   2    24 -0.14 -0.06   0.74   2.63                                      TET (MYC OFF)
+SRP198408 GBM MGG4 shRNA   4   4    17 -2.00 -0.34   0.04   0.05 Myc knockdown / GBM MGG4 cells expressing shRNA ta
+   T<0 in 3 su 3 | S mediano -0.34 | z per studio -2.32 (p a una coda verso il basso 0.0102) | MBNL1 mediana +0.04, MBNL2 +0.05
+   non vale / insufficiente
+
+== MYCN, accensione: 1 confronti, 1 studi
+    study          linea  nt  nc  n_ev     T     S  MBNL1  MBNL2 trattato
+SRP154343 prostata NMYC+   5   5    30 -2.81 -0.25   0.04   0.54   NMYC +
+   T<0 in 1 su 1 | S mediano -0.25 | z per studio -2.62 (p a una coda verso il basso 0.0044) | MBNL1 mediana +0.04, MBNL2 +0.54
+
+== MYCN, perdita: 2 confronti, 2 studi
+    study                 linea  nt  nc  n_ev    T    S  MBNL1  MBNL2 trattato
+SRP078495  neuroblastoma shMYCN   5   6    24 0.92 0.09  -0.60  -0.16   shMYCN
+SRP163491 neuroblastoma MYCN kd   2   2    16 0.68 0.03   0.49   0.46  MYCN kd
+   T<0 in 0 su 2 | S mediano +0.06 | z per studio +1.11 (p a una coda verso il basso 0.8658) | MBNL1 mediana -0.06, MBNL2 +0.15
+   non vale / insufficiente

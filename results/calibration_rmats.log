@@ -1,0 +1,50 @@
+campioni per dose: {0: 3, 100: 3, 170: 3, 250: 3, 280: 3, 1000: 3}
+  dose 100: 29 dei 32 esoni del pannello trovati nella tabella rMATS
+  dose 170: 29 dei 32 esoni del pannello trovati nella tabella rMATS
+  dose 250: 29 dei 32 esoni del pannello trovati nella tabella rMATS
+  dose 280: 29 dei 32 esoni del pannello trovati nella tabella rMATS
+  dose 1000: 29 dei 32 esoni del pannello trovati nella tabella rMATS
+
+== pannello misurato dagli autori (rMATS), per campione
+        run        gsm   dose  eventi  pannello_rmats
+SRR22906069 GSM6900476    0.0      29          0.5316
+SRR22906063 GSM6900482    0.0      29          0.5155
+SRR22906057 GSM6900488    0.0      29          0.5918
+SRR22906068 GSM6900477  100.0      29          0.4579
+SRR22906062 GSM6900483  100.0      29          0.5446
+SRR22906056 GSM6900489  100.0      29          0.5101
+SRR22906067 GSM6900478  170.0      29          0.4539
+SRR22906061 GSM6900484  170.0      29          0.4478
+SRR22906055 GSM6900490  170.0      29          0.4221
+SRR22906066 GSM6900479  250.0      29          0.3974
+SRR22906060 GSM6900485  250.0      29          0.3751
+SRR22906054 GSM6900491  250.0      29          0.3657
+SRR22906065 GSM6900480  280.0      29          0.3397
+SRR22906059 GSM6900486  280.0      29          0.3263
+SRR22906053 GSM6900492  280.0      29          0.3116
+SRR22906064 GSM6900481 1000.0      29          0.2796
+SRR22906058 GSM6900487 1000.0      29          0.2630
+SRR22906052 GSM6900493 1000.0      29          0.2881
+
+== media per dose
+        pannello_rmats
+dose                  
+0.0             0.5463
+100.0           0.5042
+170.0           0.4412
+250.0           0.3794
+280.0           0.3259
+1000.0          0.2769
+
+dose - pannello (rMATS): -0.975 (p 0.00000)
+
+== S per dose (stessa definizione del pilota 22b: S = 1 vuol dire "come spegnere MBNL1+2")
+ dose  esoni      S  dPSI_medio_orientato
+  100     29 -0.407                -0.042
+  170     29 -0.770                -0.105
+  250     29 -1.229                -0.167
+  280     29 -1.498                -0.220
+ 1000     29 -1.753                -0.269
+
+== confronto con la nostra misura da Logan (18 campioni)
+  Pearson +0.991 | Spearman +0.979 | scarto mediano 0.036

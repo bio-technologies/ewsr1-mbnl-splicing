@@ -1,0 +1,206 @@
+chiave	studio	esito	righe	esempi
+DRP007539	DRP007539	nessuna manipolazione della fusione nel testo	0	
+DRP011943	DRP011943	nessuna manipolazione della fusione nel testo	0	
+DRP012093	DRP012093	nessuna manipolazione della fusione nel testo	0	
+GSE103420	SRP117034	nessuna manipolazione della fusione nel testo	0	
+GSE118947	SRP158632	da leggere	27	: Hemato-endothelial precursors ; treatment: AF#MLL ; day: Day# ; Single cell RNA-seq ; processed data file: HTSeq || : Hemato-endothelial precursors ; treatment: MLLAF# ; day: Day# ; Single cell RNA-seq ; processed data file: HTSeq || : Hemato-endothelial precursors ; treatment: AF#MLL/MLLAF# ; day: Day# ; Single cell RNA-seq ; processed data file: HTSeq
+GSE123441	SRP172755	da leggere	6	ype: Acute myeloid leukemia ; translocation: MLL-AF# ; lentivirus: shNT ; NT-# || ype: Acute myeloid leukemia ; translocation: MLL-AF# ; lentivirus: shMBNL# ; #-#
+GSE125437	SRP181136	nessuna manipolazione della fusione nel testo	0	
+GSE128342	SRP188498	da leggere	1	e synergistic anti-tumor activity in a human MLL leukemia model induced by CRISPR/Cas#
+GSE128632	SRP188989	nessuna manipolazione della fusione nel testo	0	
+GSE132396	SRP200804	nessuna manipolazione della fusione nel testo	0	
+GSE135023	SRP216685	nessuna manipolazione della fusione nel testo	0	
+GSE135026		nessuna manipolazione della fusione nel testo	0	
+GSE135113	SRP216845	da leggere	4	s retrieved from brain ; cell line: SEM (MLL-AF#) leukaemic cells ; origin site: cells retrieved from brain ; Xenotransplan ||  retrieved from spleen ; cell line: SEM (MLL-AF#) leukaemic cells ; origin site: cells retrieved from spleen ; Xenotranspla
+GSE135115		da leggere	4	s retrieved from brain ; cell line: SEM (MLL-AF#) leukaemic cells ; origin site: cells retrieved from brain ; Xenotransplan ||  retrieved from spleen ; cell line: SEM (MLL-AF#) leukaemic cells ; origin site: cells retrieved from spleen ; Xenotranspla
+GSE139436	SRP227132	nessuna manipolazione della fusione nel testo	0	
+GSE139553		nessuna manipolazione della fusione nel testo	0	
+GSE141839	SRP236876	nessuna manipolazione della fusione nel testo	0	
+GSE148714	SRP256459	nessuna manipolazione della fusione nel testo	0	
+GSE151385	SRP265128	da leggere	7	 SEM or RS#;# cell lines treated with RUNX# siRNA, MLL-AF# siRNA or non-targeting control. N=# / biolog || q in RS#;# cells treated with non-targeting siRNA ; RS#_MLL-AF#_siRNA_feature_counts.txt || RS# nascent RNA-seq MLL-AF# siRNA rep# ; Leukemia cell line (RS#;#) ; sirna
+GSE151390		da leggere	6	q in RS#;# cells treated with non-targeting siRNA ; RS#_MLL-AF#_siRNA_feature_counts.txt || RS# nascent RNA-seq MLL-AF# siRNA rep# ; Leukemia cell line (RS#;#) ; sirna
+GSE151793	SRP265934	da leggere	8	r contributor in the pathogenesis of t(#;#)/MLL-AF#+ infant B-cell acute lymphoblastic leukemia || SEM-K# cells (derived from an infant diagnosed of MLL-AF#+ iB-ALL) were transduced with a Tet-On-Tight || type: pro-B lymphocytes ; mll rearrangement: MLL-AF# ; cell type: doxycycline #ug/ml #h
+GSE162032	SRP293797	da leggere	7	A novel human fetal model of infant ALL reveals a link between MLL-AF#, PAF# and increased H#K#me#/# [RNA-seq] || crisprMLL-AF#_rep# ; human CD#+CD#+ FL cells sorted from || rom the bone marrow of engrafted NSG mouse ; crisprMLL-AF#_featureCounts.txt || uman FL CD#+ cells were electroporated with Cas# protein and MLL guide RNA only to cause a single cut in intr
+GSE162041		da leggere	7	A novel human fetal model of infant ALL reveals a link between MLL-AF#, PAF# and increased H#K#me#/# || crisprMLL-AF#_rep# ; human CD#+CD#+ FL cells sorted from || rom the bone marrow of engrafted NSG mouse ; crisprMLL-AF#_featureCounts.txt || uman FL CD#+ cells were electroporated with Cas# protein and MLL guide RNA only to cause a single cut in intr
+GSE162592	SRP295640	nessuna manipolazione della fusione nel testo	0	
+GSE163227	SRP297999	nessuna manipolazione della fusione nel testo	0	
+GSE163229		nessuna manipolazione della fusione nel testo	0	
+GSE167234	SRP307520	da leggere	1	Foetal-specific contributors to infant MLL-AF#-driven Acute Lymphoblastic Leukaemia
+GSE178660	SRP325057	da leggere	3	L cell lines ; cell line: RS#;# ; genotype: MLL-AF# ; treatment: shCCND# ; RS#_#scr-VS-RS#_#shC#.DEseq#_Method.
+GSE181973	SRP332258	da leggere	5	MACE Sequencing of MLL-AF# KD PDX cells || MLL-AF# KD and control PDX cells were isolated out of t || M# PDX# MLL/AF# KD ; Patient derived xenograft acute leukemia c
+GSE196693		nessuna manipolazione della fusione nel testo	0	
+GSE197387		nessuna manipolazione della fusione nel testo	0	
+GSE200782	SRP370297	nessuna manipolazione della fusione nel testo	0	
+GSE202447	SRP374118	da leggere	1	polyA-RNA-seq for iALL patient sample # ; MLL-AF# infant ALL patient # blasts ; disease state:
+GSE202451		da leggere	1	polyA-RNA-seq for iALL patient sample # ; MLL-AF# infant ALL patient # blasts ; disease state:
+GSE202566	SRP374741	nessuna manipolazione della fusione nel testo	0	
+GSE213172	SRP396744	nessuna manipolazione della fusione nel testo	0	
+GSE213990		nessuna manipolazione della fusione nel testo	0	
+GSE215928		da leggere	1	erization of the HOXA# downstream targets in MLL-r leukemia by non-coding CRISPR screens
+GSE216017		da leggere	2	erization of the HOXA# downstream targets in MLL-r leukemia by non-coding CRISPR screens [RNA-Seq] || ine-Tet-On inducible system to express HOXA#-AID cassette in MLL-r leukemia cell lines (SEM and MOLM#) to re
+GSE217540		nessuna manipolazione della fusione nel testo	0	
+GSE228296	SRP429560	da leggere	20	Transcription profiles of CRISPR-engineered MLL-AF# BCP-ALL, patient samples, human cell lines. || CRISPR_KMT#A-AFF# BCP-ALL, Day#, sample# [RNA-seq] ; CRISPR-en || CRISPR_KMT#A-AFF# BCP-ALL, Day#, sample# [RNA-seq] ; CRISPR-e || CRISPR_KMT#A-MLLT# BCP-ALL, sample# [RNA-seq] ; CRISPR-engine || CRISPR_KMT#A-MLLT# AML, sample# [RNA-seq] ; CRISPR-engineered || CRISPR_KMT#A-MLLT# MPAL, sample# [RNA-seq] ; CRISPR-engineere
+GSE228298		da leggere	20	CRISPR-engineered MLL-AF# BCP-ALL || CRISPR_KMT#A-AFF# BCP-ALL, Day#, sample# [RNA-seq] ; CRISPR-en || CRISPR_KMT#A-AFF# BCP-ALL, Day#, sample# [RNA-seq] ; CRISPR-e || CRISPR_KMT#A-MLLT# BCP-ALL, sample# [RNA-seq] ; CRISPR-engine || CRISPR_KMT#A-MLLT# AML, sample# [RNA-seq] ; CRISPR-engineered || CRISPR_KMT#A-MLLT# MPAL, sample# [RNA-seq] ; CRISPR-engineere
+GSE230791	SRP434895	nessuna manipolazione della fusione nel testo	0	
+GSE236663	SRP447822	nessuna manipolazione della fusione nel testo	0	
+GSE236664		nessuna manipolazione della fusione nel testo	0	
+GSE242401	SRP458944	nessuna manipolazione della fusione nel testo	0	
+GSE243276		da leggere	3	leukemia ; cell line: SEM B-ALL ; cell type: KMT#Ar ; genotype: ERG KO ; SEM_counts.tpm.xlsx
+GSE245926	SRP467593	nessuna manipolazione della fusione nel testo	0	
+GSE245927		nessuna manipolazione della fusione nel testo	0	
+GSE260456		nessuna manipolazione della fusione nel testo	0	
+GSE268574	SRP510578	da leggere	1	SEM-K# cells (derived from an infant diagnosed of MLL-AF#+ iB-ALL) were treated with MI-# and Chidam
+GSE274887	SRP526571	nessuna manipolazione della fusione nel testo	0	
+GSE278786		da leggere	2	ATIVE STEM CELL LIKE POPULATION OF BLASTS IN KMT#A REARRANGED INFANT ALL || CRISPR-KMT#A::AF# leukaemias were generated as previously desc
+GSE282470	SRP546647	nessuna manipolazione della fusione nel testo	0	
+GSE283119	SRP548330	nessuna manipolazione della fusione nel testo	0	
+GSE292091	SRP570768	nessuna manipolazione della fusione nel testo	0	
+GSE295316	SRP580497	da leggere	2	ATIVE STEM CELL LIKE POPULATION OF BLASTS IN KMT#A REARRANGED INFANT ALL || RNA-seq of fetal derived MLL-AF# iALL model
+GSE295647	SRP581364	nessuna manipolazione della fusione nel testo	0	
+GSE295919	SRP582149	da leggere	2	uman fetal B-lymphopoiesis and initiation of KMT#A::AFF# infant leukemia [RNA-seq] || d LMPP, (#) FL CD#+ control (EV) and LIN#B KD, (#) Xenografts(CRISPR-KMT#A::AFF# ALL), (#) SEM cells control (EV) and L
+GSE296160	SRP582706	nessuna manipolazione della fusione nel testo	0	
+GSE296242		nessuna manipolazione della fusione nel testo	0	
+GSE296245		da leggere	2	ative stem cell-like population of blasts in KMT#A-rearranged infant ALL [scRNA-seq] || RNA-seq of fetal derived MLL-AF# iALL model (patient samples).
+GSE297639	SRP586541	da leggere	8	#-# ; cell type: AML cells ; genotype: FLT#-ITD, MLL-AF# ; treatment: DMSO ; Library name: MV#-#_DMS || #-# ; cell type: AML cells ; genotype: FLT#-ITD, MLL-AF# ; treatment: TCP ; Library name: MV#-#_TCP_ || #-# ; cell type: AML cells ; genotype: FLT#-ITD, MLL-AF# ; treatment: Palbociclib ; Library name: MV# || #-# ; cell type: AML cells ; genotype: FLT#-ITD, MLL-AF# ; treatment: Palbociclib + TCP ; Library nam
+GSE300847	SRP594617	nessuna manipolazione della fusione nel testo	0	
+GSE300905	SRP594864	nessuna manipolazione della fusione nel testo	0	
+GSE303605		nessuna manipolazione della fusione nel testo	0	
+GSE304109	SRP604670	da leggere	4	RNA-seq profiling of SEM B-ALL cells silenced for KMT#A::AFF# fusion circular RNA. || SEM knocked-down (KD) for AK_#_# fusion-circRNA, replicate # ; SEM (ACC #) ; cell 
+GSE307188		nessuna manipolazione della fusione nel testo	0	
+GSE309882		nessuna manipolazione della fusione nel testo	0	
+GSE311674	SRP649291	da leggere	13	Characterizing the Impact of MLL Fusion Variants and Fusion Partners on Leukemia Plasticity Using a Huma || MLL-AF# (t(#;#)) or MLL-AF# (t(#;#)) fusions with MLL breakpoints in intron # or # into cord blood CD#+ cells. MLL-rea || ogenitor cells ; genotype: t(#;#)(q#;q#), MLL intron # ; Library name: s# || ogenitor cells ; genotype: t(#;#)(p#;q#), MLL intron # ; Library name: s#
+GSE311933		da leggere	1	Characterizing the Impact of MLL Fusion Variants and Fusion Partners on Leukemia Plasticity Using a Huma
+GSE312307		nessuna manipolazione della fusione nel testo	0	
+GSE312345		nessuna manipolazione della fusione nel testo	0	
+GSE315341	SRP659041	nessuna manipolazione della fusione nel testo	0	
+GSE338690	SRP739431	nessuna manipolazione della fusione nel testo	0	
+GSE71777	SRP062099	nessuna manipolazione della fusione nel testo	0	
+GSE76978	SRP068584	nessuna manipolazione della fusione nel testo	0	
+GSE79284	SRP071942	da leggere	4	ell type: Acute myeloid leukemia ; genotype: MLL-AF#/NrasG#D ; shRNA: shRen ; Samples#-#_RN#_shBrd#.#_#_#.txt || ell type: Acute myeloid leukemia ; genotype: MLL-AF#/NrasG#D ; shRNA: shBrd#.# ; Samples#-#_RN#_shBrd#.#_#_#
+GSE79391		da leggere	4	ell type: Acute myeloid leukemia ; genotype: MLL-AF#/NrasG#D ; shRNA: shRen ; Samples#-#_RN#_shBrd#.#_#_#.txt || ell type: Acute myeloid leukemia ; genotype: MLL-AF#/NrasG#D ; shRNA: shBrd#.# ; Samples#-#_RN#_shBrd#.#_#_#
+GSE79899	SRP072835	nessuna manipolazione della fusione nel testo	0	
+GSE82117	SRP075966	da leggere	9	mv#_dTAG#_#h_r# ; MLL-AF# rearranged acute myeloid leukemia ; cell lin
+GSE82118		da leggere	9	mv#_dTAG#_#h_r# ; MLL-AF# rearranged acute myeloid leukemia ; cell lin
+GSE83671	SRP077016	da leggere	1	MLL-AF# Spreading Identifies Binding Sites that Are Distinct from Super-Enhancers and
+GSE85988	SRP082679	da leggere	1	 at the BCL# promoter and enhancer following siRNA-mediated knockdown of MLL-AF#
+GSE89485	SRP092535	da leggere	7	Therapeutic targeting MLL degradation pathways in MLL-rearranged leukemia || fecting MLL stability. Control cells such as MLL WT and knockout MEF were used to test MLL antibody specif || SEM-shAFF#-#-DAY# ; SEM(MLL-AFF#) ; cell line: B cell precursor leukemia ; ch || SEM-shGFP-#-DAY# ; SEM(MLL-AFF#) ; cell line: B cell precursor leukemia ; ch || SEM-shUBE#O-#-REP#-DAY# ; SEM(MLL-AFF#) ; cell line: B cell precursor leukemia ; ch
+SRP278225	SRP278225	nessuna manipolazione della fusione nel testo	0	
+SRP329929	SRP329929	da leggere	8	"ibrary index=TTACCTCC), replicate # (library index=TTACCTCC), protein"": Sample MLL-r_B-ALL_CITE    SRP#  phs#     ||    SRX#   ""MLL-r B-ALL infant leukemia (inDrop), replicate #(library index: TCGCATAA); repl"
+SRP537354	SRP537354	da leggere	12	shi-# sustains glucocorticoids resistance of infant KMT#A-rearranged Acute Lymphoblastic Leukemia via 
+SRP548109	SRP548109	nessuna manipolazione della fusione nel testo	0	
+SRP613851	SRP613851	nessuna manipolazione della fusione nel testo	0	
+GSE100573		nessuna manipolazione della fusione nel testo	0	
+GSE103528	SRP117046	nessuna manipolazione della fusione nel testo	0	
+GSE105161	SRP120496	nessuna manipolazione della fusione nel testo	0	
+GSE106579	SRP124264	nessuna manipolazione della fusione nel testo	0	
+GSE116187	SRP151196	nessuna manipolazione della fusione nel testo	0	
+GSE118565	SRP157970	nessuna manipolazione della fusione nel testo	0	
+GSE119947	SRP161721	nessuna manipolazione della fusione nel testo	0	
+GSE122435	SRP168407	nessuna manipolazione della fusione nel testo	0	
+GSE125403	SRP181053	nessuna manipolazione della fusione nel testo	0	
+GSE134369	SRP214853	nessuna manipolazione della fusione nel testo	0	
+GSE135378	SRP217480	nessuna manipolazione della fusione nel testo	0	
+GSE135420	SRP217519	nessuna manipolazione della fusione nel testo	0	
+GSE138177	SRP223731	nessuna manipolazione della fusione nel testo	0	
+GSE141366	SRP234549	nessuna manipolazione della fusione nel testo	0	
+GSE141911	SRP237335	nessuna manipolazione della fusione nel testo	0	
+GSE147123	SRP253167	nessuna manipolazione della fusione nel testo	0	
+GSE149158	SRP257951	nessuna manipolazione della fusione nel testo	0	
+GSE150372	SRP261273	nessuna manipolazione della fusione nel testo	0	
+GSE150554	SRP261594	nessuna manipolazione della fusione nel testo	0	
+GSE150555		nessuna manipolazione della fusione nel testo	0	
+GSE150823	SRP262290	nessuna manipolazione della fusione nel testo	0	
+GSE151576	SRP265509	nessuna manipolazione della fusione nel testo	0	
+GSE151578		nessuna manipolazione della fusione nel testo	0	
+GSE152816	SRP267965	nessuna manipolazione della fusione nel testo	0	
+GSE157249	SRP279571	nessuna manipolazione della fusione nel testo	0	
+GSE157632	SRP281200	nessuna manipolazione della fusione nel testo	0	
+GSE157636		nessuna manipolazione della fusione nel testo	0	
+GSE162441	SRP295391	da leggere	1	MLL-fusion-mediated activation of FLT#-ITD lesions promotes leukemogenesis
+GSE163275	SRP299121	nessuna manipolazione della fusione nel testo	0	
+GSE163932		da leggere	15	MLL-AF#/iFLT#-ITD ON Replicate # ; MLL-AF#/iFLT#-ITD Cell Line || MLL-AF#/iFLT#-ITD OFF # hrs Replicate # ; MLL-AF#/iFLT#-ITD C || MLL-AF#/iFLT#-ITD In Vivo ON Replicate # ; MLL-AF#/iFLT#-ITD C || MLL-AF#/iFLT#-ITD OFF In Vivo # hrs Replicate # ; MLL-AF#/iFL
+GSE166621	SRP305867	nessuna manipolazione della fusione nel testo	0	
+GSE167688	SRP308393	nessuna manipolazione della fusione nel testo	0	
+GSE168462	SRP309739	nessuna manipolazione della fusione nel testo	0	
+GSE168648	SRP310136	da leggere	3	e: PDX cells from AML patient with CALM-AF# fusion ; treatment: dTAG-# IRF#BP# degrader for #h ; disease state: Acute Myeloid Leuk
+GSE168649		da leggere	3	e: PDX cells from AML patient with CALM-AF# fusion ; treatment: dTAG-# IRF#BP# degrader for #h ; disease state: Acute Myeloid Leuk
+GSE174498	SRP319983	nessuna manipolazione della fusione nel testo	0	
+GSE174528		nessuna manipolazione della fusione nel testo	0	
+GSE175547	SRP321449	nessuna manipolazione della fusione nel testo	0	
+GSE175548		nessuna manipolazione della fusione nel testo	0	
+GSE179617	SRP327301	nessuna manipolazione della fusione nel testo	0	
+GSE180447	SRP329093	nessuna manipolazione della fusione nel testo	0	
+GSE185091	SRP339497	nessuna manipolazione della fusione nel testo	0	
+GSE186088	SRP342047	nessuna manipolazione della fusione nel testo	0	
+GSE186131	SRP342114	nessuna manipolazione della fusione nel testo	0	
+GSE186132		nessuna manipolazione della fusione nel testo	0	
+GSE186942		nessuna manipolazione della fusione nel testo	0	
+GSE189893	SRP348673	nessuna manipolazione della fusione nel testo	0	
+GSE189894		nessuna manipolazione della fusione nel testo	0	
+GSE196258	SRP358681	nessuna manipolazione della fusione nel testo	0	
+GSE201137	SRP371321	nessuna manipolazione della fusione nel testo	0	
+GSE205218		nessuna manipolazione della fusione nel testo	0	
+GSE205311		nessuna manipolazione della fusione nel testo	0	
+GSE206494		nessuna manipolazione della fusione nel testo	0	
+GSE206931	SRP383559	nessuna manipolazione della fusione nel testo	0	
+GSE209783	SRP388190	nessuna manipolazione della fusione nel testo	0	
+GSE211052	SRP391097	nessuna manipolazione della fusione nel testo	0	
+GSE212185		nessuna manipolazione della fusione nel testo	0	
+GSE213038	SRP396456	nessuna manipolazione della fusione nel testo	0	
+GSE215348		nessuna manipolazione della fusione nel testo	0	
+GSE218491		nessuna manipolazione della fusione nel testo	0	
+GSE220126	SRP411417	nessuna manipolazione della fusione nel testo	0	
+GSE220133		nessuna manipolazione della fusione nel testo	0	
+GSE220134		nessuna manipolazione della fusione nel testo	0	
+GSE220979	SRP413063	nessuna manipolazione della fusione nel testo	0	
+GSE230319		nessuna manipolazione della fusione nel testo	0	
+GSE233722	SRP440183	nessuna manipolazione della fusione nel testo	0	
+GSE233723	SRP440180	nessuna manipolazione della fusione nel testo	0	
+GSE233730		nessuna manipolazione della fusione nel testo	0	
+GSE234637		nessuna manipolazione della fusione nel testo	0	
+GSE234806		nessuna manipolazione della fusione nel testo	0	
+GSE239684		da leggere	1	erization of the HOXA# downstream targets in MLL-r leukemia by non-coding CRISPR screens [RNA-Seq sgCDK#]
+GSE240527		nessuna manipolazione della fusione nel testo	0	
+GSE241578	SRP456806	nessuna manipolazione della fusione nel testo	0	
+GSE241581		nessuna manipolazione della fusione nel testo	0	
+GSE241585		nessuna manipolazione della fusione nel testo	0	
+GSE241649		nessuna manipolazione della fusione nel testo	0	
+GSE242850		nessuna manipolazione della fusione nel testo	0	
+GSE243299		da leggere	3	leukemia ; cell line: SEM B-ALL ; cell type: KMT#Ar ; genotype: ERG KO ; SEM_counts.tpm.xlsx
+GSE249078	SRP475185	da leggere	1	f RNA-seq data for PRC#.# complex components knockout in MLL-r AML cells treated with DMSO or VTP#.
+GSE263684		nessuna manipolazione della fusione nel testo	0	
+GSE263984	SRP501939	nessuna manipolazione della fusione nel testo	0	
+GSE266913		nessuna manipolazione della fusione nel testo	0	
+GSE267389		nessuna manipolazione della fusione nel testo	0	
+GSE268874	SRP511255	nessuna manipolazione della fusione nel testo	0	
+GSE278582	SRP536127	nessuna manipolazione della fusione nel testo	0	
+GSE290119		nessuna manipolazione della fusione nel testo	0	
+GSE294040	SRP577215	nessuna manipolazione della fusione nel testo	0	
+GSE299103	SRP590183	nessuna manipolazione della fusione nel testo	0	
+GSE300552	SRP593988	nessuna manipolazione della fusione nel testo	0	
+GSE304680		nessuna manipolazione della fusione nel testo	0	
+GSE304789		nessuna manipolazione della fusione nel testo	0	
+GSE305435	SRP608862	nessuna manipolazione della fusione nel testo	0	
+GSE305437	SRP608851	nessuna manipolazione della fusione nel testo	0	
+GSE306536	SRP612752	nessuna manipolazione della fusione nel testo	0	
+GSE306831	SRP614665	nessuna manipolazione della fusione nel testo	0	
+GSE307476	SRP618391	nessuna manipolazione della fusione nel testo	0	
+GSE315428	SRP659341	nessuna manipolazione della fusione nel testo	0	
+GSE326946		nessuna manipolazione della fusione nel testo	0	
+GSE333251	SRP703697	nessuna manipolazione della fusione nel testo	0	
+GSE63782	SRP050440	nessuna manipolazione della fusione nel testo	0	
+GSE71541	SRP061830	nessuna manipolazione della fusione nel testo	0	
+GSE71543	SRP061831	nessuna manipolazione della fusione nel testo	0	
+GSE71544		nessuna manipolazione della fusione nel testo	0	
+GSE75215	SRP066444	nessuna manipolazione della fusione nel testo	0	
+GSE76931	SRP068523	nessuna manipolazione della fusione nel testo	0	
+GSE80774	SRP074134	nessuna manipolazione della fusione nel testo	0	
+GSE81147	SRP074418	nessuna manipolazione della fusione nel testo	0	
+GSE81148	SRP074420	nessuna manipolazione della fusione nel testo	0	
+SRP331956	SRP331956	nessuna manipolazione della fusione nel testo	0	
+SRP382664	SRP382664	nessuna manipolazione della fusione nel testo	0	
+SRP626128	SRP626128	nessuna manipolazione della fusione nel testo	0	
+SRP629631	SRP629631	nessuna manipolazione della fusione nel testo	0	
+SRP636318	SRP636318	nessuna manipolazione della fusione nel testo	0	
+SRP688643	SRP688643	nessuna manipolazione della fusione nel testo	0	
+SRP760042	SRP760042	nessuna manipolazione della fusione nel testo	0	

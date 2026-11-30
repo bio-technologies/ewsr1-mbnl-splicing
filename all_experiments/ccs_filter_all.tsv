@@ -1,0 +1,10 @@
+chiave	studio	esito	righe	esempi
+GSE168561	SRP309975	nessuna manipolazione della fusione nel testo	0	
+GSE168815	SRP310423	da leggere	21	ne ; treatment #: GFP induced ; treatment #: Dox (EWS/ATF#) OFF || ne ; treatment #: GFP induced ; treatment #: Dox (EWS/ATF#) ON || e ; treatment #: OSKM induced ; treatment #: Dox (EWS/ATF#) OFF || e ; treatment #: OSKM induced ; treatment #: Dox (EWS/ATF#) ON ||  ; treatment #: MYOD# induced ; treatment #: Dox (EWS/ATF#) OFF ||  ; treatment #: MYOD# induced ; treatment #: Dox (EWS/ATF#) ON
+GSE180196	SRP328539	da leggere	6	es perturbed systems; cells transfected with siRNA directed against EWSR#-ATF#, or cells infected with an EWSR#-ATF# overex || wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: DTC# (CVCL_#J#) || wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript. Technical replicate. ; cell line || heel CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: SU-CCS-# (RRID:CVCL_
+GSE180198		da leggere	5	wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: DTC# (CVCL_#J#) || wall CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript. Technical replicate. ; cell line || heel CCS tumor ; treatment: Transfected with siRNA targeting EWSR#-ATF# fusion transcript ; cell line: SU-CCS-# (RRID:CVCL_
+GSE248750	SRP474482	nessuna manipolazione della fusione nel testo	0	
+GSE248751	SRP474484	nessuna manipolazione della fusione nel testo	0	
+GSE248753		nessuna manipolazione della fusione nel testo	0	
+GSE267611	SRP507986	da leggere	4	C-# ; cell type: Ewing sarcoma ; genotype: knockdown/rescue with EWSR#::ERG (#) construct ; treatment: iERG# 
+GSE275159		nessuna manipolazione della fusione nel testo	0	

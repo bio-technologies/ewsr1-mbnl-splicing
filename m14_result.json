@@ -1,0 +1,128 @@
+{
+ "tabella": [
+  {
+   "studio": "SRP237514",
+   "confronto": "IMR90 senescenti, KO",
+   "eventi": 1,
+   "T": NaN,
+   "S": NaN,
+   "p_neg": NaN,
+   "p_pos": NaN,
+   "n_perdita": 3,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP343807",
+   "confronto": "HCT116, shRNA",
+   "eventi": 30,
+   "T": 0.8970634527632073,
+   "S": 0.07963113006375032,
+   "p_neg": 0.8114639351262305,
+   "p_pos": 0.1885360648737695,
+   "n_perdita": 4,
+   "n_ctrl": 4
+  },
+  {
+   "studio": "SRP388770",
+   "confronto": "HT29, shRNA",
+   "eventi": 26,
+   "T": -1.4105152366298521,
+   "S": -0.13940767156024372,
+   "p_neg": 0.08535492407419071,
+   "p_pos": 0.9146450759258093,
+   "n_perdita": 4,
+   "n_ctrl": 4
+  },
+  {
+   "studio": "SRP485932",
+   "confronto": "EC109, siRNA",
+   "eventi": 30,
+   "T": 1.4947339318973274,
+   "S": 0.3015075387574641,
+   "p_neg": 0.9271065685115532,
+   "p_pos": 0.07289343148844689,
+   "n_perdita": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP464532",
+   "confronto": "SK-N-BE2, shRNA",
+   "eventi": 27,
+   "T": -2.2581327923986048,
+   "S": -0.1864629261183563,
+   "p_neg": 0.016279078467087437,
+   "p_pos": 0.9837209215329126,
+   "n_perdita": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP447051",
+   "confronto": "cellule beta da H1, shRNA inducibile",
+   "eventi": 15,
+   "T": 0.9191052839097668,
+   "S": 1.1203241422248196,
+   "p_neg": 0.813197394726419,
+   "p_pos": 0.18680260527358095,
+   "n_perdita": 3,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP466161",
+   "confronto": "MCF7, shRNA (input)",
+   "eventi": 29,
+   "T": 0.7610902428423222,
+   "S": 0.1783561752647005,
+   "p_neg": 0.7735171323583218,
+   "p_pos": 0.22648286764167827,
+   "n_perdita": 2,
+   "n_ctrl": 2
+  },
+  {
+   "studio": "SRP477849",
+   "confronto": "adipociti bianchi umani, KD/KO (input)",
+   "eventi": 27,
+   "T": -0.8025264316193471,
+   "S": -0.06905198022282005,
+   "p_neg": 0.21476180623597754,
+   "p_pos": 0.7852381937640225,
+   "n_perdita": 7,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP477849",
+   "confronto": "adipociti bruni umani, KO (input)",
+   "eventi": 26,
+   "T": -0.053386671726660465,
+   "S": -0.012268225534096292,
+   "p_neg": 0.47892407611581017,
+   "p_pos": 0.5210759238841898,
+   "n_perdita": 2,
+   "n_ctrl": 3
+  },
+  {
+   "studio": "SRP356881",
+   "confronto": "MCF-7, siRNA",
+   "eventi": 28,
+   "T": 0.3927416754951493,
+   "S": 0.09635083066583179,
+   "p_neg": 0.6512030498942987,
+   "p_pos": 0.34879695010570133,
+   "n_perdita": 6,
+   "n_ctrl": 6
+  },
+  {
+   "studio": "SRP442026",
+   "confronto": "MDA-MB-231, siRNA",
+   "eventi": 28,
+   "T": 0.6910885026963527,
+   "S": -0.031077895528016486,
+   "p_neg": 0.7522953332296113,
+   "p_pos": 0.24770466677038872,
+   "n_perdita": 4,
+   "n_ctrl": 3
+  }
+ ],
+ "z_combinato": 0.220765859746885,
+ "confermata": true,
+ "solida": false
+}

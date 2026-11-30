@@ -1,0 +1,92 @@
+
+=== FLI1.10.tsv | geni 17658 | esperimenti 105 | tipi di cellula 29
+   linee scelte: {'A-673': np.int64(48), 'SK-N-MC': np.int64(6), 'TC-71': np.int64(4), 'POE': np.int64(2), 'CHLA-10': np.int64(1), 'EW-1': np.int64(1), 'EW-22': np.int64(1), 'EW-24': np.int64(1), 'EW-7': np.int64(1), 'MHH-ES-1': np.int64(1), 'RD-ES': np.int64(1), 'SK-ES-1': np.int64(1), 'TC-32': np.int64(1)}
+   regola: nel 10% piu alto in almeno 3 linee su 13 | geni che passano: 2203 su 17658 (12.5%)
+   MBNL1    | linee con picco 6 su 13 | nel 10% alto in 4 | PASSA
+           per linea (punteggio medio; percentile): A-673 146 (87); CHLA-10 0 (47); EW-1 109 (93); EW-22 0 (46); EW-24 368 (82); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 0 (42); SK-ES-1 492 (96); SK-N-MC 642 (97); TC-32 0 (49); TC-71 156 (94)
+   MBNL2    | linee con picco 5 su 13 | nel 10% alto in 2 | non passa
+           per linea (punteggio medio; percentile): A-673 83 (78); CHLA-10 135 (95); EW-1 0 (46); EW-22 0 (46); EW-24 785 (92); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 0 (42); SK-ES-1 189 (89); SK-N-MC 142 (78); TC-32 0 (49); TC-71 0 (37)
+   MBNL3    | linee con picco 11 su 13 | nel 10% alto in 9 | PASSA
+           per linea (punteggio medio; percentile): A-673 92 (80); CHLA-10 127 (95); EW-1 166 (95); EW-22 347 (97); EW-24 1939 (98); EW-7 116 (95); MHH-ES-1 156 (97); POE 0 (49); RD-ES 267 (93); SK-ES-1 848 (98); SK-N-MC 203 (85); TC-32 0 (49); TC-71 234 (96)
+   NR0B1   controllo | linee con picco 12 su 13 | nel 10% alto in 11 | PASSA
+           per linea (punteggio medio; percentile): A-673 671 (99); CHLA-10 895 (100); EW-1 392 (98); EW-22 1652 (100); EW-24 2037 (99); EW-7 612 (99); MHH-ES-1 0 (48); POE 160 (99); RD-ES 145 (87); SK-ES-1 1164 (99); SK-N-MC 637 (97); TC-32 260 (100); TC-71 970 (99)
+   NKX2-2  controllo | linee con picco 3 su 13 | nel 10% alto in 1 | non passa
+           per linea (punteggio medio; percentile): A-673 68 (75); CHLA-10 0 (47); EW-1 0 (46); EW-22 0 (46); EW-24 0 (28); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 252 (93); SK-ES-1 0 (41); SK-N-MC 69 (67); TC-32 0 (49); TC-71 0 (37)
+   CCND1   controllo | linee con picco 3 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 23 (55); CHLA-10 0 (47); EW-1 0 (46); EW-22 0 (46); EW-24 267 (76); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 0 (42); SK-ES-1 0 (41); SK-N-MC 18 (51); TC-32 0 (49); TC-71 0 (37)
+   MYBL2    | linee con picco 2 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 64 (74); CHLA-10 0 (47); EW-1 0 (46); EW-22 0 (46); EW-24 0 (28); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 0 (42); SK-ES-1 0 (41); SK-N-MC 0 (25); TC-32 0 (49); TC-71 40 (80)
+   PRKCB    | linee con picco 5 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 25 (57); CHLA-10 0 (47); EW-1 0 (46); EW-22 0 (46); EW-24 226 (73); EW-7 0 (47); MHH-ES-1 0 (48); POE 0 (49); RD-ES 0 (42); SK-ES-1 183 (89); SK-N-MC 178 (83); TC-32 0 (49); TC-71 46 (83)
+   MBNL1   esperimenti con picco: 25 su 69
+   MBNL2   esperimenti con picco: 20 su 69
+   MBNL3   esperimenti con picco: 34 su 69
+   NR0B1   esperimenti con picco: 53 su 69
+   NKX2-2  esperimenti con picco: 17 su 69
+   CCND1   esperimenti con picco: 9 su 69
+   MYBL2   esperimenti con picco: 13 su 69
+   PRKCB   esperimenti con picco: 11 su 69
+
+=== FLI1.5.tsv | geni 16601 | esperimenti 105 | tipi di cellula 29
+   linee scelte: {'A-673': np.int64(48), 'SK-N-MC': np.int64(6), 'TC-71': np.int64(4), 'POE': np.int64(2), 'CHLA-10': np.int64(1), 'EW-1': np.int64(1), 'EW-22': np.int64(1), 'EW-24': np.int64(1), 'EW-7': np.int64(1), 'MHH-ES-1': np.int64(1), 'RD-ES': np.int64(1), 'SK-ES-1': np.int64(1), 'TC-32': np.int64(1)}
+   regola: nel 10% piu alto in almeno 3 linee su 13 | geni che passano: 1836 su 16601 (11.1%)
+   MBNL1    | linee con picco 6 su 13 | nel 10% alto in 3 | PASSA
+           per linea (punteggio medio; percentile): A-673 68 (80); CHLA-10 0 (48); EW-1 109 (95); EW-22 0 (47); EW-24 368 (88); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 492 (98); SK-N-MC 388 (96); TC-32 0 (50); TC-71 49 (88)
+   MBNL2    | linee con picco 4 su 13 | nel 10% alto in 2 | non passa
+           per linea (punteggio medio; percentile): A-673 83 (84); CHLA-10 135 (97); EW-1 0 (47); EW-22 0 (47); EW-24 785 (95); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 0 (43); SK-N-MC 92 (78); TC-32 0 (50); TC-71 0 (40)
+   MBNL3    | linee con picco 2 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 4 (41); CHLA-10 0 (48); EW-1 0 (47); EW-22 0 (47); EW-24 197 (78); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 0 (43); SK-N-MC 0 (29); TC-32 0 (50); TC-71 0 (40)
+   NR0B1   controllo | linee con picco 12 su 13 | nel 10% alto in 12 | PASSA
+           per linea (punteggio medio; percentile): A-673 671 (99); CHLA-10 895 (100); EW-1 392 (99); EW-22 1652 (100); EW-24 2037 (99); EW-7 612 (100); MHH-ES-1 0 (49); POE 160 (100); RD-ES 145 (91); SK-ES-1 1164 (99); SK-N-MC 637 (98); TC-32 260 (100); TC-71 970 (100)
+   NKX2-2  controllo | linee con picco 1 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 11 (52); CHLA-10 0 (48); EW-1 0 (47); EW-22 0 (47); EW-24 0 (33); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 0 (43); SK-N-MC 0 (29); TC-32 0 (50); TC-71 0 (40)
+   CCND1   controllo | linee con picco 2 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 20 (61); CHLA-10 0 (48); EW-1 0 (47); EW-22 0 (47); EW-24 0 (33); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 0 (43); SK-N-MC 18 (60); TC-32 0 (50); TC-71 0 (40)
+   MYBL2    | linee con picco 2 su 13 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 64 (79); CHLA-10 0 (48); EW-1 0 (47); EW-22 0 (47); EW-24 0 (33); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 0 (43); SK-N-MC 0 (29); TC-32 0 (50); TC-71 40 (85)
+   PRKCB    | linee con picco 5 su 13 | nel 10% alto in 1 | non passa
+           per linea (punteggio medio; percentile): A-673 14 (56); CHLA-10 0 (48); EW-1 0 (47); EW-22 0 (47); EW-24 226 (80); EW-7 0 (48); MHH-ES-1 0 (49); POE 0 (50); RD-ES 0 (44); SK-ES-1 183 (92); SK-N-MC 178 (87); TC-32 0 (50); TC-71 36 (84)
+   MBNL1   esperimenti con picco: 18 su 69
+   MBNL2   esperimenti con picco: 18 su 69
+   MBNL3   esperimenti con picco: 2 su 69
+   NR0B1   esperimenti con picco: 53 su 69
+   NKX2-2  esperimenti con picco: 4 su 69
+   CCND1   esperimenti con picco: 7 su 69
+   MYBL2   esperimenti con picco: 13 su 69
+   PRKCB   esperimenti con picco: 10 su 69
+
+=== WT1.10.tsv | geni 8568 | esperimenti 10 | tipi di cellula 2
+   linee scelte: {'JN-DSRCT-1': np.int64(8)}
+   regola: nel 10% piu alto in almeno 1 linee su 1 | geni che passano: 857 su 8568 (10.0%)
+   MBNL1    | linee con picco 1 su 1 | nel 10% alto in 1 | PASSA
+           per linea (punteggio medio; percentile): JN-DSRCT-1 251 (97)
+   MBNL2    | linee con picco 1 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): JN-DSRCT-1 99 (88)
+   IGF2     | linee con picco 1 su 1 | nel 10% alto in 1 | PASSA
+           per linea (punteggio medio; percentile): JN-DSRCT-1 227 (96)
+   WT1     non presente (nessun picco in nessun esperimento)
+   CCND1    | linee con picco 1 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): JN-DSRCT-1 50 (76)
+   MBNL1   esperimenti con picco: 6 su 8
+   MBNL2   esperimenti con picco: 4 su 8
+   IGF2    esperimenti con picco: 5 su 8
+   CCND1   esperimenti con picco: 2 su 8
+
+=== MYBL2.10.tsv | geni 13130 | esperimenti 17 | tipi di cellula 8
+   linee scelte: {'A-673': np.int64(1)}
+   regola: nel 10% piu alto in almeno 1 linee su 1 | geni che passano: 1313 su 13130 (10.0%)
+   MBNL1    | linee con picco 1 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 187 (63)
+   MBNL2    | linee con picco 0 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 0 (17)
+   CCNB1   controllo | linee con picco 1 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 279 (80)
+   PLK1    controllo | linee con picco 1 su 1 | nel 10% alto in 1 | PASSA
+           per linea (punteggio medio; percentile): A-673 740 (97)
+   AURKA    | linee con picco 1 su 1 | nel 10% alto in 0 | non passa
+           per linea (punteggio medio; percentile): A-673 335 (86)
+   MBNL1   esperimenti con picco: 1 su 1
+   MBNL2   esperimenti con picco: 0 su 1
+   CCNB1   esperimenti con picco: 1 su 1
+   PLK1    esperimenti con picco: 1 su 1
+   AURKA   esperimenti con picco: 1 su 1

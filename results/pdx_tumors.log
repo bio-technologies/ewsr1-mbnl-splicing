@@ -1,0 +1,37 @@
+file letti 484 su 484 | pazienti 37 | letture per paziente (mediana) 218 milioni
+esoni con copertura >= 10 in almeno il 90% dei pazienti: 26 (ne servono 10; il 17/11 erano 5)
+pazienti con punteggio ed espressione: 37 {'RMS': 25, 'EWS': 7, 'OST': 5} | geni espressi 15186
+punteggio mediano per tipo: {np.str_('EWS'): 0.539, np.str_('OST'): 0.455, np.str_('RMS'): 0.612}
+
+VALIDITA': punteggio contro MBNL1 -0.884, MBNL2 -0.212 (attesa <= -0,2 per una delle due) -> PASSA
+CRITERIO: Ewing (7) piu' alto degli altri sarcomi (30): AUROC 0.243 (attesa >= 0,75), p a una coda 0.9838 -> NON PASSA
+   EWS contro RMS: AUROC 0.12, p a due code 0.0014
+   EWS contro OST: AUROC 0.86, p a due code 0.0480
+   RMS contro OST: AUROC 1.00, p a due code 0.0000
+
+== (a) MBNL1 fra tutti i geni (replica se nel 2% piu' estremo a tipo di tumore fermo)
+semplice (37): MBNL1 -0.884, posizione 1 su 15186 (0.01%) | MBNL2 -0.212, posizione 5097 su 15186 (33.56%) |
+     i 10 piu' negativi: MBNL1 -0.88, NFKBIA -0.87, SLC33A1 -0.87, HERC6 -0.85, APOL2 -0.84, CHIC1 -0.84, ADAM15 -0.84, SLC35D1 -0.84, ME1 -0.84, CASP8 -0.83
+tipo di tumore fermo (37): MBNL1 -0.810, posizione 1 su 15186 (0.01%) | MBNL2 -0.401, posizione 1254 su 15186 (8.26%) |
+     i 10 piu' negativi: MBNL1 -0.81, FAM160B1 -0.77, PCYT1A -0.77, FNDC3B -0.77, SLC33A1 -0.75, NFKBIA -0.74, DAB2 -0.73, SEC31A -0.73, OPHN1 -0.73, TRAF3IP2 -0.73
+solo rabdomiosarcomi (25): MBNL1 -0.862, posizione 1 su 15186 (0.01%) | MBNL2 -0.458, posizione 1512 su 15186 (9.96%) |
+     i 10 piu' negativi: MBNL1 -0.86, ELF4 -0.86, TK2 -0.85, FAM160B1 -0.84, MPPE1 -0.83, CYTH1 -0.81, TIPARP -0.80, IFIT3 -0.80, OPHN1 -0.80, ABI1 -0.80
+solo Ewing (7): MBNL1 -0.964, posizione 24 su 15184 (0.16%) | MBNL2 -0.179, posizione 5046 su 15184 (33.23%) |
+     i 10 piu' negativi: FOXO4 -1.00, ZNF699 -1.00, PPP1R35 -1.00, OGT -1.00, RNF227 -1.00, LRP10 -1.00, MINCR -0.96, TRNAU1AP -0.96, GAL3ST4 -0.96, GSDMD -0.96
+
+== (b) RNA di fusione diretto nei tumori di Ewing
+  SJEWS030393: EWSR1e7-FLI1e6 258, EWSR1e8-FLI1e6 20, EWSR1e7-FLI1e7 9 | F/EWSR1 0.117 | punteggio 0.539 | MBNL1 7.51 | MBNL2 5.78
+  SJEWS049193: EWSR1e7-FLI1e8 155, EWSR1e6-FLI1e8 9 | F/EWSR1 0.152 | punteggio 0.596 | MBNL1 7.29 | MBNL2 5.24
+  SJEWS056156: EWSR1e7-FLI1e6 968, EWSR1e7-FLI1e8 5 | F/EWSR1 0.264 | punteggio 0.563 | MBNL1 7.42 | MBNL2 3.62
+  SJEWS063826: EWSR1e7-FLI1e5 82, EWSR1e8-FLI1e5 4, EWSR1e5-FLI1e5 4 | F/EWSR1 0.058 | punteggio 0.437 | MBNL1 7.81 | MBNL2 5.99
+  SJEWS063834: EWSR1e7-FLI1e6 96, EWSR1e7-FLI1e7 5, EWSR1e8-FLI1e6 4 | F/EWSR1 0.095 | punteggio 0.486 | MBNL1 7.65 | MBNL2 5.18
+  SJEWS071783: EWSR1e7-FLI1e6 59 | F/EWSR1 0.149 | punteggio 0.480 | MBNL1 7.70 | MBNL2 5.06
+  SJEWS071785: EWSR1e7-FLI1e6 59, EWSR1e8-FLI1e6 8, EWSR1e7-FLI1e8 5 | F/EWSR1 0.078 | punteggio 0.588 | MBNL1 7.24 | MBNL2 5.59
+  7 Ewing: log F contro punteggio +0.46 | MBNL1 -0.32 | MBNL2 -0.75
+  non Ewing con giunzione di fusione >= 3: [('SJRHB013758', 'RMS', 45.1)]
+
+== (c) recettore dell'insulina, quota di forma B (esone 11 incluso), copertura >= 10
+  EWS: 7 pazienti, mediana 0.02 (da 0.00 a 0.05)
+  OST: 5 pazienti, mediana 0.09 (da 0.02 a 0.30)
+  RMS: 14 pazienti, mediana 0.00 (da 0.00 a 0.12)
+  forma B contro MBNL1 (26 pazienti): Spearman +0.46 | contro punteggio -0.60

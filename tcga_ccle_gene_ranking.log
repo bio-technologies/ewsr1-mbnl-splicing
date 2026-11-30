@@ -1,0 +1,17 @@
+(c) TCGA: tumori primari con punteggio e con espressione 549 | tipi 16 | geni 18167 | i più numerosi: {'TCGA-BRCA': 217, 'TCGA-LGG': 100, 'TCGA-KIRC': 75, 'TCGA-PRAD': 73, 'TCGA-STAD': 40, 'TCGA-ESCA': 11}
+   semplice: MBNL1 -0.542, posizione 48 su 18167 (0.26%) | MBNL2 -0.185, posizione 4223 su 18167 (23.25%) |
+     i 15 più negativi: LPP -0.65, ACTA2 -0.63, TAGLN -0.62, ACTG2 -0.62, MYL9 -0.62, SVIL -0.62, CNN1 -0.61, TEAD3 -0.61, FBLIM1 -0.61, ALDH1A3 -0.60, PHLDA2 -0.60, VCL -0.60, AOC3 -0.60, CDC42EP3 -0.59, NEXN -0.59
+   tipo di tumore fermo: MBNL1 -0.375, posizione 1 su 18167 (0.01%) | MBNL2 -0.339, posizione 5 su 18167 (0.03%) |
+     i 15 più negativi: MBNL1 -0.38, ACTA2 -0.36, MYLK -0.36, MAMDC2 -0.34, MBNL2 -0.34, CYP1B1 -0.34, JPH2 -0.33, MSRB3 -0.33, NEXN -0.33, TAGLN -0.33, GSN -0.32, FBXO32 -0.32, CLMP -0.32, CDC42EP3 -0.32, CAV1 -0.32
+   solo TCGA-BRCA (217): MBNL1 -0.361, posizione 13 su 18044 (0.07%) | MBNL2 -0.431, posizione 1 su 18044 (0.01%) |
+     i 15 più negativi: MBNL2 -0.43, FNDC3A -0.42, ITM2B -0.40, ELAC1 -0.38, TMEM47 -0.38, CLN5 -0.37, RBM7 -0.37, ATL1 -0.37, DKK3 -0.37, ADAMTS5 -0.37, ESD -0.37, PDZRN3 -0.37, MBNL1 -0.36, MYLK -0.36, PTPN14 -0.35
+   solo TCGA-LGG (100): MBNL1 -0.280, posizione 2785 su 17977 (15.49%) | MBNL2 -0.406, posizione 1206 su 17977 (6.71%) |
+     i 15 più negativi: CTF1 -0.71, TNFSF13 -0.71, SYNM -0.70, LRRC23 -0.69, CYSTM1 -0.69, ITGB4 -0.68, FANK1 -0.68, CLU -0.68, RILPL2 -0.68, DUSP23 -0.68, CCDC89 -0.67, MAN1C1 -0.67, CYBRD1 -0.67, PBXIP1 -0.67, HEBP1 -0.67
+   solo TCGA-KIRC (75): MBNL1 -0.234, posizione 2598 su 18053 (14.39%) | MBNL2 -0.162, posizione 4719 su 18053 (26.14%) |
+     i 15 più negativi: IL20RB -0.65, IMPG2 -0.61, SPINK13 -0.60, ADAMTSL4 -0.60, BEST1 -0.59, RUNX1 -0.59, CTHRC1 -0.58, ADAMTS14 -0.58, DMBT1 -0.57, PCDHGC5 -0.57, MMP16 -0.57, SRPX2 -0.57, TRIM46 -0.56, TGFBI -0.55, TMEM44 -0.55
+
+(d) linee cellulari: con punteggio e con espressione 992 | tessuti di origine 25 | geni espressi 11480
+   semplice: MBNL1 -0.548, posizione 1 su 11480 (0.01%) | MBNL2 -0.245, posizione 651 su 11480 (5.67%) |
+     i 15 più negativi: MBNL1 -0.55, SP100 -0.48, EHD2 -0.47, CD59 -0.46, CAV1 -0.46, ANXA2 -0.46, GBP3 -0.45, FOSL1 -0.44, GLIPR1 -0.43, CD44 -0.43, IGFBP6 -0.43, CARD6 -0.43, VEGFC -0.42, MYOF -0.42, NT5E -0.42
+   tessuto di origine fermo: MBNL1 -0.571, posizione 1 su 11480 (0.01%) | MBNL2 -0.153, posizione 965 su 11480 (8.41%) |
+     i 15 più negativi: MBNL1 -0.57, ANXA2 -0.42, EHD2 -0.40, FOSL1 -0.40, CAV1 -0.39, MYOF -0.39, LMNA -0.38, SP100 -0.38, ITGA3 -0.37, NT5E -0.37, ASPH -0.37, CD59 -0.37, NCEH1 -0.37, EGFR -0.36, ITGA2 -0.36

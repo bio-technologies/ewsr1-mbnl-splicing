@@ -1,0 +1,53 @@
+chiave	studio	esito	righe	esempi
+ERP104460	ERP104460	nessuna manipolazione della fusione nel testo	0	
+GSE103837	SRP117619	da leggere	2	Examination of mRNA profiles of TC# on knockdown of EWS-FLI# or treatment with YK-#-#: # samples Total: || wing sarcoma cell line ; genotype/variation: knockdown of EWS-FLI#
+GSE103843	SRP117628	da leggere	6	Genome-wide profiling of siRNA targeting EWS-FLI# in TC# Ewing sarcoma cell line || coma cell line were transfected with control siNeg or siRNA corresponding EWSR# or FLI# gene. Two samples in each group we || ll type: Ewing sarcoma ; transfected with: siEWSR# ; TC# cells treated with siEWSR#, replicate # || cell type: Ewing sarcoma ; transfected with: siFLI# ; TC# cells treated with siFLI#, replicate 
+GSE109483	SRP131119	da leggere	4	TAIR_EWS-Fli-# ; hTERT-hMSC_GFP, HOTAIR, and EWS-FLI# overexpression ; cell line background: hTERT-hMSC ; cell
+GSE113604	SRP142503	da leggere	3	 RNAseq in the ewing sarcoma cell lines with knockdown of EWS-FLI#, BRD# or JQ# treament, knockout of PHF# || ing Sarcoma ; cell line: CHLA# ; treatment: shFLI# knockdown
+GSE117485	SRP154839	nessuna manipolazione della fusione nel testo	0	
+GSE119970	SRP161768	nessuna manipolazione della fusione nel testo	0	
+GSE119974	SRP161776	da leggere	1	Enriched EWSR# and EWS-FLI# RNA-seq of HNRNPH#-silenced TC# Ewing sarcoma and #T human embry
+GSE122535	SRP168621	da leggere	13	For knockdown of wildtype EWS/FLI and rescue with differing cDNAs in A#  ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: empty vector ; replicate: ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: wildtype EWS/FLI ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: delta# ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: DAF ; replicate: #
+GSE122536	SRP168620	da leggere	19	For knockdown of wildtype EWS/FLI and rescue with differing cDNAs in A#  ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: empty vector ; replicate: ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: wildtype EWS/FLI ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: delta# ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: DAF ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: mut# ; replicate: #
+GSE122537		da leggere	33	Briefly, EWS/FLI was depleted from A# cells using RNAi and its functio || Experiment # includes: iLuc/empty vector rescue (No EWS/FLI depletion), iEF/empty vector rescue (EWS ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: empty vector ; replicate: ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: wildtype EWS/FLI ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: delta# ; replicate: # ||  cells ; cell line: A# ; transduced shrna: iEF ; transduced cdna: DAF ; replicate: #
+GSE125941	SRP183018	nessuna manipolazione della fusione nel testo	0	
+GSE135229	SRP217050	da leggere	4	ed with either siRNA -scrambeled (si-con) or siRNA-FLI# oligonucleotide in # replicate. # h later,  ||  Ewing Sarcoma cell line ; transfected with: siRNA-FLI# oligonucleotide ; selection markers: EWS-FLI
+GSE37752	SRP012651	da leggere	2	ing (ChIP-seq) and RNA sequencing (RNA-seq). ERG was bound to #,# sites in RPWE#-ERG cells. Based on paired-end RN || ell type: benign prostate epithelial cells ; overexpressing: truncated ERG ; passages: # ; RWPE# cell line stably over
+GSE45137		nessuna manipolazione della fusione nel testo	0	
+GSE53066	SRP033559	da leggere	6	alysed five A# cell lines in which the EWS-FLI# fusion is down-reagulated by shRNA and three control cell lines which express || EF# ; A#_EWS-FLI# shRNA ; cell line: A# ; cell type: Ewing Sarco
+GSE56900	SRP041263	nessuna manipolazione della fusione nel testo	0	
+GSE60889	SRP045869	da leggere	1	ved mesenchymal cells either control or with inducible expression of  EWS-FLI# for # days was used to prepare PolyA select
+GSE60890	SRP045870	nessuna manipolazione della fusione nel testo	0	
+GSE60891		nessuna manipolazione della fusione nel testo	0	
+GSE60949	SRP045905	da leggere	5	RNA from A# cells with shRNA-mediated knockdown of GFP (# libraries), EWS-FLI# (# libraries), or lnc# (# libraries)  || shEWS-FLI# ; A# Ewing's sarcoma cells ; cell line: A# || shEWS-FLI# ; A# Ewing's sarcoma cells ; cell lin
+GSE61950	SRP048562	da leggere	4	s (A# and SKNMC) were analyzed by RNA-seq. EWS-FLI# was depleted by infection with lentiviral shRNAs (shFLI || RNA-seq SKNMC shFLI# # hrs ; SKNMC cells ; cell line: Ewing sarc || RNA-seq A# shFLI# # hrs ; A# cells ; cell line: Ewing sarco
+GSE61953		da leggere	3	RNA-seq SKNMC shFLI# # hrs ; SKNMC cells ; cell line: Ewing sarc || RNA-seq A# shFLI# # hrs ; A# cells ; cell line: Ewing sarco
+GSE68836	SRP058310	nessuna manipolazione della fusione nel testo	0	
+GSE73092	SRP063851	nessuna manipolazione della fusione nel testo	0	
+GSE75859	SRP067192	nessuna manipolazione della fusione nel testo	0	
+GSE80492	SRP073621	da leggere	11	 Ewings Sarcoma cellline (clone of A# with inducible sh EWS-FLI# knockdown) treated with microRNA sponges and ||  Ewings Sarcoma cellline (clone of A# with inducible sh EWS-FLI# knockdown) treated with control sponge ||  Ewings Sarcoma cellline (clone of A# with inducible sh EWS-FLI# knockdown) treated with microRNA control spo ||  Ewings Sarcoma cellline (clone of A# with inducible sh EWS-FLI# knockdown) treated with microRNA sponge
+GSE92739	SRP095613	da leggere	26	EWS-FLI# represses Rho-actin signaling via MRTFB/YAP-#/TEAD perturbation in E || nockdown of MRTFA (MKL-#), MRTFB (MKL-#) and doxycyline-induced EWS-FLI# knockdown in A#/TR/shEF EwS cells (# sampl || A#/TR/shEF transfected with si-Control_no dox_replicate || A#/TR/shEF transfected with si-MKL-#_no dox_replicate # || A#/TR/shEF transfected with siMKL-#+si-MKL-#_no dox_rep || A#/TR/shEF transfected with si-Control_+ dox_replicate 
+GSE92741		da leggere	41	EWS-FLI# represses Rho-actin signaling via MRTFB/YAP-#/TEAD perturbation in E || Clone of Ewing's sarcoma A# cell line with doxicyclin inducible EWS-FLI# knockdown construct ; cell line: A#/TR/shE || A#/TR/shEF transfected with si-Control_no dox_replicate || A#/TR/shEF transfected with si-MKL-#_no dox_replicate # || A#/TR/shEF transfected with siMKL-#+si-MKL-#_no dox_rep || A#/TR/shEF transfected with si-Control_+ dox_replicate 
+GSE94277	SRP098574	da leggere	7	(A# and SK-N-MC) were analyzed by RNA-seq. EWS-FLI# was depleted by infection with lentiviral shRNAs (shFLI || RNA-seq in A# cell line infected with shEWSFLI# ; A# ; source type: cell line ; A#.shEWS || RNA-seq in MSCs infected with shBRG# and EWS-FLI# (rep#) ; MSC# ; source type: primary tissue  || RNA-seq in MSCs infected with shGFP and EWS-FLI# (rep#) ; MSC# ; source type: primary tissue  || RNA-seq in MSCs infected with shBRG# and EWS-FLI# (rep#b) ; MSC#b ; source type: primary tissu || RNA-seq in MSCs infected with shGFP and EWS-FLI# (rep#b) ; MSC#b ; source type: primary tissu
+GSE94278		da leggere	6	RNA-seq in A# cell line infected with shEWSFLI# ; A# ; source type: cell line ; A#.shEWS || RNA-seq in MSCs infected with shBRG# and EWS-FLI# (rep#) ; MSC# ; source type: primary tissue  || RNA-seq in MSCs infected with shGFP and EWS-FLI# (rep#) ; MSC# ; source type: primary tissue  || RNA-seq in MSCs infected with shBRG# and EWS-FLI# (rep#b) ; MSC#b ; source type: primary tissu || RNA-seq in MSCs infected with shGFP and EWS-FLI# (rep#b) ; MSC#b ; source type: primary tissu || RNA-seq in SKNMC cell line infected with shEWSFLI# ; SKNMC ; source type: cell line ; SKNMC.shE
+GSE94502	SRP099405	da leggere	6	applied to our RNA-seq A# samples were for EWS/FLI knockdown/rescue experiments. Briefly, A# cells  || iEF-# ; iEF ; cell line: A# cells ; RNAi: EWS/
+GSE94503		da leggere	5	iEF-# ; iEF ; cell line: A# cells ; RNAi: EWS/
+GSE98786	SRP106818	nessuna manipolazione della fusione nel testo	0	
+SRP015989	SRP015989	da leggere	4	   SRX#   EWS/FLI knockdown, fourth replicate    SRP#     ||    SRX#   EWS/FLI knockdown, third replicate    SRP#     ||    SRX#   EWS/FLI knockdown, second replicate    SRP#     ||    SRX#   EWS/FLI knockdown, first replicate    SRP#    
+SRP028340	SRP028340	nessuna manipolazione della fusione nel testo	0	
+SRP028344	SRP028344	da leggere	4	   SRX#   EWS/ERG knockdown, fourth replicate    SRP#     ||    SRX#   EWS/ERG knockdown, third replicate    SRP#     ||    SRX#   EWS/ERG knockdown, second replicate    SRP#     ||    SRX#   EWS/ERG knockdown, first replicate    SRP#    
+SRP080099	SRP080099	nessuna manipolazione della fusione nel testo	0	
+SRP156411	SRP156411	nessuna manipolazione della fusione nel testo	0	
+GSE103084		nessuna manipolazione della fusione nel testo	0	
+GSE119972		nessuna manipolazione della fusione nel testo	0	
+GSE124221	SRP174102	nessuna manipolazione della fusione nel testo	0	
+GSE126275	SRP184654	nessuna manipolazione della fusione nel testo	0	
+GSE68847		nessuna manipolazione della fusione nel testo	0	
+GSE80126	SRP073267	da leggere	1	Impact of RNA degradation on fusion detection by RNA-seq
+SRP015733	SRP015733	da leggere	2	   SRX#   EWS knockdown, second replicate    SRP#     ||    SRX#   EWS knockdown, first replicate    SRP#    
+SRP015799	SRP015799	nessuna manipolazione della fusione nel testo	0	
+SRP018022	SRP018022	nessuna manipolazione della fusione nel testo	0	
+SRP022361	SRP022361	nessuna manipolazione della fusione nel testo	0	
+SRP038006	SRP038006	nessuna manipolazione della fusione nel testo	0	
+SRP066889	SRP066889	nessuna manipolazione della fusione nel testo	0	
+SRP089716	SRP089716	nessuna manipolazione della fusione nel testo	0	

@@ -1,0 +1,161 @@
+ordine,gruppo,gene,log2
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,2.487917454494693
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,0.9336039656210372
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.1354141459690792
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.3318427085975173
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,2.1607507109255497
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.3512334082519206
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.0191616977676827
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.7529451355129875
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.4984419088523986
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.310360600093681
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,0.49816496494606693
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.4988482667949974
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,1.6309396835275587
+1,"Ewing, silenced
+(RNA-seq)",MBNL2,0.4027599990348848
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,1.1583287423439428
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,-0.13952316665228962
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.048035792411672995
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.469135729632828
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.2336031648759341
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.7089972848573887
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.6137653090320359
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.43030085294626
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.3177764091487977
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.11692028253487112
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.11134667023655792
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,1.381546565011606
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.5976725004520805
+1,"Ewing, silenced
+(RNA-seq)",MBNL1,0.1712635443539381
+2,"Ewing, silenced
+(microarray)",MBNL2,1.8399999999999999
+2,"Ewing, silenced
+(microarray)",MBNL2,-0.120000000000001
+2,"Ewing, silenced
+(microarray)",MBNL2,1.6600000000000001
+2,"Ewing, silenced
+(microarray)",MBNL2,1.2799999999999994
+2,"Ewing, silenced
+(microarray)",MBNL2,0.4900000000000002
+2,"Ewing, silenced
+(microarray)",MBNL2,1.2599999999999998
+2,"Ewing, silenced
+(microarray)",MBNL2,2.799999999999999
+2,"Ewing, silenced
+(microarray)",MBNL2,2.9300000000000015
+2,"Ewing, silenced
+(microarray)",MBNL2,1.4400000000000013
+2,"Ewing, silenced
+(microarray)",MBNL2,1.9900000000000002
+2,"Ewing, silenced
+(microarray)",MBNL2,0.5
+2,"Ewing, silenced
+(microarray)",MBNL2,2.01
+2,"Ewing, silenced
+(microarray)",MBNL2,1.8000000000000007
+2,"Ewing, silenced
+(microarray)",MBNL2,0.33999999999999986
+2,"Ewing, silenced
+(microarray)",MBNL2,2.0999999999999996
+2,"Ewing, silenced
+(microarray)",MBNL2,1.2100000000000009
+2,"Ewing, silenced
+(microarray)",MBNL1,0.6400000000000006
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.370000000000001
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.2699999999999996
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.25
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.02999999999999936
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.09999999999999964
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.8300000000000001
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.030000000000001137
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.120000000000001
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.7000000000000011
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.08000000000000007
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.4499999999999993
+2,"Ewing, silenced
+(microarray)",MBNL1,0.08999999999999986
+2,"Ewing, silenced
+(microarray)",MBNL1,0.16999999999999993
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.03999999999999915
+2,"Ewing, silenced
+(microarray)",MBNL1,-0.16999999999999993
+3,"DSRCT, silenced",MBNL2,1.2678541963308345
+3,"DSRCT, silenced",MBNL2,1.9972371622089584
+3,"DSRCT, silenced",MBNL2,1.0905659026512333
+3,"DSRCT, silenced",MBNL2,0.8349592542608552
+3,"DSRCT, silenced",MBNL2,0.7973301298204286
+3,"DSRCT, silenced",MBNL2,0.9296838213721486
+3,"DSRCT, silenced",MBNL2,0.6238287852072681
+3,"DSRCT, silenced",MBNL2,2.2457718102145723
+3,"DSRCT, silenced",MBNL1,0.34827018295198003
+3,"DSRCT, silenced",MBNL1,0.7979286719397922
+3,"DSRCT, silenced",MBNL1,0.8178068152872598
+3,"DSRCT, silenced",MBNL1,0.5342550424954784
+3,"DSRCT, silenced",MBNL1,0.048956286112230206
+3,"DSRCT, silenced",MBNL1,0.5474739352789584
+3,"DSRCT, silenced",MBNL1,0.64919384305574
+3,"DSRCT, silenced",MBNL1,0.4398379639146457
+4,"Mesothelial,
+fusion expressed",MBNL2,-1.1385493389684154
+4,"Mesothelial,
+fusion expressed",MBNL2,-1.2489278867962865
+4,"Mesothelial,
+fusion expressed",MBNL2,-0.7792817833643066
+4,"Mesothelial,
+fusion expressed",MBNL2,-1.256673384403485
+4,"Mesothelial,
+fusion expressed",MBNL2,-0.32664939565951084
+4,"Mesothelial,
+fusion expressed",MBNL2,-1.1514894086171332
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.773423455466344
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.7507777761706791
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.38615371321557795
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.5225394966555652
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.18533628475135458
+4,"Mesothelial,
+fusion expressed",MBNL1,-0.32001669945267014

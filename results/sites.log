@@ -1,0 +1,77 @@
+controllo catena: hg19 chr3:151969600 -> chr3 152251811 | differenza 282211 (attesa 282211)
+letto A673
+letto SKNMC
+letto shGFP
+letto shFLI1
+letto WCE
+soglie {'g999': 11.714, 'g99': 4.701, 's99': 2.687, 's95': 1.984, 'a99': 3.281}
+
+insieme severo: 3581 picchi | {'ripetuto': 2241, 'altro': 951, 'singolo': 376, 'non_mappato': 13}
+
+insieme largo: 21775 picchi | {'altro': 16059, 'ripetuto': 3645, 'singolo': 1872, 'non_mappato': 199}
+
+insieme A673: 66701 picchi | {'altro': 60575, 'singolo': 4137, 'ripetuto': 1692, 'non_mappato': 297}
+
+VALIDITA (insieme largo; acceso = la fusione lo accende, cioe' scende quando la fusione e' spenta)
+verso        acceso  spento
+classe                     
+ripetuto         90      18
+singolo          15      16
+altro           103     116
+non_mappato       3       0
+quota vicino a geni accesi: ripetuti 0.83 (90 su 108) | singoli 0.48 (15 su 31) | OR 5.33, p 0.00017 -> VALIDA
+  (descrittivo, severo) {'altro': {'acceso': 13, 'spento': 18}, 'non_mappato': {'acceso': 3, 'spento': 0}, 'ripetuto': {'acceso': 74, 'spento': 7}, 'singolo': {'acceso': 4, 'spento': 6}}
+  (descrittivo, A673) {'altro': {'acceso': 354, 'spento': 548}, 'non_mappato': {'acceso': 4, 'spento': 0}, 'ripetuto': {'acceso': 69, 'spento': 5}, 'singolo': {'acceso': 24, 'spento': 38}}
+
+MBNL1 e MBNL2: picchi entro 100 kb dal gene (hg19)
+
+MBNL1 chr3:151961420-152183569 + | mediana quando la fusione e' spenta +nan
+   severo chr3:151969600-151970200 nel gene, 8 kb dall'inizio | ripetuto  | shGFP 42.3 shFLI1 2.3 WCE 0.8 SKNMC 5.6 A673 0.9
+   largo  chr3:151921400-151921600 fuori, 40 kb dall'inizio | altro     | shGFP 8.6 shFLI1 1.6 WCE 1.7 SKNMC 1.9 A673 1.5
+   largo  chr3:151969600-151970200 nel gene, 8 kb dall'inizio | ripetuto  | shGFP 42.3 shFLI1 2.3 WCE 0.8 SKNMC 5.6 A673 0.9
+   largo  chr3:151975400-151975600 nel gene, 14 kb dall'inizio | altro     | shGFP 4.9 shFLI1 1.6 WCE 1.3 SKNMC 2.7 A673 1.1
+   largo  chr3:151976800-151977000 nel gene, 15 kb dall'inizio | altro     | shGFP 5.0 shFLI1 0.0 WCE 1.6 SKNMC 1.9 A673 1.5
+   largo  chr3:151977800-151978000 nel gene, 16 kb dall'inizio | altro     | shGFP 5.0 shFLI1 2.2 WCE 1.0 SKNMC 2.4 A673 1.0
+   largo  chr3:151979000-151979200 nel gene, 18 kb dall'inizio | altro     | shGFP 7.0 shFLI1 1.3 WCE 1.5 SKNMC 1.7 A673 1.5
+   largo  chr3:151984000-151984400 nel gene, 23 kb dall'inizio | altro     | shGFP 5.0 shFLI1 0.6 WCE 1.4 SKNMC 2.3 A673 1.0
+   largo  chr3:152085000-152085200 nel gene, 124 kb dall'inizio | altro     | shGFP 4.9 shFLI1 2.3 WCE 1.6 SKNMC 2.1 A673 1.0
+   largo  chr3:152140200-152140600 nel gene, 179 kb dall'inizio | altro     | shGFP 5.0 shFLI1 1.6 WCE 1.4 SKNMC 3.1 A673 0.5
+   largo  chr3:152159200-152159600 nel gene, 198 kb dall'inizio | altro     | shGFP 6.3 shFLI1 2.8 WCE 1.2 SKNMC 2.7 A673 1.0
+   largo  chr3:152189800-152190000 fuori, 228 kb dall'inizio | altro     | shGFP 7.9 shFLI1 0.8 WCE 2.5 SKNMC 2.6 A673 2.7
+   largo  chr3:152217600-152218000 fuori, 256 kb dall'inizio | altro     | shGFP 6.7 shFLI1 0.8 WCE 0.8 SKNMC 2.7 A673 3.6
+   largo  chr3:152225000-152225200 fuori, 264 kb dall'inizio | altro     | shGFP 4.8 shFLI1 2.3 WCE 1.3 SKNMC 1.3 A673 0.5
+   largo  chr3:152225600-152225800 fuori, 264 kb dall'inizio | altro     | shGFP 5.0 shFLI1 0.9 WCE 0.8 SKNMC 1.6 A673 1.0
+   largo  chr3:152226800-152227000 fuori, 265 kb dall'inizio | altro     | shGFP 6.0 shFLI1 2.3 WCE 1.3 SKNMC 2.9 A673 1.2
+   largo  chr3:152244400-152244600 fuori, 283 kb dall'inizio | altro     | shGFP 5.0 shFLI1 0.8 WCE 1.0 SKNMC 1.2 A673 0.5
+   A673   chr3:151868000-151868200 fuori, 93 kb dall'inizio | altro     | shGFP 0.0 shFLI1 0.0 WCE 1.2 SKNMC 2.0 A673 3.5
+   A673   chr3:151958000-151958400 fuori, 3 kb dall'inizio | altro     | shGFP 1.0 shFLI1 2.9 WCE 1.2 SKNMC 2.1 A673 3.7
+   A673   chr3:151965200-151965400 nel gene, 4 kb dall'inizio | altro     | shGFP 2.0 shFLI1 2.3 WCE 0.8 SKNMC 0.9 A673 3.8
+   A673   chr3:152054000-152054200 nel gene, 93 kb dall'inizio | altro     | shGFP 2.0 shFLI1 1.6 WCE 1.1 SKNMC 1.6 A673 3.5
+   A673   chr3:152185600-152185800 fuori, 224 kb dall'inizio | altro     | shGFP 1.0 shFLI1 0.8 WCE 1.1 SKNMC 1.5 A673 4.1
+   A673   chr3:152217600-152218000 fuori, 256 kb dall'inizio | altro     | shGFP 6.7 shFLI1 0.8 WCE 0.8 SKNMC 2.7 A673 3.6
+   A673   chr3:152242200-152242400 fuori, 281 kb dall'inizio | altro     | shGFP 2.0 shFLI1 1.6 WCE 0.9 SKNMC 0.6 A673 3.5
+   A673   chr3:152266800-152267200 fuori, 305 kb dall'inizio | altro     | shGFP 3.0 shFLI1 0.6 WCE 1.1 SKNMC 1.9 A673 5.6
+
+MBNL2 chr13:97794087-98046374 + | mediana quando la fusione e' spenta +nan
+   largo  chr13:97875600-97875800 nel gene, 82 kb dall'inizio | altro     | shGFP 6.0 shFLI1 2.1 WCE 1.2 SKNMC 2.2 A673 1.8
+   largo  chr13:97901600-97902000 nel gene, 108 kb dall'inizio | altro     | shGFP 8.0 shFLI1 0.8 WCE 1.1 SKNMC 3.8 A673 2.9
+   largo  chr13:98085400-98085800 fuori, 291 kb dall'inizio | singolo   | shGFP 8.0 shFLI1 1.6 WCE 0.9 SKNMC 2.5 A673 2.6
+   largo  chr13:98091200-98091600 fuori, 297 kb dall'inizio | altro     | shGFP 9.0 shFLI1 0.8 WCE 2.0 SKNMC 4.3 A673 9.4
+   A673   chr13:97724400-97724600 fuori, 70 kb dall'inizio | altro     | shGFP 1.0 shFLI1 1.6 WCE 0.3 SKNMC 0.6 A673 3.6
+   A673   chr13:97777400-97778000 fuori, 17 kb dall'inizio | altro     | shGFP 2.0 shFLI1 0.8 WCE 0.8 SKNMC 14.1 A673 12.1
+   A673   chr13:97819400-97819600 nel gene, 25 kb dall'inizio | altro     | shGFP 2.0 shFLI1 0.0 WCE 1.0 SKNMC 0.9 A673 3.6
+   A673   chr13:97867800-97868000 nel gene, 74 kb dall'inizio | altro     | shGFP 6.0 shFLI1 4.1 WCE 1.0 SKNMC 1.6 A673 3.4
+   A673   chr13:97893800-97894400 nel gene, 100 kb dall'inizio | altro     | shGFP 1.0 shFLI1 0.0 WCE 1.2 SKNMC 0.9 A673 16.1
+   A673   chr13:97907400-97907600 nel gene, 113 kb dall'inizio | altro     | shGFP 0.0 shFLI1 1.6 WCE 0.6 SKNMC 0.6 A673 3.6
+   A673   chr13:97941400-97941600 nel gene, 147 kb dall'inizio | altro     | shGFP 2.0 shFLI1 0.8 WCE 0.7 SKNMC 1.6 A673 3.4
+   A673   chr13:98007200-98007400 nel gene, 213 kb dall'inizio | altro     | shGFP 1.0 shFLI1 1.6 WCE 0.9 SKNMC 1.3 A673 3.6
+   A673   chr13:98091200-98092000 fuori, 297 kb dall'inizio | altro     | shGFP 9.0 shFLI1 0.8 WCE 2.0 SKNMC 4.3 A673 9.4
+   A673   chr13:98094000-98094400 fuori, 300 kb dall'inizio | altro     | shGFP 2.0 shFLI1 0.8 WCE 1.3 SKNMC 1.6 A673 4.6
+   A673   chr13:98114400-98114800 fuori, 320 kb dall'inizio | altro     | shGFP 0.0 shFLI1 0.0 WCE 1.0 SKNMC 1.3 A673 3.8
+   A673   chr13:98120600-98120800 fuori, 327 kb dall'inizio | altro     | shGFP 2.0 shFLI1 0.0 WCE 1.1 SKNMC 0.6 A673 3.6
+   A673   chr13:98124800-98125000 fuori, 331 kb dall'inizio | altro     | shGFP 0.0 shFLI1 0.0 WCE 0.7 SKNMC 0.3 A673 4.0
+
+CONFRONTO: quota di geni con almeno un picco singolo (e ripetuto) entro 100 kb, insieme largo
+  spenti dalla fusione (mediana >= +1): 247 geni | con picco singolo 23.5% | con picco ripetuto 25.5%
+  accesi dalla fusione (mediana <= -1): 147 geni | con picco singolo 30.6% | con picco ripetuto 78.2%
+  non cambiano (|mediana| < 0,2): 2858 geni | con picco singolo 31.6% | con picco ripetuto 23.1%

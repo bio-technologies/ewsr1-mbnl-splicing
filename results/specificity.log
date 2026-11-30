@@ -1,0 +1,13 @@
+esoni a cassetta valutabili nella tabella: 73013
+colonne degli esoni: ['chr', 'strand', 'a', 'b', 'c', 'd', 'i1', 'i2', 'is', 'auroc', 'dDM', 'psi_sani']
+
+pannello (32): 29 esoni ritrovati su 32
+  percentile mediano di |dPSI|: 95.3 | dPSI mediano: +0.114 | negativi 10 su 29
+
+secondo pannello (rispondono a MBNL, fuori dal pannello): 49 esoni ritrovati su 55
+  percentile mediano di |dPSI|: 87.8 | dPSI mediano: +0.034 | negativi 19 su 49
+
+controllo (non rispondono): 1105 esoni ritrovati su 1641
+  percentile mediano di |dPSI|: 41.2 | dPSI mediano: +0.001 | negativi 505 su 1105
+
+Soglie fissate prima: pannello >= 85, secondo pannello >= 75, controllo fra 25 e 75

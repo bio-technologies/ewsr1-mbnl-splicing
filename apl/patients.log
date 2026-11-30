@@ -1,0 +1,23 @@
+pazienti con misura: 323 su 323
+insieme fisso: esoni con copertura >= 10 in almeno il 90% dei pazienti: 21 su 32 (ne servono 10)
+pazienti con punteggio ed espressione: 317 | geni espressi (CPM mediano >= 5): 10624
+
+== P1: punteggio del pannello (21 esoni) contro MBNL1
+   MBNL1: Spearman -0.078, p di permutazione a una coda 0.082 | posizione 1587 su 10624 (14.94% dal lato negativo)
+   MBNL2: Spearman +0.253, p di permutazione a una coda 1 | posizione 8944 su 10624 (84.19% dal lato negativo)
+   regola: Spearman <= -0,30 con p < 0,01 e MBNL1 nel 2% piu' estremo -> NON PASSA
+   primi 15 geni (legame negativo): BPI -0.43, SLC26A8 -0.41, MPP7 -0.41, LYZ -0.39, BST1 -0.38, CAPN3 -0.38, CD24 -0.38, MIR223HG -0.37, ANKRD18A -0.37, RNASE2 -0.37, ZFHX2-AS1 -0.36, M1AP -0.36, SLPI -0.36, DOK3 -0.36, SLC24A4 -0.35
+   ultimi 15 (positivo): IP6K2 +0.47, SEMA7A +0.47, C12orf75 +0.48, GNA15 +0.48, NR4A1 +0.48, TNFRSF21 +0.48, SLC25A3 +0.48, PSMC4 +0.48, ATP5F1B +0.48, FSCN1 +0.49, ATF3 +0.49, HSP90AB1 +0.49, SNAI1 +0.49, KATNB1 +0.50, TRAF4 +0.52
+   descrittivo: MBNL1 stimata dalle giunzioni contro MBNL1 di ARCHS4: Spearman +0.75; punteggio contro MBNL1 dalle giunzioni -0.14
+   descrittivo: a cellule non leucemiche ferme -0.097; con anche MKI67 -0.093 | MBNL1 contro cellule non leucemiche -0.25; punteggio contro cellule non leucemiche -0.06
+   punteggio: mediana 0.453 (dal 10° al 90° percentile 0.420-0.480) | MBNL1 varia di 3.9 volte fra 10° e 90° percentile
+
+== P2 (descrittivo): RNA di fusione misurato direttamente
+   tipo di giunzione: {'lunga (bcr1)': 191, 'corta (bcr3)': 88, 'non trovata': 26, 'altra': 12} | giunzioni: {'PMLe6-RARAe3': 191, 'PMLe3-RARAe3': 88, 'PMLe4-RARAe3': 12}
+   log F contro MBNL1: Spearman +0.181; a cellule non leucemiche ferme +0.145
+   log F contro MBNL2: Spearman -0.198; a cellule non leucemiche ferme -0.159
+   log F contro punteggio: Spearman -0.144; a cellule non leucemiche ferme -0.157
+   log F contro non_leucemiche: Spearman -0.178
+   forma lunga (191) contro corta (88), punteggio: mediane 0.453 e 0.453, Mann-Whitney p 0.415
+   forma lunga (191) contro corta (88), MBNL1: mediane 8.195 e 8.324, Mann-Whitney p 0.332
+   forma lunga (191) contro corta (88), MBNL2: mediane 2.972 e 3.402, Mann-Whitney p 0.0306

@@ -1,0 +1,20 @@
+studio,esperimento,tipo,campioni,in_archs4,milioni,MBNL1,MBNL2,NR0B1,NKX2_2,MKI67,CCNB1,PLK1,CDC20,AURKA,FLI1,EWSR1,CD44,divisione
+SRP460509,"TC-32, siRNA",verdetto,6,0,,,,,,,,,,,,,,
+SRP460509,"TC-71, siRNA",verdetto,6,0,,,,,,,,,,,,,,
+SRP460509,"A673, siRNA",verdetto,6,0,,,,,,,,,,,,,,
+SRP475939,"A673, shRNA con vettore vuoto contro fusione rimessa",verdetto,6,0,,,,,,,,,,,,,,
+SRP510168,"TTC-466, shRNA con vettore vuoto contro fusione rimessa",verdetto,6,0,,,,,,,,,,,,,,
+SRP435506,"A673 (shA673-1c), doxiciclina 4 giorni; controllo in un'altra serie",a parte: controllo in un'altra serie,6,3,,,,,,,,,,,,,,
+SRP181669,"hMPro, EWS-FLI1 inducibile contro vettore, passaggio p8",a parte: fusione espressa,17,17,6 / 5,-0.150458,-0.570648,0.0,0.0,3.341087,0.663506,0.167541,1.180621,1.25998,-0.372294,0.015754,0.738299,1.322547
+SRP356665,U2OS con mCherry-EWS-FLI1 contro U2OS,a parte: fusione espressa,6,6,59 / 57,-0.051072,-0.03678,-0.253869,0.152868,0.54856,-0.542986,-0.34495,-0.242296,-0.885109,9.451277,1.957773,0.167448,-0.293356
+SRP436672,U2OS con mCherry-EWS-FLI1 contro U2OS con mCherry,a parte: fusione espressa,6,6,59 / 55,-0.28168,0.093699,-0.096692,0.222472,-0.267332,-0.365806,-0.265725,-0.184832,-0.161855,7.367176,1.101251,0.039586,-0.24911
+SRP521923,"hMSLC linea 1, EWS-FLI1 contro lentivirus di controllo",a parte: fusione espressa,4,0,,,,,,,,,,,,,,
+SRP521923,"hMSLC linea 2, EWS-FLI1 contro lentivirus di controllo",a parte: fusione espressa,4,0,,,,,,,,,,,,,,
+SRP521923,"hMSLC linea 3, EWS-FLI1 contro lentivirus di controllo",a parte: fusione espressa,4,0,,,,,,,,,,,,,,
+SRP499800,"293T (ARID1A tolto e rimesso), EWS-FLI1 contro vettore vuoto",a parte: fusione espressa,4,0,,,,,,,,,,,,,,
+SRP447213,"A673, dCas9-KRAB con guide sul promotore della fusione",verdetto,6,0,,,,,,,,,,,,,,
+SRP656037,"A673, siRNA 72 ore",verdetto,4,0,,,,,,,,,,,,,,
+SRP664762,"TC32, siRNA 30 ore",verdetto,6,0,,,,,,,,,,,,,,
+SRP672093,"A673, fusione tolta (knockout)",verdetto,6,0,,,,,,,,,,,,,,
+SRP605704,"A673, degradazione della proteina (SMASh, danoprevir 24 ore)",verdetto,8,0,,,,,,,,,,,,,,
+SRP605704,"A673, degradazione della proteina (AID, IAA)",a parte: secondo esperimento della stessa linea,4,0,,,,,,,,,,,,,,

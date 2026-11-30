@@ -1,0 +1,379 @@
+{
+ "righe": [
+  {
+   "gruppo": "riferimenti",
+   "nome": "Malati di distrofia miotonica",
+   "nota": "muscolo, cuore, cellule di pazienti contro sani o contro le stesse cellule corrette",
+   "punti": [
+    {
+     "S": 1.8378797780003218,
+     "eti": "SRP082676 · disease (DM1)_skeletal muscle",
+     "st": "SRP082676"
+    },
+    {
+     "S": 1.6793124757223745,
+     "eti": "SRP057118 · myotonic dystrophy / Myotonic Dystrophy type 1",
+     "st": "SRP057118"
+    },
+    {
+     "S": 0.7613627594429203,
+     "eti": "SRP182023 · Myotonic Dystrophy Type 1 / Myotonic Dystrophy T",
+     "st": "SRP182023"
+    },
+    {
+     "S": 0.8399479641754244,
+     "eti": "SRP182023 · Myotonic Dystrophy Type 1 / Myotonic Dystrophy T",
+     "st": "SRP182023"
+    },
+    {
+     "S": 0.30721447798012136,
+     "eti": "SRP182023 · Myotonic Dystrophy Type 2 / Myotonic Dystrophy T",
+     "st": "SRP182023"
+    },
+    {
+     "S": 0.3857996799603208,
+     "eti": "SRP182023 · Myotonic Dystrophy Type 2 / Myotonic Dystrophy T",
+     "st": "SRP182023"
+    },
+    {
+     "S": 0.8665297300507508,
+     "eti": "SRP187054 · 13/2600",
+     "st": "SRP187054"
+    },
+    {
+     "S": 0.9474513762995432,
+     "eti": "SRP187054 · 13/2600",
+     "st": "SRP187054"
+    },
+    {
+     "S": 1.991808989523526,
+     "eti": "SRP118087 · DM1",
+     "st": "SRP118087"
+    }
+   ],
+   "n": 9,
+   "mediana": 0.8665297300507508
+  },
+  {
+   "gruppo": "riferimenti",
+   "nome": "MBNL spenta di proposito",
+   "nota": "la proteina tolta in laboratorio: è così che la scala è costruita, questo caso vale 1",
+   "punti": [
+    {
+     "S": 1.0218954198298835,
+     "eti": "SRP068014 · MDA-MB-231 cells expressing MBNL1-targeting shRN",
+     "st": "SRP068014"
+    },
+    {
+     "S": 0.5208958736572773,
+     "eti": "SRP068014 · MDA-MB-231 cells expressing MBNL1-targeting shRN",
+     "st": "SRP068014"
+    },
+    {
+     "S": 1.2878579166917004,
+     "eti": "SRP139891 · sh2-MBNL1 knock-down of THP-1 cells",
+     "st": "SRP139891"
+    },
+    {
+     "S": 0.3097776008719398,
+     "eti": "SRP077885 · MBNL2 / A-498, MBNL2-shRNA",
+     "st": "SRP077885"
+    },
+    {
+     "S": 0.9265827229514277,
+     "eti": "SRP077885 · MBNL2 / 786-O, MBNL2-shRNA",
+     "st": "SRP077885"
+    }
+   ],
+   "n": 5,
+   "mediana": 0.9265827229514277
+  },
+  {
+   "gruppo": "nostri",
+   "nome": "Gene di fusione SPENTO — sarcoma di Ewing",
+   "nota": "14 confronti, 10 laboratori, 6 linee cellulari",
+   "punti": [
+    {
+     "S": -1.049929918042055,
+     "eti": "SRP185614 · A673 (ASP14), shRNA inducibile",
+     "st": "SRP185614"
+    },
+    {
+     "S": -0.11820205703173879,
+     "eti": "SRP278407 · CHLA10, siRNA",
+     "st": "SRP278407"
+    },
+    {
+     "S": -0.18382771382252241,
+     "eti": "SRP278407 · EW1, siRNA",
+     "st": "SRP278407"
+    },
+    {
+     "S": -1.5220968270908244,
+     "eti": "SRP201842 · A673, siRNA",
+     "st": "SRP201842"
+    },
+    {
+     "S": -0.9631690387837515,
+     "eti": "SRP201842 · TC71, siRNA",
+     "st": "SRP201842"
+    },
+    {
+     "S": -0.4200474465918191,
+     "eti": "SRP291297 · A673, shRNA (iEF contro iLuc)",
+     "st": "SRP291297"
+    },
+    {
+     "S": -1.0686122198007142,
+     "eti": "SRP316026 · A673, shRNA contro ri-espressione",
+     "st": "SRP316026"
+    },
+    {
+     "S": -0.9729676522508086,
+     "eti": "SRP300739 · MHH-ES1, siRNA",
+     "st": "SRP300739"
+    },
+    {
+     "S": -0.6434449674084933,
+     "eti": "SRP300739 · SKNMC, siRNA",
+     "st": "SRP300739"
+    },
+    {
+     "S": -1.1281291802750952,
+     "eti": "SRP300739 · TC71, siRNA (96h)",
+     "st": "SRP300739"
+    },
+    {
+     "S": -0.16826926511437446,
+     "eti": "SRP339581 · TC71, spegnimento",
+     "st": "SRP339581"
+    },
+    {
+     "S": -0.7138182553901631,
+     "eti": "SRP347456 · A673, CRISPR",
+     "st": "SRP347456"
+    },
+    {
+     "S": -1.0086573444932307,
+     "eti": "SRP438234 · A673, EF basso contro alto",
+     "st": "SRP438234"
+    },
+    {
+     "S": -0.41597099076508803,
+     "eti": "SRP419970 · SKNMC, shRNA",
+     "st": "SRP419970"
+    }
+   ],
+   "n": 14,
+   "mediana": -0.8384936470869573
+  },
+  {
+   "gruppo": "nostri",
+   "nome": "Gene di fusione SPENTO — DSRCT",
+   "nota": "8 confronti, 4 laboratori, 4 linee cellulari",
+   "punti": [
+    {
+     "S": -0.6684578439728454,
+     "eti": "SRP221999 · BER, siRNA",
+     "st": "SRP221999"
+    },
+    {
+     "S": -0.7804018434582025,
+     "eti": "SRP221999 · JN, siRNA",
+     "st": "SRP221999"
+    },
+    {
+     "S": -0.5834809311757952,
+     "eti": "SRP396315 · JN, shRNA",
+     "st": "SRP396315"
+    },
+    {
+     "S": -0.36434650140965125,
+     "eti": "SRP480141 · BER-DSRCT, shRNA dox",
+     "st": "SRP480141"
+    },
+    {
+     "S": -0.44240454499015475,
+     "eti": "SRP480141 · BOD-DSRCT, shRNA dox",
+     "st": "SRP480141"
+    },
+    {
+     "S": -0.20764467776787746,
+     "eti": "SRP480141 · JN-DSRCT-1, shRNA dox",
+     "st": "SRP480141"
+    },
+    {
+     "S": -0.22525365739053185,
+     "eti": "SRP480141 · SK-DSRCT2, shRNA dox",
+     "st": "SRP480141"
+    },
+    {
+     "S": -0.06306484446325317,
+     "eti": "SRP509744 · JN, siRNA",
+     "st": "SRP509744"
+    }
+   ],
+   "n": 8,
+   "mediana": -0.403375523199903
+  },
+  {
+   "gruppo": "nostri",
+   "nome": "Gene di fusione ACCESO in cellule sane",
+   "nota": "messo in cellule del rivestimento addominale, da cui nasce il DSRCT: va nel verso opposto",
+   "punti": [
+    {
+     "S": 0.25419946893703776,
+     "eti": "SRP396315 · MeT-5A, EWSWT1+KTS-KTS",
+     "st": "SRP396315"
+    },
+    {
+     "S": 0.31790435301257436,
+     "eti": "SRP396315 · MeT-5A, EWSWT1+KTS",
+     "st": "SRP396315"
+    },
+    {
+     "S": 0.2107196019307442,
+     "eti": "SRP396315 · MeT-5A, EWSWT1-KTS",
+     "st": "SRP396315"
+    },
+    {
+     "S": 0.1500095664345236,
+     "eti": "SRP480141 · LP9, E+/-KTS",
+     "st": "SRP480141"
+    },
+    {
+     "S": 0.16654577182463856,
+     "eti": "SRP480141 · LP9, E+KTS",
+     "st": "SRP480141"
+    },
+    {
+     "S": 0.06579448734631956,
+     "eti": "SRP480141 · LP9, E-KTS",
+     "st": "SRP480141"
+    }
+   ],
+   "n": 6,
+   "mediana": 0.18863268687769139
+  },
+  {
+   "gruppo": "altri",
+   "nome": "Altri geni di fusione, altri sarcomi",
+   "nota": "spenti allo stesso modo: effetto più debole o assente",
+   "punti": [
+    {
+     "S": -0.20041674678217436,
+     "eti": "sarcoma a cellule chiare · DTC1, siRNA",
+     "st": "SRP328539"
+    },
+    {
+     "S": -0.5722209611335527,
+     "eti": "sarcoma a cellule chiare · siRNA",
+     "st": "SRP474482"
+    },
+    {
+     "S": -0.046698886454963985,
+     "eti": "liposarcoma mixoide · MLS402-91, siRNA",
+     "st": "SRP337871"
+    },
+    {
+     "S": -0.04963999929540025,
+     "eti": "liposarcoma mixoide · 1765, shRNA",
+     "st": "SRP327483"
+    },
+    {
+     "S": -0.04044698961513136,
+     "eti": "liposarcoma mixoide · 1BD5, shRNA",
+     "st": "SRP327483"
+    },
+    {
+     "S": -0.01621071935201294,
+     "eti": "liposarcoma mixoide · 3AA3, shRNA",
+     "st": "SRP327483"
+    },
+    {
+     "S": 0.15695978689762025,
+     "eti": "sarcoma sinoviale · Aska, shRNA",
+     "st": "SRP126663"
+    },
+    {
+     "S": 0.14835798126535965,
+     "eti": "sarcoma sinoviale · HSSY2, shRNA",
+     "st": "SRP126663"
+    },
+    {
+     "S": -0.22472743798041966,
+     "eti": "sarcoma sinoviale · SYO1, shRNA",
+     "st": "SRP126663"
+    },
+    {
+     "S": -0.5775090652164035,
+     "eti": "sarcoma sinoviale · HSSY, CRISPR",
+     "st": "SRP568902"
+    },
+    {
+     "S": -0.8098784469145249,
+     "eti": "sarcoma sinoviale · SYOI, CRISPR",
+     "st": "SRP568902"
+    },
+    {
+     "S": -0.17712213854363779,
+     "eti": "rabdomiosarcoma alveolare · RH4, shRNA",
+     "st": "ERP117094"
+    },
+    {
+     "S": -0.20756310341631162,
+     "eti": "rabdomiosarcoma alveolare · RH4, CRISPR",
+     "st": "SRP427877"
+    },
+    {
+     "S": -0.37924599766600475,
+     "eti": "rabdomiosarcoma alveolare · RH41, CRISPR",
+     "st": "SRP427877"
+    },
+    {
+     "S": -0.26841099069531643,
+     "eti": "sarcoma alveolare delle parti molli · ASPS1, siRNA",
+     "st": "SRP295482"
+    },
+    {
+     "S": -0.35514263118534867,
+     "eti": "sarcoma alveolare delle parti molli · FU-UR-1, shRNA",
+     "st": "SRP295485"
+    },
+    {
+     "S": -0.024151458948265373,
+     "eti": "sarcoma alveolare delle parti molli · ASPS1, siRNA (2)",
+     "st": "SRP402135"
+    },
+    {
+     "S": -0.1532548281446101,
+     "eti": "sarcoma alveolare delle parti molli · ASPS-KY, degradazione 24 h",
+     "st": "SRP445817"
+    }
+   ],
+   "n": 18,
+   "mediana": -0.18876944266290607
+  },
+  {
+   "gruppo": "controllo",
+   "nome": "Controllo: cellule senza il gene di fusione",
+   "nota": "stesso esperimento in linee che non hanno la fusione: non si muove niente",
+   "punti": [
+    {
+     "S": -0.05862695897345967,
+     "eti": "RD (senza fusione), CRISPR",
+     "st": "SRP427877"
+    },
+    {
+     "S": -0.008060014139298018,
+     "eti": "RH18 (senza fusione), CRISPR",
+     "st": "SRP427877"
+    }
+   ],
+   "n": 2,
+   "mediana": -0.033343486556378844
+  }
+ ],
+ "n_studi": 34,
+ "n_punti": 62
+}

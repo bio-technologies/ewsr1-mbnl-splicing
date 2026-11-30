@@ -1,0 +1,43 @@
+secondo pannello: 55 esoni, nessuno fra i 32 del pannello principale
+  con dKD noto: 55
+
+== taratura del secondo pannello sulla curva a dosi
+ dose  esoni      S    dM
+  100     49  0.020 0.224
+  170     49 -0.341 1.192
+  250     49 -0.591 2.047
+  280     50 -0.763 2.320
+ 1000     49 -0.792 3.218
+  k del secondo pannello = -0.2771 di S per log2 di MBNL1 (pannello principale -0.5908)
+
+== quota spiegata dalla quantita' di MBNL1, sui due pannelli
+gruppo    studio                         confronto  MBNL1    S_A    S_B  esoni_B  quota_A  quota_B
+ Ewing SRP185614    A673 (ASP14), shRNA inducibile  1.158 -1.050 -0.695       55    0.652    0.462
+ Ewing SRP278407                     CHLA10, siRNA -0.140 -0.118 -0.184       52   -0.697   -0.210
+ Ewing SRP278407                        EW1, siRNA  0.048 -0.184 -0.327       49    0.154    0.041
+ Ewing SRP201842                       A673, siRNA  0.469 -1.522 -0.348       37    0.182    0.374
+ Ewing SRP201842                       TC71, siRNA  0.234 -0.963 -0.250       36    0.143    0.259
+ Ewing SRP291297     A673, shRNA (iEF contro iLuc)  0.709 -0.420 -0.253       51    0.997    0.776
+ Ewing SRP316026 A673, shRNA contro ri-espressione  0.614 -1.069 -0.595       50    0.339    0.286
+ Ewing SRP300739                    MHH-ES1, siRNA  0.430 -0.973 -0.664       50    0.261    0.180
+ Ewing SRP300739                      SKNMC, siRNA  0.318 -0.643 -0.353       53    0.292    0.249
+ Ewing SRP300739                 TC71, siRNA (96h)  0.117 -1.128 -0.392       51    0.061    0.083
+ Ewing SRP339581                 TC71, spegnimento  0.111 -0.168 -0.107       51    0.391    0.289
+ Ewing SRP347456                      A673, CRISPR  1.382 -0.714 -0.417       20    1.143    0.919
+ Ewing SRP438234        A673, EF basso contro alto  0.598 -1.009 -0.471       41    0.350    0.351
+ Ewing SRP419970                      SKNMC, shRNA  0.171 -0.416 -0.267       53    0.243    0.178
+ DSRCT SRP221999                        BER, siRNA  0.348 -0.668 -0.368       50    0.308    0.262
+ DSRCT SRP221999                         JN, siRNA  0.798 -0.780 -0.290       50    0.604    0.761
+ DSRCT SRP396315                         JN, shRNA  0.818 -0.583 -0.344       51    0.828    0.660
+ DSRCT SRP480141              BER-DSRCT, shRNA dox  0.534 -0.364 -0.275       50    0.866    0.539
+ DSRCT SRP480141              BOD-DSRCT, shRNA dox  0.049 -0.442 -0.167       52    0.065    0.081
+ DSRCT SRP480141             JN-DSRCT-1, shRNA dox  0.547 -0.208 -0.324       49    1.558    0.468
+ DSRCT SRP480141              SK-DSRCT2, shRNA dox  0.649 -0.225 -0.154       52    1.703    1.164
+ DSRCT SRP509744                         JN, siRNA  0.440 -0.063 -0.145       54    4.120    0.839
+
+== mediane
+  DSRCT: S pannello -0.403 / secondo pannello -0.283 | quota con i 32 esoni 0.85 | quota con i 55 0.60 | differenza -0.25
+  Ewing: S pannello -0.838 / secondo pannello -0.351 | quota con i 32 esoni 0.28 | quota con i 55 0.27 | differenza -0.00
+
+== lettura fissata prima
+  -> in mezzo: si riporta l'intervallo, Ewing da 0.27 a 0.28, DSRCT da 0.60 a 0.85

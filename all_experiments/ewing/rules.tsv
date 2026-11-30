@@ -1,0 +1,43 @@
+studio	geo	esperimento	linea	tipo	lato	regex
+PRJNA1017354	GSE243183	TC-32, siRNA	TC-32	verdetto	spento	^TC-32 siFLI1
+PRJNA1017354	GSE243183	TC-32, siRNA	TC-32	verdetto	acceso	^TC-32 siNEG
+PRJNA1017354	GSE243183	TC-71, siRNA	TC-71	verdetto	spento	^TC-71 siFLI1
+PRJNA1017354	GSE243183	TC-71, siRNA	TC-71	verdetto	acceso	^TC-71 siNEG
+PRJNA1017354	GSE243183	A673, siRNA	A673	verdetto	spento	^A673 siFLI1
+PRJNA1017354	GSE243183	A673, siRNA	A673	verdetto	acceso	^A673 siNEG
+SRX22774777	GSE249578	A673, shRNA con vettore vuoto contro fusione rimessa	A673	verdetto	spento	^KD RNASeq
+SRX22774777	GSE249578	A673, shRNA con vettore vuoto contro fusione rimessa	A673	verdetto	acceso	^wtEF RNASeq
+SRX24718405	GSE268944	TTC-466, shRNA con vettore vuoto contro fusione rimessa	TTC-466	verdetto	spento	^TTC-466 KD RNASeq
+SRX24718405	GSE268944	TTC-466, shRNA con vettore vuoto contro fusione rimessa	TTC-466	verdetto	acceso	^TTC-466 wtEF RNASeq
+PRJNA966083	GSE231453	A673 (shA673-1c), doxiciclina 4 giorni; controllo in un'altra serie	A673	a parte: controllo in un'altra serie	spento	^shA673-1c_dox_T0
+SRP363148=PRJNA966083	GSE198177	A673 (shA673-1c), doxiciclina 4 giorni; controllo in un'altra serie	A673	a parte: controllo in un'altra serie	acceso	^shA673-1c_T0_rep
+SRP181669	GSE125529	hMPro, EWS-FLI1 inducibile contro vettore, passaggio p8	hMPro	a parte: fusione espressa	espressa	\.None\.EWS-FLI1\.(First|Second)\.p8
+SRP181669	GSE125529	hMPro, EWS-FLI1 inducibile contro vettore, passaggio p8	hMPro	a parte: fusione espressa	controllo	\.None\.Vector\.(First|Second)\.p8
+PRJNA800384	GSE194374	U2OS con mCherry-EWS-FLI1 contro U2OS	U2OS	a parte: fusione espressa	espressa	^U2OS with EWS-FLI1 untreated
+PRJNA800384	GSE194374	U2OS con mCherry-EWS-FLI1 contro U2OS	U2OS	a parte: fusione espressa	controllo	^U2OS WT
+PRJNA970742	GSE232072	U2OS con mCherry-EWS-FLI1 contro U2OS con mCherry	U2OS	a parte: fusione espressa	espressa	^U2OS with mCherry-EWS-FLI1 untreated
+PRJNA970742	GSE232072	U2OS con mCherry-EWS-FLI1 contro U2OS con mCherry	U2OS	a parte: fusione espressa	controllo	^U2OS with mCherry untreated
+PRJNA1139713	GSE272957	hMSLC linea 1, EWS-FLI1 contro lentivirus di controllo	hMSLC 1	a parte: fusione espressa	espressa	sample group: MSLC_1_EWSFLI
+PRJNA1139713	GSE272957	hMSLC linea 1, EWS-FLI1 contro lentivirus di controllo	hMSLC 1	a parte: fusione espressa	controllo	sample group: MSLC_1_SPARQ
+PRJNA1139713	GSE272957	hMSLC linea 2, EWS-FLI1 contro lentivirus di controllo	hMSLC 2	a parte: fusione espressa	espressa	sample group: MSLC_2_EWSFLI
+PRJNA1139713	GSE272957	hMSLC linea 2, EWS-FLI1 contro lentivirus di controllo	hMSLC 2	a parte: fusione espressa	controllo	sample group: MSLC_2_SPARQ
+PRJNA1139713	GSE272957	hMSLC linea 3, EWS-FLI1 contro lentivirus di controllo	hMSLC 3	a parte: fusione espressa	espressa	sample group: MSLC_3_EWSFLI
+PRJNA1139713	GSE272957	hMSLC linea 3, EWS-FLI1 contro lentivirus di controllo	hMSLC 3	a parte: fusione espressa	controllo	sample group: MSLC_3_SPARQ
+PRJNA1096325	GSE263234	293T (ARID1A tolto e rimesso), EWS-FLI1 contro vettore vuoto	293T	a parte: fusione espressa	espressa	O/E ARID1A WT, O/E EWS-FLI1
+PRJNA1096325	GSE263234	293T (ARID1A tolto e rimesso), EWS-FLI1 contro vettore vuoto	293T	a parte: fusione espressa	controllo	O/E ARID1A WT, O/E empty vector
+PRJNA990756	GSE236399	A673, dCas9-KRAB con guide sul promotore della fusione	A673	verdetto	spento	pLV-KRAB \+ gRNA mix
+PRJNA990756	GSE236399	A673, dCas9-KRAB con guide sul promotore della fusione	A673	verdetto	acceso	pLV-KRAB, biol rep
+PRJNA1390175	GSE314154	A673, siRNA 72 ore	A673	verdetto	spento	^A673_sgNC_siFL1_72H
+PRJNA1390175	GSE314154	A673, siRNA 72 ore	A673	verdetto	acceso	^A673_sgNC_siNC_72_H
+PRJNA1405627	GSE316978	TC32, siRNA 30 ore	TC32	verdetto	spento	^TC32-siEF-30hr
+PRJNA1405627	GSE316978	TC32, siRNA 30 ore	TC32	verdetto	acceso	^TC32-siNEG-30hr
+PRJNA1416889	GSE318194	A673, fusione tolta (knockout)	A673	verdetto	spento	^A673, EWS-FLI1 knockout
+PRJNA1416889	GSE318194	A673, fusione tolta (knockout)	A673	verdetto	acceso	^A673, EWS-FLI1 parental control
+PRJNA1299274	GSE304126	A673, degradazione della proteina (SMASh, danoprevir 24 ore)	A673	verdetto	spento	^A673_EWSFLI_SMASh_\S+_Danoprevir_24h
+PRJNA1299274	GSE304126	A673, degradazione della proteina (SMASh, danoprevir 24 ore)	A673	verdetto	acceso	^A673_EWSFLI_SMASh_\S+_DMSO_24h
+PRJNA1299274	GSE304126	A673, degradazione della proteina (AID, IAA)	A673	a parte: secondo esperimento della stessa linea	spento	^A673_EWSFLI_AID_IAA
+PRJNA1299274	GSE304126	A673, degradazione della proteina (AID, IAA)	A673	a parte: secondo esperimento della stessa linea	acceso	^A673_EWSFLI_AID_DMSO
+SRP507986	GSE267611	TTC-466, shRNA con vettore vuoto contro fusione rimessa (serie del farmaco seclidemstat)	TTC-466	verdetto	spento	^TTC466,iERG197
+SRP507986	GSE267611	TTC-466, shRNA con vettore vuoto contro fusione rimessa (serie del farmaco seclidemstat)	TTC-466	verdetto	acceso	^TTC466,iERG562
+SRP217050	GSE135229	A673, siRNA 48 ore (pubblico dal 10/2019, non presente nell archivio fino al 2019)	A673	a parte: fino al 2019, fuori dall archivio	spento	^si-FL1
+SRP217050	GSE135229	A673, siRNA 48 ore (pubblico dal 10/2019, non presente nell archivio fino al 2019)	A673	a parte: fino al 2019, fuori dall archivio	acceso	^si-con

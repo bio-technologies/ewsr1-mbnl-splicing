@@ -1,0 +1,55 @@
+confronti: 49 | ewing 14 | altri 35 | campioni 252
+geni 9016
+geni 9016 | EMT presenti 69 su 200 | proliferazione 319
+
+== Ewing, gene di fusione spento (criterio): 14 confronti | Spearman S1-eccesso +0.666, p a una coda 0.0056 (atteso >= +0.46) | insiemi a caso: mediana +0.266, 95 percentile +0.705; fanno uguale o meglio il 7.5%
+   togliendo uno studio alla volta: da +0.582 a +0.703
+   specificita': S1 contro variazione di MBNL1 +0.336; contro MBNL2 +0.851; contro lo spostamento totale +0.741
+   eccesso contro variazione di MBNL1 -0.055 | proliferazione (S2) contro eccesso -0.393
+   -> CRITERIO NON SODDISFATTO (attesi: >= +0,46 con p < 0,05; insiemi a caso <= 5%; minimo togliendone uno >= +0,30)
+
+== altri tumori da fusione, gene spento (ripetizione): 21 confronti | Spearman S1-eccesso -0.151, p a una coda 0.7404 (atteso >= +0.37) | insiemi a caso: mediana -0.232, 95 percentile +0.061; fanno uguale o meglio il 31.2%
+   togliendo uno studio alla volta: da -0.298 a -0.032
+   specificita': S1 contro variazione di MBNL1 +0.188; contro MBNL2 +0.365; contro lo spostamento totale +0.129
+   eccesso contro variazione di MBNL1 -0.108 | proliferazione (S2) contro eccesso -0.244
+   -> NON RIPETUTA
+   centrato dentro il tipo di tumore: +0.087
+   solo DSRCT (8): +0.190
+
+valori per confronto (spegnimenti):
+tumore    studio                         confronto     E   dM1   ecc   S1    S2   dM2
+  asps SRP402135                  ASPS1, siRNA (2)  0.02  0.03  0.01 0.16 -0.04 -0.10
+  asps SRP295485                    FU-UR-1, shRNA  0.36  0.05  0.33 0.21 -0.87 -0.03
+  asps SRP445817        ASPS-KY, degradazione 24 h  0.15  0.46 -0.12 0.67 -1.35 -0.01
+  asps SRP295482                      ASPS1, siRNA  0.27  0.05  0.24 0.72 -0.73 -0.21
+   ccs SRP474482                             siRNA  0.57  0.41  0.33 0.04 -0.65  1.21
+   ccs SRP328539                       DTC1, siRNA  0.20 -0.12  0.27 0.15 -0.84  0.68
+ dsrct SRP480141              SK-DSRCT2, shRNA dox  0.23  0.65 -0.16 0.21 -0.04  0.68
+ dsrct SRP480141             JN-DSRCT-1, shRNA dox  0.21  0.55 -0.12 0.37 -0.26  1.07
+ dsrct SRP480141              BER-DSRCT, shRNA dox  0.36  0.53  0.05 0.42 -0.65  0.90
+ dsrct SRP221999                        BER, siRNA  0.67  0.35  0.46 0.43 -0.68  1.37
+ dsrct SRP480141              BOD-DSRCT, shRNA dox  0.44  0.05  0.41 0.53 -0.21  0.69
+ dsrct SRP221999                         JN, siRNA  0.78  0.80  0.31 0.65 -0.52  2.02
+ dsrct SRP509744                         JN, siRNA  0.06  0.44 -0.20 0.79 -0.79  2.27
+ dsrct SRP396315                         JN, shRNA  0.58  0.82  0.10 1.21 -1.36  1.20
+ ewing SRP339581                 TC71, spegnimento  0.17  0.11  0.10 0.62 -0.41  0.42
+ ewing SRP419970                      SKNMC, shRNA  0.42  0.17  0.31 0.82 -0.27  0.50
+ ewing SRP278407                     CHLA10, siRNA  0.12 -0.14  0.20 0.84 -0.58  0.96
+ ewing SRP278407                        EW1, siRNA  0.18  0.05  0.16 0.92 -0.32  1.22
+ ewing SRP291297     A673, shRNA (iEF contro iLuc)  0.42  0.71  0.00 0.95 -0.15  1.30
+ ewing SRP347456                      A673, CRISPR  0.71  1.38 -0.10 1.06 -0.26  1.11
+ ewing SRP201842                       A673, siRNA  1.52  0.47  1.24 1.15 -0.85  1.49
+ ewing SRP316026 A673, shRNA contro ri-espressione  1.07  0.61  0.71 1.18 -0.21  1.17
+ ewing SRP438234        A673, EF basso contro alto  1.01  0.60  0.66 1.43 -0.53  1.81
+ ewing SRP300739                      SKNMC, siRNA  0.64  0.32  0.46 1.62 -0.49  1.58
+ ewing SRP300739                    MHH-ES1, siRNA  0.97  0.43  0.72 1.64 -1.43  2.03
+ ewing SRP201842                       TC71, siRNA  0.96  0.23  0.83 1.72 -0.67  2.23
+ ewing SRP185614    A673 (ASP14), shRNA inducibile  1.05  1.16  0.37 1.76 -0.98  2.81
+ ewing SRP300739                 TC71, siRNA (96h)  1.13  0.12  1.06 1.89 -0.21  1.38
+   mls SRP327483                       1765, shRNA  0.05  0.07  0.01 0.01  0.01  0.13
+   mls SRP327483                       3AA3, shRNA  0.02 -0.01  0.02 0.07 -0.03 -0.02
+   mls SRP327483                       1BD5, shRNA  0.04 -0.03  0.06 0.10 -0.02  0.11
+   mls SRP337871                  MLS402-91, siRNA  0.05 -0.13  0.12 0.13 -0.13 -0.87
+   syn SRP126663                       Aska, shRNA -0.16 -0.33  0.04 0.76 -0.44  1.58
+   syn SRP126663                       SYO1, shRNA  0.22  0.31  0.04 0.88 -0.51 -0.13
+   syn SRP126663                      HSSY2, shRNA -0.15 -0.19 -0.04 1.80 -0.51  2.16

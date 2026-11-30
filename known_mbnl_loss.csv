@@ -1,0 +1,27 @@
+idx,study,trattato,controllo,atteso,classe
+53885,SRP068014,MDA-MB-231 cells expressing MBNL1-targeting shRNA 1,MDA-MB-231 cells expressing a control shRNA,1,MBNL spento
+53886,SRP068014,MDA-MB-231 cells expressing MBNL1-targeting shRNA 2,MDA-MB-231 cells expressing a control shRNA,1,MBNL spento
+129397,SRP139891,sh2-MBNL1 knock-down of THP-1 cells,no,1,MBNL spento
+66811,SRP077885,"MBNL2 / A-498, MBNL2-shRNA","Control / A-498, control shRNA",1,MBNL spento
+66814,SRP077885,"MBNL2 / 786-O, MBNL2-shRNA","Control / 786-O, control shRNA",1,MBNL spento
+72850,SRP082676,disease (DM1)_skeletal muscle,control_skeletal muscle,1,DM contro sani
+41661,SRP057118,myotonic dystrophy / Myotonic Dystrophy type 1,control / Control,1,DM contro sani
+93111,SRP103934,"spinal muscular atrophy, type 1",congenital myotonic dystrophy,-1,DM contro altro
+162383,SRP182023,Myotonic Dystrophy Type 1 / Myotonic Dystrophy Type 1_IPSC-Cardiomyocyte,Healthy 1 / Healthy Control_IPSC-Cardiomyocyte,1,DM contro sani
+162384,SRP182023,Myotonic Dystrophy Type 1 / Myotonic Dystrophy Type 1_IPSC-Cardiomyocyte,Healthy 2 / Healthy Control_IPSC-Cardiomyocyte,1,DM contro sani
+162385,SRP182023,Myotonic Dystrophy Type 2 / Myotonic Dystrophy Type 2_IPSC-Cardiomyocyte,Healthy 1 / Healthy Control_IPSC-Cardiomyocyte,1,DM contro sani
+162386,SRP182023,Myotonic Dystrophy Type 2 / Myotonic Dystrophy Type 2_IPSC-Cardiomyocyte,Healthy 2 / Healthy Control_IPSC-Cardiomyocyte,1,DM contro sani
+166801,SRP187054,13/2600,-/-,1,DM contro corretto
+166803,SRP187054,13/2600,13/-,1,DM contro corretto
+43498,SRP058351,DM1,control,1,DM contro sani
+43504,SRP058351,DM1,control,1,DM contro sani
+43499,SRP058351,DM2,control,1,DM contro sani
+43505,SRP058351,DM2,control,1,DM contro sani
+34589,SRP045573,DM human muscle autopsy / DM human muscle autopsy,Normal human muscle autopsy / Normal human muscle autopsy,1,DM contro sani
+101453,SRP111361,Lentivirus transduction with PIN-dCas9 and CTG sgRNA,Lentivirus transduction with PIN-dCas9 and non targeting sgRNA,-1,correzione
+101455,SRP111361,Lentivirus transduction with PIN-dCas9 and CTG sgRNA,Lentivirus treatment with PIN-dCas9 and non targeting sgRNA,-1,correzione
+101457,SRP111361,Lentivirus transduction with PIN-dCas9 and CTG sgRNA,Lentivirus transduction with GFP,-1,correzione
+108507,SRP118087,DM1,Non-DM1,1,DM contro sani
+146523,SRP158284,HeLa,HeLa(CTG)480,-1,ripetizioni CTG
+128153,SRP136239,FECD with expansion / RE+,FECD NO expansion / RE-,1,Fuchs
+102970,SRP113549,FECD with expansion,Normal,1,Fuchs

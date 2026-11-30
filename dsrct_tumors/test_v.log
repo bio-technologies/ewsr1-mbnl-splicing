@@ -1,0 +1,26 @@
+tumori 57 | pazienti 34 | geni usati: accesi 50/50, spenti 50/50, cellule normali 98/100, proliferazione 39/39
+validità: attività nei 5 tessuti normali (in unità dei tumori; mediana dei tumori = 0.15): -1.83, -1.82, -1.72, -1.72, -1.58 | tumori sopra tutti i normali: 55 su 57
+
+(1) attività contro MBNL1: parziale tra i tumori -0.449, p a una coda 0.00015 | per paziente (34) -0.368, p 0.01600 | semplice -0.641 -> PASSA
+
+(1) attività contro montaggio: parziale tra i tumori +0.624, p a una coda 0.00005 | per paziente (34) +0.650, p 0.00005 | semplice +0.767 -> PASSA
+
+(2) insiemi a caso appaiati (2.000): contro MBNL1 media -0.073, 2,5° percentile -0.204; quota di insiemi a caso <= osservato: 0.0000 -> PASSA
+    contro il montaggio: media +0.435, 97,5° percentile +0.535; quota di insiemi a caso >= osservato: 0.0000 -> PASSA
+descrittivo: bersagli spenti contro MBNL1, parziale +0.25 (semplice +0.60) | contro montaggio, parziale -0.09 (semplice -0.55)
+descrittivo: WT1 contro MBNL1, parziale -0.13 (semplice -0.22) | contro montaggio, parziale +0.24 (semplice +0.27)
+descrittivo: attività contro cellule normali -0.58 | contro proliferazione +0.29 | contro WT1 +0.55 | contro bersagli spenti -0.52
+descrittivo, dentro lo stesso paziente (13 pazienti, 36 tumori): scarto di attività contro scarto di MBNL1 -0.49 | contro scarto del montaggio +0.65 | scarto delle cellule normali contro scarto di MBNL1 +0.75
+descrittivo: fusione identificata sì (47) contro no (10): attività mediana +0.30 contro -1.26 (Mann-Whitney p 0.0024)
+(3) osteosarcoma                             n 241 | attività contro MBNL1, parziale +0.205 | semplice +0.378 | geni 47
+(3) leiomyosarcoma                           n 151 | attività contro MBNL1, parziale +0.178 | semplice +0.176 | geni 47
+(3) undifferentiated pleomorphic sarcoma     n 109 | attività contro MBNL1, parziale +0.005 | semplice +0.138 | geni 47
+(3) Ewing sarcoma                            n  96 | attività contro MBNL1, parziale +0.034 | semplice +0.100 | geni 47
+(3) liposarcoma                              n  92 | attività contro MBNL1, parziale -0.003 | semplice +0.079 | geni 47
+(3) embryonal rhabdomyosarcoma               n  84 | attività contro MBNL1, parziale -0.018 | semplice +0.276 | geni 47
+(3) alveolar rhabdomyosarcoma                n  71 | attività contro MBNL1, parziale +0.059 | semplice +0.479 | geni 47
+(3) synovial sarcoma                         n  47 | attività contro MBNL1, parziale -0.055 | semplice +0.489 | geni 46
+(3) myxofibrosarcoma                         n  41 | attività contro MBNL1, parziale -0.223 | semplice +0.025 | geni 47
+(3) DSRCT -0.449; controllo più basso -0.223; differenza -0.226 (attesa <= -0,20) -> PASSA
+
+PROVA V, MBNL1 (servono 1, 2 e 3): VALE NEI MALATI | montaggio (servono 1 e 2): VALE

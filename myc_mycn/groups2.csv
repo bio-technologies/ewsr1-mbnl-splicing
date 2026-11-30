@@ -1,0 +1,49 @@
+studio,tipo,confronto,lato,run,titolo
+SRP336037,perdita,"IMR32, siRNA",perdita,SRR15743192,IMR32_SiMYCN_2_Rep1
+SRP336037,perdita,"IMR32, siRNA",perdita,SRR15743193,IMR32_SiMYCN_2_Rep2
+SRP336037,perdita,"IMR32, siRNA",perdita,SRR15743194,IMR32_SiMYCN_2_Rep3
+SRP336037,perdita,"IMR32, siRNA",controllo,SRR15743190,IMR32_SiCTR_Rep2
+SRP336037,perdita,"IMR32, siRNA",controllo,SRR15743191,IMR32_SiCTR_Rep3
+SRP336037,perdita,"IMR32, siRNA",controllo,SRR15743189,IMR32_SiCTR_Rep1
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",perdita,SRR21639861,SHEP.tet21n Dox siControl_rep1
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",perdita,SRR21639859,SHEP.tet21n Dox siControl_rep3
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",perdita,SRR21639860,SHEP.tet21n Dox siControl_rep2
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",controllo,SRR21639862,SHEP.tet21n DMSO siControl_rep3
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",controllo,SRR21639863,SHEP.tet21n DMSO siControl_rep2
+SRP398213,perdita,"SHEP Tet21N, doxiciclina",controllo,SRR21639864,SHEP.tet21n DMSO siControl_rep1
+ERP125499,perdita_wilms,"Wilms Wit49, siRNA",perdita,ERR4907217,Wit siMYCN-1
+ERP125499,perdita_wilms,"Wilms Wit49, siRNA",perdita,ERR4907218,Wit siMYCN-2
+ERP125499,perdita_wilms,"Wilms Wit49, siRNA",controllo,ERR4907215,Wit Control-1
+ERP125499,perdita_wilms,"Wilms Wit49, siRNA",controllo,ERR4907216,Wit Control-2
+ERP125499,perdita_wilms,"Wilms 17.94, siRNA",perdita,ERR4907221,17.94 siMYCN-1
+ERP125499,perdita_wilms,"Wilms 17.94, siRNA",perdita,ERR4907222,17.94 siMYCN-2
+ERP125499,perdita_wilms,"Wilms 17.94, siRNA",controllo,ERR4907219,17.94 Control-1
+ERP125499,perdita_wilms,"Wilms 17.94, siRNA",controllo,ERR4907220,17.94 Control-2
+SRP331350,accensione,"SK-N-AS, 120 h",perdita,SRR15359454,CB-SKNAS-TR-MYCN-120h-Tet2
+SRP331350,accensione,"SK-N-AS, 120 h",perdita,SRR15359453,CB-SKNAS-TR-MYCN-120h-Tet1
+SRP331350,accensione,"SK-N-AS, 120 h",perdita,SRR15359455,CB-SKNAS-TR-MYCN-120h-Tet3
+SRP331350,accensione,"SK-N-AS, 120 h",controllo,SRR15359451,CB-SKNAS-TR-MYCN-120h-ETOH2
+SRP331350,accensione,"SK-N-AS, 120 h",controllo,SRR15359450,CB-SKNAS-TR-MYCN-120h-ETOH1
+SRP331350,accensione,"SK-N-AS, 120 h",controllo,SRR15359452,CB-SKNAS-TR-MYCN-120h-ETOH3
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359462,CB-SKNAS-TR-MYCN-240h-Tet1_1
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359464,CB-SKNAS-TR-MYCN-240h-Tet2_1
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359463,CB-SKNAS-TR-MYCN-240h-Tet1_2
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359465,CB-SKNAS-TR-MYCN-240h-Tet2_2
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359466,CB-SKNAS-TR-MYCN-240h-Tet3_1
+SRP331351,accensione,"SK-N-AS, 240 h",perdita,SRR15359467,CB-SKNAS-TR-MYCN-240h-Tet3_2
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359457,CB-SKNAS-TR-MYCN-240h-ETOH1_2
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359459,CB-SKNAS-TR-MYCN-240h-ETOH2_2
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359456,CB-SKNAS-TR-MYCN-240h-ETOH1_1
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359458,CB-SKNAS-TR-MYCN-240h-ETOH2_1
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359460,CB-SKNAS-TR-MYCN-240h-ETOH3_1
+SRP331351,accensione,"SK-N-AS, 240 h",controllo,SRR15359461,CB-SKNAS-TR-MYCN-240h-ETOH3_2
+SRP386932,accensione,"SHEP, 48 h",perdita,SRR20288964,SHEPtetMYCN_Dox_48h_Rep2
+SRP386932,accensione,"SHEP, 48 h",perdita,SRR20288963,SHEPtetMYCN_Dox_48h_Rep3
+SRP386932,accensione,"SHEP, 48 h",perdita,SRR20288965,SHEPtetMYCN_Dox_48h_Rep1
+SRP386932,accensione,"SHEP, 48 h",controllo,SRR20288967,SHEPtetMYCN_Ctrl_48h_Rep2
+SRP386932,accensione,"SHEP, 48 h",controllo,SRR20288966,SHEPtetMYCN_Ctrl_48h_Rep3
+SRP386932,accensione,"SHEP, 48 h",controllo,SRR20288968,SHEPtetMYCN_Ctrl_48h_Rep1
+SRP464260,accensione,C8,perdita,SRR26263611,C8_SN_MYCN_plusDOX_rep1
+SRP464260,accensione,C8,perdita,SRR26263607,C8_SN_MYCN_plusDOX_rep2
+SRP464260,accensione,C8,controllo,SRR26263612,C8_SN_MYCN_minusDOX_rep1
+SRP464260,accensione,C8,controllo,SRR26263608,C8_SN_MYCN_minusDOX_rep2
