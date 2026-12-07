@@ -16,6 +16,26 @@ of the work:
   to download them;
 - `reproduce/not_distributed.txt`: every file of others that the programs read, with the way to obtain it.
 
+## How to cite
+
+If you use this code or these data, please cite the preprint:
+
+Laurianti F, Giorgi FM. EWSR1 Fusion Oncogenes Repress MBNL Genes and Hold Sarcoma Cells in the Fetal Splicing State of
+Myotonic Dystrophy. *Preprints* 2026, 2026120671. https://doi.org/10.20944/preprints202612.0671.v1
+
+```bibtex
+@article{laurianti2026ewsr1,
+  author  = {Laurianti, Federico and Giorgi, Federico Manuel},
+  title   = {{EWSR1} Fusion Oncogenes Repress {MBNL} Genes and Hold Sarcoma Cells in the Fetal Splicing State of Myotonic Dystrophy},
+  journal = {Preprints},
+  year    = {2026},
+  doi     = {10.20944/preprints202612.0671.v1},
+  url     = {https://doi.org/10.20944/preprints202612.0671.v1}
+}
+```
+
+This is version 1 of the preprint. If a later version or a peer-reviewed article appears, this section will point to it.
+
 ## What can be repeated
 
 There are three levels. Each level needs more files than the one before.
